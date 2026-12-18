@@ -1,0 +1,4890 @@
+{
+ "feeds": [
+  {
+   "id": "defensenews",
+   "name": "Defense News",
+   "url": "https://www.defensenews.com/arc/outboundfeeds/rss/",
+   "section": "实时态势",
+   "mode": "http"
+  },
+  {
+   "id": "defenseone",
+   "name": "Defense One",
+   "url": "https://www.defenseone.com/rss/all/",
+   "section": "实时态势",
+   "mode": "http"
+  },
+  {
+   "id": "militarytimes",
+   "name": "Military Times",
+   "url": "https://www.militarytimes.com/arc/outboundfeeds/rss/",
+   "section": "实时态势",
+   "mode": "http"
+  },
+  {
+   "id": "twz",
+   "name": "The War Zone",
+   "url": "https://www.twz.com/feed",
+   "section": "实时态势",
+   "mode": "http"
+  },
+  {
+   "id": "aviationist",
+   "name": "The Aviationist",
+   "url": "https://theaviationist.com/feed/",
+   "section": "军机",
+   "mode": "http"
+  },
+  {
+   "id": "oryx",
+   "name": "Oryx 装备损失统计",
+   "url": "https://www.oryxspioenkop.com/feeds/posts/default",
+   "section": "地区局势",
+   "mode": "http"
+  },
+  {
+   "id": "unnews",
+   "name": "UN News",
+   "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+   "section": "地区局势",
+   "mode": "http"
+  },
+  {
+   "id": "russianforces",
+   "name": "Russian Forces",
+   "url": "https://russianforces.org/rss.xml",
+   "section": "地区局势",
+   "mode": "http"
+  },
+  {
+   "id": "vpk",
+   "name": "VPK 俄罗斯军工",
+   "url": "https://vpk.name/rss",
+   "section": "武器动态",
+   "mode": "http"
+  },
+  {
+   "id": "defenceblog",
+   "name": "Defence Blog",
+   "url": "https://defence-blog.com/feed",
+   "section": "实时态势",
+   "mode": "http"
+  },
+  {
+   "id": "armytech",
+   "name": "Army Technology",
+   "url": "https://army-technology.com/feed",
+   "section": "武器动态",
+   "mode": "http"
+  },
+  {
+   "id": "airspaceforces",
+   "name": "Air & Space Forces",
+   "url": "https://airandspaceforces.com/feed",
+   "section": "军机",
+   "mode": "http"
+  },
+  {
+   "id": "insidedefense",
+   "name": "Inside Defense",
+   "url": "https://insidedefense.com/rss.xml",
+   "section": "专题",
+   "mode": "http"
+  },
+  {
+   "id": "c4isrnet",
+   "name": "C4ISRNET",
+   "url": "https://c4isrnet.com/feed/",
+   "section": "社媒",
+   "mode": "http"
+  },
+  {
+   "id": "defensescoop",
+   "name": "DefenseScoop",
+   "url": "https://defensescoop.com/feed",
+   "section": "专题",
+   "mode": "http"
+  },
+  {
+   "id": "aviationweek",
+   "name": "Aviation Week",
+   "url": "https://aviationweek.com/rss.xml",
+   "section": "军机",
+   "mode": "http"
+  },
+  {
+   "id": "mitchell",
+   "name": "Mitchell 航空航天研究所",
+   "url": "https://mitchellaerospacepower.org/feed",
+   "section": "专题",
+   "mode": "http"
+  },
+  {
+   "id": "mda",
+   "name": "Missile Defense Advocacy",
+   "url": "https://missiledefenseadvocacy.org/feed",
+   "section": "武器动态",
+   "mode": "http"
+  },
+  {
+   "id": "breakingdefense",
+   "name": "Breaking Defense",
+   "url": "https://breakingdefense.com/feed/",
+   "section": "实时态势",
+   "mode": "browser"
+  },
+  {
+   "id": "usni",
+   "name": "USNI News",
+   "url": "https://news.usni.org/feed",
+   "section": "舰船",
+   "mode": "browser"
+  },
+  {
+   "id": "dod_news",
+   "name": "U.S. Department of Defense News",
+   "url": "https://www.defense.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=945&max=20",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "dod_releases",
+   "name": "DoD Press Releases",
+   "url": "https://www.defense.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=801&Site=945&max=20",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "centcom",
+   "name": "U.S. Central Command (CENTCOM)",
+   "url": "https://www.centcom.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=808&max=10",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "indopacom",
+   "name": "U.S. Indo-Pacific Command (INDOPACOM)",
+   "url": "https://www.pacom.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=646&max=10",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "uk_mod",
+   "name": "UK Ministry of Defence",
+   "url": "https://www.gov.uk/government/organisations/ministry-of-defence.atom",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "acc",
+   "name": "Air Combat Command (ACC)",
+   "url": "https://www.acc.af.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=997&max=10",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "amc",
+   "name": "Air Mobility Command (AMC)",
+   "url": "https://www.amc.af.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=895&max=10",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "aerotime",
+   "name": "AeroTime Hub",
+   "url": "https://www.aerotime.aero/feed/",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "naval_news",
+   "name": "Naval News",
+   "url": "https://www.navalnews.com/feed/",
+   "mode": "http",
+   "section": "舰船"
+  },
+  {
+   "id": "cpf",
+   "name": "U.S. Pacific Fleet",
+   "url": "https://www.cpf.navy.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=1065&max=10",
+   "mode": "http",
+   "section": "舰船"
+  },
+  {
+   "id": "c7f",
+   "name": "U.S. 7th Fleet",
+   "url": "https://www.c7f.navy.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=1065&max=10",
+   "mode": "http",
+   "section": "舰船"
+  },
+  {
+   "id": "usareur_af",
+   "name": "U.S. Army Europe-Africa",
+   "url": "https://www.europeafrica.army.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=709&max=10",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "soldiersystems",
+   "name": "Soldier Systems Daily",
+   "url": "https://soldiersystems.net/feed/",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "spaceforce",
+   "name": "U.S. Space Force News",
+   "url": "https://www.spaceforce.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=1058&max=10",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "nasa_breaking",
+   "name": "NASA Breaking News",
+   "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "spacenews",
+   "name": "SpaceNews",
+   "url": "https://spacenews.com/feed/",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "space_com",
+   "name": "Space.com",
+   "url": "https://www.space.com/feeds/all",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "mdaa",
+   "name": "Missile Defense Advocacy Alliance",
+   "url": "https://missiledefenseadvocacy.org/feed/",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "missile_threat",
+   "name": "CSIS Missile Threat Project",
+   "url": "https://missilethreat.csis.org/feed/",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "spacedaily",
+   "name": "Space Daily",
+   "url": "https://www.spacedaily.com/spacedaily.xml",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "amti",
+   "name": "CSIS Asia Maritime Transparency Initiative",
+   "url": "https://amti.csis.org/feed/",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "diplomat",
+   "name": "The Diplomat",
+   "url": "https://thediplomat.com/feed/",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "bellingcat",
+   "name": "Bellingcat",
+   "url": "https://www.bellingcat.com/feed/",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "nknews",
+   "name": "NK News",
+   "url": "https://www.nknews.org/feed/",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "atlantic_council",
+   "name": "Atlantic Council",
+   "url": "https://www.atlanticcouncil.org/feed/",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "warontherocks",
+   "name": "War on the Rocks",
+   "url": "https://warontherocks.com/feed/",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "heritage",
+   "name": "Heritage Foundation",
+   "url": "https://www.heritage.org/rss",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "stimson",
+   "name": "Stimson Center",
+   "url": "https://www.stimson.org/feed/",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "lowy",
+   "name": "Lowy Institute",
+   "url": "https://www.lowyinstitute.org/rss",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "foreign_policy",
+   "name": "Foreign Policy",
+   "url": "https://foreignpolicy.com/feed/",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "national_interest",
+   "name": "The National Interest",
+   "url": "https://nationalinterest.org/feed/",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "survival",
+   "name": "Survival (IISS journal)",
+   "url": "https://www.tandfonline.com/feed/rss/tsur20",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "19fortyfive",
+   "name": "19FortyFive",
+   "url": "https://www.19fortyfive.com/feed/",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "mwi",
+   "name": "Modern War Institute (West Point)",
+   "url": "https://mwi.westpoint.edu/feed/",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "defence24_pl",
+   "name": "Defence24 (Polish)",
+   "url": "https://defence24.pl/rss",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "defence24_en",
+   "name": "Defence24 English",
+   "url": "https://defence24.com/feed/",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "task_and_purpose",
+   "name": "Task & Purpose",
+   "url": "https://taskandpurpose.com/feed/",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "popular_mechanics",
+   "name": "Popular Mechanics Military",
+   "url": "https://www.popularmechanics.com/rss/military-news.xml/",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "japan_update",
+   "name": "Japan MoD Updates (Japanese)",
+   "url": "https://www.mod.go.jp/j/rss/update.xml",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "japan_news",
+   "name": "Japan MoD Press Releases (Japanese)",
+   "url": "https://www.mod.go.jp/j/rss/news.xml",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "bundeswehr",
+   "name": "Bundeswehr News (German)",
+   "url": "https://www.bundeswehr.de/service/rss/de/517054/feed",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "ukdefencejournal",
+   "name": "UK Defence Journal",
+   "url": "https://ukdefencejournal.org.uk/feed/",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "defbrief",
+   "name": "Defense Brief",
+   "url": "https://defbrief.com/feed/",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "globaldefensecorp",
+   "name": "Global Defense Corp",
+   "url": "https://www.globaldefensecorp.com/feed/",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "defence_industry_eu",
+   "name": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/feed/",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "edrmagazine",
+   "name": "EDR Magazine",
+   "url": "https://www.edrmagazine.eu/feed/",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "euro_sd",
+   "name": "European Security & Defence",
+   "url": "https://euro-sd.com/feed/",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "defenseworld",
+   "name": "Defense World",
+   "url": "https://www.defenseworld.net/rss",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "asiapacificdefence",
+   "name": "Asia Pacific Defence Reporter",
+   "url": "https://www.asiapacificdefencereporter.com/feed/",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "flightglobal",
+   "name": "FlightGlobal",
+   "url": "https://www.flightglobal.com/rss",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "navaltoday",
+   "name": "Naval Today",
+   "url": "https://www.navaltoday.com/feed/",
+   "mode": "http",
+   "section": "舰船"
+  },
+  {
+   "id": "navylookout",
+   "name": "Navy Lookout",
+   "url": "https://www.navylookout.com/feed/",
+   "mode": "http",
+   "section": "舰船"
+  },
+  {
+   "id": "spaceflightnow",
+   "name": "Spaceflight Now",
+   "url": "https://spaceflightnow.com/feed/",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "euromaidanpress",
+   "name": "Euromaidan Press",
+   "url": "https://euromaidanpress.com/feed/",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "ukrinform",
+   "name": "Ukrinform (Ukrainian state news)",
+   "url": "https://www.ukrinform.net/rss/block-lastnews",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "kyivpost",
+   "name": "Kyiv Post",
+   "url": "https://www.kyivpost.com/feed/",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "opex360",
+   "name": "OPEX360 (French defence)",
+   "url": "https://www.opex360.com/feed/",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "japantimes",
+   "name": "The Japan Times",
+   "url": "https://www.japantimes.co.jp/feed/",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "asiatimes",
+   "name": "Asia Times",
+   "url": "https://asiatimes.com/feed/",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "al_monitor",
+   "name": "Al-Monitor",
+   "url": "https://www.al-monitor.com/feeds",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "middleeasteye",
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/rss",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "warsawinstitute",
+   "name": "Warsaw Institute",
+   "url": "https://warsawinstitute.org/feed/",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "neweasterneurope",
+   "name": "New Eastern Europe",
+   "url": "https://neweasterneurope.eu/feed/",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "csis_xml",
+   "name": "CSIS",
+   "url": "https://www.csis.org/rss.xml",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "hudson_xml",
+   "name": "Hudson Institute",
+   "url": "https://www.hudson.org/rss.xml",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "cimsec",
+   "name": "CIMSEC",
+   "url": "https://cimsec.org/feed/",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "aspistrategist",
+   "name": "ASPI The Strategist",
+   "url": "https://www.aspistrategist.org.au/feed/",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "warroom",
+   "name": "War Room (US Army War College)",
+   "url": "https://warroom.armywarcollege.edu/feed/",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "aviationgeekclub",
+   "name": "The Aviation Geek Club",
+   "url": "https://theaviationgeekclub.com/feed/",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "hushkit",
+   "name": "Hush-Kit (Aviation)",
+   "url": "https://hushkit.net/feed/",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "aerotechnews",
+   "name": "Aerotech News",
+   "url": "https://www.aerotechnews.com/feed/",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "gcaptain",
+   "name": "gCaptain (Maritime)",
+   "url": "https://gcaptain.com/feed/",
+   "mode": "http",
+   "section": "舰船"
+  },
+  {
+   "id": "naval_encyclopedia",
+   "name": "Naval Encyclopedia",
+   "url": "https://naval-encyclopedia.com/feed/",
+   "mode": "http",
+   "section": "舰船"
+  },
+  {
+   "id": "thefirearmblog",
+   "name": "The Firearm Blog (TFB)",
+   "url": "https://www.thefirearmblog.com/blog/feed/",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "sadj",
+   "name": "Small Arms Defense Journal",
+   "url": "https://sadefensejournal.com/feed/",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "cepa",
+   "name": "Center for European Policy Analysis (CEPA)",
+   "url": "https://cepa.org/feed/",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "marinelink",
+   "name": "MarineLink (Maritime)",
+   "url": "https://www.marinelink.com/rss",
+   "mode": "http",
+   "section": "舰船"
+  },
+  {
+   "id": "verticalmag",
+   "name": "Vertical Magazine",
+   "url": "https://verticalmag.com/feed/",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "defenceaviation",
+   "name": "Defence Aviation",
+   "url": "https://www.defenceaviation.com/feed/",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "sofmag",
+   "name": "Soldier of Fortune",
+   "url": "https://sofmag.com/feed/",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "wearethemighty",
+   "name": "We Are The Mighty",
+   "url": "https://www.wearethemighty.com/feed/",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "dsm_fi",
+   "name": "Defense Security Monitor (Forecast Intl)",
+   "url": "https://dsm.forecastinternational.com/feed/",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "armadainternational",
+   "name": "Armada International",
+   "url": "https://www.armadainternational.com/feed/",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "asianmilitaryreview",
+   "name": "Asian Military Review",
+   "url": "https://www.asianmilitaryreview.com/feed/",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "dod_gnews",
+   "name": "US DoD（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adefense.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "army_gnews",
+   "name": "US Army（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aarmy.mil",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "navy_gnews",
+   "name": "US Navy（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Anavy.mil",
+   "mode": "http",
+   "section": "舰船"
+  },
+  {
+   "id": "af_gnews",
+   "name": "US Air Force（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aaf.mil",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "marines_gnews",
+   "name": "US Marines（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Amarines.mil",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "northcom_gnews",
+   "name": "NORTHCOM（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Anorthcom.mil",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "eucom_gnews",
+   "name": "EUCOM（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aeucom.mil",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "africom_gnews",
+   "name": "AFRICOM（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aafricom.mil",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "southcom_gnews",
+   "name": "SOUTHCOM（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asouthcom.mil",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "stratcom_gnews",
+   "name": "STRATCOM（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Astratcom.mil",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "nato_gnews",
+   "name": "NATO（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Anato.int",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "airforcetech",
+   "name": "Airforce Technology",
+   "url": "https://www.airforce-technology.com/feed/",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "navaltech",
+   "name": "Naval Technology",
+   "url": "https://www.naval-technology.com/feed/",
+   "mode": "http",
+   "section": "舰船"
+  },
+  {
+   "id": "defensedaily",
+   "name": "Defense Daily",
+   "url": "https://www.defensedaily.com/feed/",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "airforce-technology",
+   "name": "Airforce Technology 2",
+   "url": "https://www.airforce-technology.com/rss/",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "seapower",
+   "name": "Seapower Magazine",
+   "url": "https://www.seapowermagazine.org/rss",
+   "mode": "http",
+   "section": "舰船"
+  },
+  {
+   "id": "cisa",
+   "name": "CISA Advisories",
+   "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+   "mode": "http",
+   "section": "社媒"
+  },
+  {
+   "id": "fdd",
+   "name": "FDD",
+   "url": "https://www.fdd.org/feed/",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "thehindu",
+   "name": "The Hindu",
+   "url": "https://www.thehindu.com/feeder/default.rss",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "abc_au",
+   "name": "ABC Australia",
+   "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "france24",
+   "name": "France24",
+   "url": "https://www.france24.com/en/rss",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "dw",
+   "name": "DW",
+   "url": "https://rss.dw.com/rdf/rss-en-all",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "aljazeera",
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/xml/rss/all.xml",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "straitstimes",
+   "name": "Straits Times",
+   "url": "https://www.straitstimes.com/news/world/rss.xml",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "scmp",
+   "name": "SCMP",
+   "url": "https://www.scmp.com/rss/318208/feed",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "sputnik",
+   "name": "Sputnik",
+   "url": "https://sputnikglobe.com/export/rss2/archive/index.xml",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "rt",
+   "name": "RT",
+   "url": "https://www.rt.com/rss/",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "armytimes",
+   "name": "Army Times",
+   "url": "https://www.armytimes.com/arc/outboundfeeds/rss/",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "airforcetimes",
+   "name": "Air Force Times",
+   "url": "https://www.airforcetimes.com/arc/outboundfeeds/rss/",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "federaltimes",
+   "name": "Federal Times",
+   "url": "https://www.federaltimes.com/arc/outboundfeeds/rss/",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "marinecorpstimes",
+   "name": "Marine Corps Times",
+   "url": "https://www.marinecorpstimes.com/arc/outboundfeeds/rss/",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "navytimes",
+   "name": "Navy Times",
+   "url": "https://www.navytimes.com/arc/outboundfeeds/rss/",
+   "mode": "http",
+   "section": "舰船"
+  },
+  {
+   "id": "guardian_world",
+   "name": "Guardian World",
+   "url": "https://www.theguardian.com/world/rss",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "lemonde",
+   "name": "Le Monde International",
+   "url": "https://www.lemonde.fr/international/rss_full.xml",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "spiegel",
+   "name": "Der Spiegel International",
+   "url": "https://www.spiegel.de/international/index.rss",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "bbc_world",
+   "name": "BBC World",
+   "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "militaryleak",
+   "name": "Military Leak",
+   "url": "https://www.militaryleak.com/feed/",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "armyguide",
+   "name": "Army Guide",
+   "url": "https://www.army-guide.com/eng/rss.php",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "defensenews2",
+   "name": "Defense News 2",
+   "url": "https://www.defensenews.com/arc/outboundfeeds/rss/category/global/",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "seapowermag",
+   "name": "Seapower Magazine 2",
+   "url": "https://seapowermagazine.org/rss",
+   "mode": "http",
+   "section": "舰船"
+  },
+  {
+   "id": "afrl",
+   "name": "AFRL News",
+   "url": "https://www.afrl.af.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=935&max=10",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "iiss_gnews",
+   "name": "IISS（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aiiss.org",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "aei_gnews",
+   "name": "AEI（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aaei.org",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "cato_gnews",
+   "name": "Cato Institute（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acato.org",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "gmfus_gnews",
+   "name": "GMF（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Agmfus.org",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "stripes_gnews",
+   "name": "Stars and Stripes（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Astripes.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "shephard_gnews",
+   "name": "Shephard Media（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ashephardmedia.com",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "toi_gnews",
+   "name": "Times of Israel（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Atimesofisrael.com",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "yonhap_gnews",
+   "name": "Yonhap（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ayna.co.kr",
+   "mode": "http",
+   "section": "地区局势"
+  },
+  {
+   "id": "cfr_gnews",
+   "name": "CFR（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acfr.org",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "did_gnews",
+   "name": "Defense Industry Daily（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adefenseindustrydaily.com",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "nextgov_gnews",
+   "name": "Nextgov（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Anextgov.com",
+   "mode": "http",
+   "section": "社媒"
+  },
+  {
+   "id": "csis_gnews",
+   "name": "CSIS（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acsis.org",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "hudson_gnews",
+   "name": "Hudson Institute（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ahudson.org",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "defupdate_gnews",
+   "name": "Defense Update（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adefense-update.com",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "navyrec_gnews",
+   "name": "Navy Recognition（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Anavyrecognition.com",
+   "mode": "http",
+   "section": "舰船"
+  },
+  {
+   "id": "defence_gov_au_gnews",
+   "name": "澳大利亚国防部（Defence Australia）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adefence.gov.au",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "iai_co_il_gnews",
+   "name": "以色列航空航天工业（IAI）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aiai.co.il",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "shield_ai_gnews",
+   "name": "盾牌人工智能（Shield AI）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ashield.ai",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "suasnews_com_gnews",
+   "name": "小型无人机新闻（sUAS News）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asuasnews.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "thedefensepost_com_gnews",
+   "name": "防务邮报（The Defense Post）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Athedefensepost.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "navair_navy_mil_gnews",
+   "name": "美海军航空系统司令部（NAVAIR）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Anavair.navy.mil",
+   "mode": "http",
+   "section": "舰船"
+  },
+  {
+   "id": "eda_europa_eu_gnews",
+   "name": "欧洲防务局（EDA）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aeda.europa.eu",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "socom_mil_gnews",
+   "name": "美国特种作战司令部（SOCOM）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asocom.mil",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "elbitsystems_com_gnews",
+   "name": "埃尔比特系统（Elbit Systems）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aelbitsystems.com",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "rafael_co_il_gnews",
+   "name": "拉斐尔（Rafael）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Arafael.co.il",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "navy_mil_gnews",
+   "name": "美国海军（US Navy）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Anavy.mil",
+   "mode": "http",
+   "section": "舰船"
+  },
+  {
+   "id": "x_ai_gnews",
+   "name": "艾克斯人工智能（xAI）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ax.ai",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "scale_com_gnews",
+   "name": "规模人工智能（Scale AI）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ascale.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "sibat_mod_gov_il_gnews",
+   "name": "以色列国防出口署（SIBAT）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asibat.mod.gov.il",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "israeldefense_co_il_gnews",
+   "name": "以色列防务（Israel Defense）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aisraeldefense.co.il",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "mistral_ai_gnews",
+   "name": "米斯特拉尔人工智能（Mistral AI）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Amistral.ai",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "nist_gov_gnews",
+   "name": "美国国家标准与技术研究院（NIST）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Anist.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "aselsan_com_gnews",
+   "name": "阿塞尔桑（Aselsan）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aaselsan.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "gsa_gov_gnews",
+   "name": "美国总务管理局（GSA）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Agsa.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "saab_com_gnews",
+   "name": "萨博（Saab）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asaab.com",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "fedscoop_com_gnews",
+   "name": "联邦快讯（FedScoop）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Afedscoop.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "nextgov_com_gnews",
+   "name": "下一代政府（Nextgov）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Anextgov.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "baykartech_com_gnews",
+   "name": "拜卡（Baykar）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Abaykartech.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "bel_india_in_gnews",
+   "name": "巴拉特电子（BEL）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Abel-india.in",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "quantum_systems_com_gnews",
+   "name": "量子系统（Quantum Systems）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aquantum-systems.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "hanwhaaerospace_com_gnews",
+   "name": "韩华航空航天（Hanwha Aerospace）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ahanwhaaerospace.com",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "hanwhasystems_com_gnews",
+   "name": "韩华系统（Hanwha Systems）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ahanwhasystems.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "fmv_se_gnews",
+   "name": "瑞典国防物资局（FMV）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Afmv.se",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "ssb_gov_tr_gnews",
+   "name": "土耳其国防工业局（SSB）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Assb.gov.tr",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "defence_ua_com_gnews",
+   "name": "防务快报（Defense Express）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adefence-ua.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "armyrecognition_com_gnews",
+   "name": "陆军识别（Army Recognition）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aarmyrecognition.com",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "primer_ai_gnews",
+   "name": "普里默（Primer）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aprimer.ai",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "recordedfuture_com_gnews",
+   "name": "记录未来（Recorded Future）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Arecordedfuture.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "vannevarlabs_com_gnews",
+   "name": "万尼瓦尔实验室（Vannevar Labs）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Avannevarlabs.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "nso_nato_int_gnews",
+   "name": "北约标准化局（NSO）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Anso.nato.int",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "iqt_org_gnews",
+   "name": "因库特尔（In-Q-Tel）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aiqt.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "quicksearch_dla_mil_gnews",
+   "name": "美军标准检索库（ASSIST）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aquicksearch.dla.mil",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "usaspending_gov_gnews",
+   "name": "美国联邦支出库（USAspending）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ausaspending.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "cordis_europa_eu_gnews",
+   "name": "欧盟研发信息库（CORDIS）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acordis.europa.eu",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "web_archive_org_gnews",
+   "name": "互联网档案馆（Internet Archive）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aweb.archive.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "dia_mil_gnews",
+   "name": "美国国防情报局（DIA）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adia.mil",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "nvd_nist_gov_gnews",
+   "name": "美国国家漏洞库（NVD）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Anvd.nist.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "blog_palantir_com_gnews",
+   "name": "帕兰提尔博客（Palantir）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ablog.palantir.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "defence_industry_space_ec_europa_eu_gnews",
+   "name": "欧盟防务工业与航天司（DEFIS）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adefence-industry-space.ec.europa.eu",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "palantir_com_gnews",
+   "name": "帕兰提尔（Palantir）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Apalantir.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "ncia_nato_int_gnews",
+   "name": "北约通信与信息局（NCIA）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ancia.nato.int",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "investors_palantir_com_gnews",
+   "name": "帕兰提尔投资者关系（Palantir）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ainvestors.palantir.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "airuniversity_af_edu_gnews",
+   "name": "美国空天力量期刊（Air University）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aairuniversity.af.edu",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "nga_mil_gnews",
+   "name": "美国国家地理空间情报局（NGA）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Anga.mil",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "war_gov_gnews",
+   "name": "美国战争部合同公告（DoW）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Awar.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "ai_mil_gnews",
+   "name": "美国首席数字与人工智能办公室（CDAO）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aai.mil",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "gao_gov_gnews",
+   "name": "美国政府问责局（GAO）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Agao.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "comptroller_war_gov_gnews",
+   "name": "美国防部预算论证库（Comptroller）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acomptroller.war.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "applytosupply_digitalmarketplace_service_gov_uk_gnews",
+   "name": "英国数字市场档案（Palantir）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aapplytosupply.digitalmarketplace.service.gov.uk",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "diu_mil_gnews",
+   "name": "美国国防创新单元（DIU）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adiu.mil",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "muckrock_com_gnews",
+   "name": "马克洛克信息公开平台（MuckRock）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Amuckrock.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "janes_com_gnews",
+   "name": "简氏防务（Janes）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ajanes.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "anduril_com_gnews",
+   "name": "安杜里尔（Anduril）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aanduril.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "army_mil_gnews",
+   "name": "美国陆军（US Army）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aarmy.mil",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "af_mil_gnews",
+   "name": "美国空军（US Air Force）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aaf.mil",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "helsing_ai_gnews",
+   "name": "赫尔辛（Helsing）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ahelsing.ai",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "bmvg_de_gnews",
+   "name": "德国国防部（BMVg）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Abmvg.de",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "defense_gouv_fr_gnews",
+   "name": "法国国防部（MoD France）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adefense.gouv.fr",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "ntrs_nasa_gov_gnews",
+   "name": "NASA技术报告库NTRS（NASA Technical Reports Server）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Antrs.nasa.gov",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "publications_sto_nato_int_gnews",
+   "name": "北约科技组织出版物库STO（NATO Science and Technology Organization）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Apublications.sto.nato.int",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "dlr_de_gnews",
+   "name": "德国航空航天中心DLR（Deutsches Zentrum für Luft- und Raumfahrt）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adlr.de",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "aerospacelab_onera_fr_gnews",
+   "name": "法国航空航天研究院期刊AerospaceLab（ONERA AerospaceLab Journal）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aaerospacelab.onera.fr",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "icas_org_gnews",
+   "name": "国际航空科学大会论文集ICAS（International Council of the Aeronautical Sciences）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aicas.org",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "openap_dev_gnews",
+   "name": "开放飞机性能模型OpenAP（Open Aircraft Performance Model）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aopenap.dev",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "contentzone_eurocontrol_int_gnews",
+   "name": "欧洲空管性能数据库APD（EUROCONTROL Aircraft Performance Database）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acontentzone.eurocontrol.int",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "tc_canada_ca_gnews",
+   "name": "加拿大交通部TC（Transport Canada）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Atc.canada.ca",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "faa_gov_gnews",
+   "name": "FAA飞机特性数据库ACD（FAA Aircraft Characteristics Database）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Afaa.gov",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "caa_co_uk_gnews",
+   "name": "英国民航局CAA（UK Civil Aviation Authority）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acaa.co.uk",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "caas_gov_sg_gnews",
+   "name": "新加坡民航局CAAS（Civil Aviation Authority of Singapore）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acaas.gov.sg",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "gov_br_gnews",
+   "name": "巴西国家民航局ANAC（Agência Nacional de Aviação Civil）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Agov.br",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "mlit_go_jp_gnews",
+   "name": "日本国土交通省航空局JCAB（Japan Civil Aviation Bureau）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Amlit.go.jp",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "airfoiltools_com_gnews",
+   "name": "在线翼型数据库AirfoilTools（Airfoil Tools）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aairfoiltools.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "m_selig_ae_illinois_edu_gnews",
+   "name": "伊利诺伊大学应用气动学组UIUC（University of Illinois Urbana-Champaign Applied Aerodynamics Group）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Am-selig.ae.illinois.edu",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "apcprop_com_gnews",
+   "name": "APC螺旋桨性能数据库（APC Propellers）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aapcprop.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "tmbwg_github_io_gnews",
+   "name": "NASA湍流模型资源TMR（NASA Turbulence Modeling Resource）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Atmbwg.github.io",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "commonresearchmodel_larc_nasa_gov_gnews",
+   "name": "NASA通用研究模型风洞数据CRM（NASA Common Research Model）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acommonresearchmodel.larc.nasa.gov",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "cfd_mace_manchester_ac_uk_gnews",
+   "name": "欧洲湍流研究共同体案例库ERCOFTAC（European Research Community on Flow, Turbulence and Combustion）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acfd.mace.manchester.ac.uk",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "propfolio_live_gnews",
+   "name": "螺旋桨性能数据库PropFolio（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Apropfolio.live",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "foil_tools_gnews",
+   "name": "在线翼型极曲线库FoilTools（foil.tools）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Afoil.tools",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "pdas_com_gnews",
+   "name": "公共领域航空软件站PDAS（Public Domain Aeronautical Software）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Apdas.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "unmannedsystemstechnology_com_gnews",
+   "name": "无人系统技术推进系统目录UST（Unmanned Systems Technology）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aunmannedsystemstechnology.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "database_tytorobotics_com_gnews",
+   "name": "无人机动力系统实测数据库Tyto（Tyto Robotics Database）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adatabase.tytorobotics.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "ndupress_ndu_edu_gnews",
+   "name": "美国国防大学出版社（NDU Press）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Andupress.ndu.edu",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "press_armywarcollege_edu_gnews",
+   "name": "美国陆军战争学院出版社（AWC Press）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Apress.armywarcollege.edu",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "developer_anduril_com_gnews",
+   "name": "安杜里尔开发者站（Anduril）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adeveloper.anduril.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "uavpropulsiontech_com_gnews",
+   "name": "无人机动力装置目录UAVPropulsionTech（UAV Propulsion Tech）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Auavpropulsiontech.com",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "iiss_org_gnews",
+   "name": "国际战略研究所（IISS）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aiiss.org",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "celestrak_org_gnews",
+   "name": "天体轨道库（CelesTrak）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acelestrak.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "space_track_org_gnews",
+   "name": "太空跟踪编目（Space-Track）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aspace-track.org",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "csbaonline_org_gnews",
+   "name": "战略与预算评估中心（CSBA）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acsbaonline.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "cnas_org_gnews",
+   "name": "新美国安全中心（CNAS）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acnas.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "rusi_org_gnews",
+   "name": "英国皇家联合军种研究所（RUSI）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Arusi.org",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "lostarmour_info_gnews",
+   "name": "失落装甲战损库（Lostarmour）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Alostarmour.info",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "japcc_org_gnews",
+   "name": "联合空中力量能力中心（JAPCC）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ajapcc.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "armed_services_senate_gov_gnews",
+   "name": "美国参议院军事委员会（SASC）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aarmed-services.senate.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "eeas_europa_eu_gnews",
+   "name": "欧盟对外行动署（EEAS）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aeeas.europa.eu",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "armedservices_house_gov_gnews",
+   "name": "美国众议院军事委员会（HASC）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aarmedservices.house.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "understandingwar_org_gnews",
+   "name": "战争研究所（ISW）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aunderstandingwar.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "crsreports_congress_gov_gnews",
+   "name": "美国国会研究服务处（CRS）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acrsreports.congress.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "sipri_org_gnews",
+   "name": "斯德哥尔摩国际和平研究所（SIPRI）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asipri.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "nato_int_gnews",
+   "name": "北大西洋公约组织（NATO）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Anato.int",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "ucdp_uu_se_gnews",
+   "name": "乌普萨拉冲突数据计划（UCDP）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aucdp.uu.se",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "secretprojects_co_uk_gnews",
+   "name": "秘密项目论坛（Secret Projects）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asecretprojects.co.uk",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "airwars_org_gnews",
+   "name": "空袭监测机构（Airwars）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aairwars.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "darpa_mil_gnews",
+   "name": "美国国防高级研究计划局（DARPA）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adarpa.mil",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "rand_org_gnews",
+   "name": "兰德公司（RAND）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Arand.org",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "starlink_com_gnews",
+   "name": "星链（Starlink）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Astarlink.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "nasaspaceflight_com_gnews",
+   "name": "航天新闻网（NASASpaceflight）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Anasaspaceflight.com",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "planet4589_org_gnews",
+   "name": "麦克道尔太空报告（McDowell）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aplanet4589.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "space_skyrocket_de_gnews",
+   "name": "冈特航天器指南（Gunter）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aspace.skyrocket.de",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "spacex_com_gnews",
+   "name": "太空探索技术公司（SpaceX）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aspacex.com",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "satobs_org_gnews",
+   "name": "视觉卫星观测档案（SeeSat-L）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asatobs.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "swfound_org_gnews",
+   "name": "安全世界基金会（SWF）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aswfound.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "thespacereview_com_gnews",
+   "name": "太空评论（The Space Review）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Athespacereview.com",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "ecalc_ch_gnews",
+   "name": "eCalc电驱动系统选型计算平台（eCalc）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aecalc.ch",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "russianspaceweb_com_gnews",
+   "name": "俄罗斯航天网（RussianSpaceWeb）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Arussianspaceweb.com",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "flugzeuginfo_net_gnews",
+   "name": "飞机图鉴网站Flugzeuginfo（flugzeuginfo.net）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aflugzeuginfo.net",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "skybrary_aero_gnews",
+   "name": "航空安全知识库SKYbrary（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Askybrary.aero",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "aircraft_airbus_com_gnews",
+   "name": "空客公司Airbus（Airbus S.A.S.）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aaircraft.airbus.com",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "easa_europa_eu_gnews",
+   "name": "EASA型号合格证数据单TCDS（EASA Type-Certificate Data Sheets）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aeasa.europa.eu",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "airfolio_live_gnews",
+   "name": "翼型数据库与性能预测AirFolio（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aairfolio.live",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "uav_net_gnews",
+   "name": "无人机数据库与法规库UAV.net（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Auav.net",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "grc_nasa_gov_gnews",
+   "name": "NASA气动学入门指南BGA（NASA Beginner's Guide to Aeronautics）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Agrc.nasa.gov",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "dronecompare_org_gnews",
+   "name": "无人机规格对比数据集DroneCompare（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adronecompare.org",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "dronestrike_com_gnews",
+   "name": "军用无人机数据库DroneStrike（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adronestrike.com",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "dehavilland_com_gnews",
+   "name": "德哈维兰加拿大公司DeHavilland（De Havilland Canada）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adehavilland.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "atr_aircraft_com_gnews",
+   "name": "ATR涡桨飞机公司ATR（Avions de Transport Régional）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aatr-aircraft.com",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "data_nasa_gov_gnews",
+   "name": "NASA开放数据门户（NASA Open Data Portal）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adata.nasa.gov",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "northropgrumman_com_gnews",
+   "name": "诺斯罗普格鲁曼公司NorthropGrumman（Northrop Grumman）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Anorthropgrumman.com",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "textronsystems_com_gnews",
+   "name": "德事隆系统公司TextronSystems（Textron Systems）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Atextronsystems.com",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "pilatus_aircraft_com_gnews",
+   "name": "皮拉图斯飞机公司Pilatus（Pilatus Aircraft）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Apilatus-aircraft.com",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "insitu_com_gnews",
+   "name": "波音英斯图公司Insitu（Boeing Insitu）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ainsitu.com",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "lockheedmartin_com_gnews",
+   "name": "洛克希德马丁与西科斯基公司LockheedMartin（Lockheed Martin and Sikorsky）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Alockheedmartin.com",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "ga_asi_com_gnews",
+   "name": "通用原子航空系统公司GA-ASI（General Atomics Aeronautical Systems）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aga-asi.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "diamondaircraft_com_gnews",
+   "name": "钻石飞机工业公司Diamond（Diamond Aircraft Industries）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adiamondaircraft.com",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "avinc_com_gnews",
+   "name": "宇航环境公司AeroVironment（AeroVironment Inc.）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aavinc.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "airbus_com_gnews",
+   "name": "空客直升机公司AirbusHelicopters（Airbus Helicopters）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aairbus.com",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "rheinmetall_com_gnews",
+   "name": "莱茵金属公司Rheinmetall（Rheinmetall AG）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Arheinmetall.com",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "kratosdefense_com_gnews",
+   "name": "奎托斯防务公司Kratos（Kratos Defense and Security Solutions）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Akratosdefense.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "alphaunmannedsystems_com_gnews",
+   "name": "阿尔法无人系统公司Alpha（Alpha Unmanned Systems）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aalphaunmannedsystems.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "flyrotax_com_gnews",
+   "name": "罗泰克斯发动机公司Rotax（BRP-Rotax）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aflyrotax.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "hirthengines_com_gnews",
+   "name": "希尔特发动机公司Hirth（Hirth Engines）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ahirthengines.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "tekever_com_gnews",
+   "name": "泰克威公司TEKEVER（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Atekever.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "h3x_tech_gnews",
+   "name": "H3X高效电机公司H3X（H3X Technologies）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ah3x.tech",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "limflug_de_gnews",
+   "name": "林巴赫航空发动机公司Limbach（Limbach Flugmotoren）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Alimflug.de",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "innov8tivedesigns_com_gnews",
+   "name": "电机螺旋桨性能图表库Innov8tive（Innov8tive Designs）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ainnov8tivedesigns.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "skypower_online_gnews",
+   "name": "天空动力国际公司SkyPower（Sky Power International）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Askypower.online",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "suter_industries_ch_gnews",
+   "name": "苏特工业公司Suter（Suter Industries）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asuter-industries.ch",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "amtjets_com_gnews",
+   "name": "AMT荷兰发动机公司AMT（Advanced Micro Turbines）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aamtjets.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "plettenbergmotors_com_gnews",
+   "name": "普莱滕贝格电机公司Plettenberg（Plettenberg Motors）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aplettenbergmotors.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "jetcat_de_gnews",
+   "name": "喷猫涡轮发动机公司JetCat（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ajetcat.de",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "ecfr_gov_gnews",
+   "name": "eCFR联邦法规电子版（Electronic Code of Federal Regulations）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aecfr.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "bigfoil_com_gnews",
+   "name": "翼型聚合数据库BigFoil（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Abigfoil.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "h3dynamics_com_gnews",
+   "name": "H3动力公司H3Dynamics（H3 Dynamics）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ah3dynamics.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "discover_dtic_mil_gnews",
+   "name": "美国国防技术信息中心DTIC（Defense Technical Information Center）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adiscover.dtic.mil",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "mejzlik_eu_gnews",
+   "name": "梅兹利克螺旋桨公司Mejzlik（Mejzlik Propellers）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Amejzlik.eu",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "hfe_aero_gnews",
+   "name": "HFE国际发动机公司HFE（HFE International）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ahfe.aero",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "web_mit_edu_gnews",
+   "name": "麻省理工气动分析工具XFOIL-AVL（XFOIL and AVL）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aweb.mit.edu",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "everyspec_com_gnews",
+   "name": "军标与联邦标准镜像库EverySpec（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aeveryspec.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "alvaindustries_com_gnews",
+   "name": "ALVA工业电机公司ALVA（ALVA Industries）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aalvaindustries.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "jarus_rpas_org_gnews",
+   "name": "无人机系统规章联合当局JARUS（Joint Authorities for Rulemaking of Unmanned Systems）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ajarus-rpas.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "faculty_nps_edu_gnews",
+   "name": "Jenn雷达散射个人网站dcjenn（dcjenn.com）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Afaculty.nps.edu",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "aiaa_hlpw_org_gnews",
+   "name": "AIAA高升力预测研讨会HLPW（AIAA High Lift Prediction Workshop）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aaiaa-hlpw.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "torroja_dmt_upm_es_gnews",
+   "name": "AGARD湍流算例库（Advisory Group for Aerospace Research and Development）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Atorroja.dmt.upm.es",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "cfd_online_com_gnews",
+   "name": "CFD在线百科验证算例库CFD-Wiki（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acfd-online.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "rotorcraft_arc_nasa_gov_gnews",
+   "name": "NASA旋翼机研究网站（NASA Rotorcraft）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Arotorcraft.arc.nasa.gov",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "ieee_dataport_org_gnews",
+   "name": "奥斯汀RCS基准测试集AustinRCS（Austin RCS Benchmark Suite）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aieee-dataport.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "ii_vi_com_gnews",
+   "name": "二六相干光电公司II-VI（II-VI Coherent）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aii-vi.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "masttechnologies_com_gnews",
+   "name": "MAST技术公司MAST（MAST Technologies）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Amasttechnologies.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "flir_com_gnews",
+   "name": "FLIR热像仪产品线FLIR（Teledyne FLIR）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aflir.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "materion_com_gnews",
+   "name": "美题隆材料公司Materion（Materion Corporation）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Amaterion.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "amta_org_gnews",
+   "name": "天线测量技术协会AMTA（Antenna Measurement Techniques Association）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aamta.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "laird_com_gnews",
+   "name": "莱尔德高性能材料公司Laird（Laird Performance Materials）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Alaird.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "forum_warthunder_com_gnews",
+   "name": "战争雷霆官方论坛（War Thunder）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aforum.warthunder.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "armyupress_army_mil_gnews",
+   "name": "美国陆军大学出版社（AUP）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aarmyupress.army.mil",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "armypubs_army_mil_gnews",
+   "name": "美国陆军出版局（APD）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aarmypubs.army.mil",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "ppg_com_gnews",
+   "name": "PPG工业涂料公司PPG（PPG Industries）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Appg.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "fas_org_gnews",
+   "name": "美国科学家联盟（FAS）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Afas.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "defencetalk_com_gnews",
+   "name": "防务对话论坛（DefenceTalk）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adefencetalk.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "publicintelligence_net_gnews",
+   "name": "公开情报资料库（Public Intelligence）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Apublicintelligence.net",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "jcs_mil_gnews",
+   "name": "美国参谋长联席会议条令（JCS）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ajcs.mil",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "marines_mil_gnews",
+   "name": "美国海军陆战队条令（USMC）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Amarines.mil",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "digital_commons_usnwc_edu_gnews",
+   "name": "美国海军战争学院数字库（NWC）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adigital-commons.usnwc.edu",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "globalsecurity_org_gnews",
+   "name": "全球安全资料库（GlobalSecurity）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aglobalsecurity.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "lieber_westpoint_edu_gnews",
+   "name": "利伯战争法研究所（Lieber）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Alieber.westpoint.edu",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "longwarjournal_org_gnews",
+   "name": "长期战争期刊（LWJ）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Alongwarjournal.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "cna_org_gnews",
+   "name": "美国海军分析中心（CNA）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acna.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "home_army_mil_gnews",
+   "name": "美国陆军航空卓越中心（USAACE）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ahome.army.mil",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "dronewars_net_gnews",
+   "name": "无人机战争英国（Drone Wars UK）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adronewars.net",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "uasvision_com_gnews",
+   "name": "无人机视界（UAS Vision）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Auasvision.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "dote_osd_mil_gnews",
+   "name": "美国国防部试验鉴定局（DOT&E）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adote.osd.mil",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "sketchfab_com_gnews",
+   "name": "斯基奇法布模型平台（Sketchfab）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asketchfab.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "icao_int_gnews",
+   "name": "国际民航组织（ICAO）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aicao.int",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "geoconfirmed_org_gnews",
+   "name": "地理确认（GeoConfirmed）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ageoconfirmed.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "criticalthreats_org_gnews",
+   "name": "关键威胁项目（Critical Threats）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acriticalthreats.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "dodig_mil_gnews",
+   "name": "美国国防部监察长（DODIG）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adodig.mil",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "cbo_gov_gnews",
+   "name": "美国国会预算局（CBO）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acbo.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "dsca_mil_gnews",
+   "name": "美国国防安全合作局（DSCA）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adsca.mil",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "swp_berlin_org_gnews",
+   "name": "德国国际与安全事务研究所（SWP）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aswp-berlin.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "usmcu_edu_gnews",
+   "name": "美国海军陆战队大学（MCU）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ausmcu.edu",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "nps_edu_gnews",
+   "name": "美国海军研究生院（NPS）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Anps.edu",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "auvsi_org_gnews",
+   "name": "美国无人系统协会（AUVSI）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aauvsi.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "iridium_com_gnews",
+   "name": "铱星通信（Iridium）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Airidium.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "cuashub_com_gnews",
+   "name": "反无人机门户（C-UAS Hub）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acuashub.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "diana_nato_int_gnews",
+   "name": "北约防务创新加速器（DIANA）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adiana.nato.int",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "afsim_com_gnews",
+   "name": "任务仿真框架（AFSIM）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aafsim.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "nro_gov_gnews",
+   "name": "美国国家侦察局（NRO）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Anro.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "militaryland_net_gnews",
+   "name": "乌克兰军事编成（Militaryland）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Amilitaryland.net",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "tak_gov_gnews",
+   "name": "战术态势工具（TAK）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Atak.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "mitre_org_gnews",
+   "name": "米特尔研究院（MITRE）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Amitre.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "liveuamap_com_gnews",
+   "name": "实时冲突地图（Liveuamap）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aliveuamap.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "sigidwiki_com_gnews",
+   "name": "信号识别维基（SigIDWiki）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asigidwiki.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "fpds_gov_gnews",
+   "name": "联邦采购数据系统（FPDS）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Afpds.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "crows_org_gnews",
+   "name": "电子战协会（AOC）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acrows.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "px4_io_gnews",
+   "name": "开源飞控（PX4）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Apx4.io",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "stacspec_org_gnews",
+   "name": "时空资产目录标准（STAC）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Astacspec.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "ardupilot_org_gnews",
+   "name": "阿杜派洛特飞控（ArduPilot）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aardupilot.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "earthexplorer_usgs_gov_gnews",
+   "name": "美国地质调查局影像库（USGS）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aearthexplorer.usgs.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "browser_dataspace_copernicus_eu_gnews",
+   "name": "哥白尼影像浏览器（Copernicus Browser）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Abrowser.dataspace.copernicus.eu",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "search_asf_alaska_edu_gnews",
+   "name": "阿拉斯加卫星雷达数据（ASF）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asearch.asf.alaska.edu",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "dataspace_copernicus_eu_gnews",
+   "name": "哥白尼数据空间（Copernicus）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adataspace.copernicus.eu",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "droneshield_com_gnews",
+   "name": "无人机盾（DroneShield）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adroneshield.com",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "opensky_network_org_gnews",
+   "name": "开放天空网络（OpenSky）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aopensky-network.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "drdo_gov_in_gnews",
+   "name": "印度国防研发组织（DRDO）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adrdo.gov.in",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "hensoldt_net_gnews",
+   "name": "亨索尔特（HENSOLDT）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ahensoldt.net",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "robinradar_com_gnews",
+   "name": "罗宾雷达（Robin Radar）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Arobinradar.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "marinetraffic_com_gnews",
+   "name": "全球船舶追踪（MarineTraffic）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Amarinetraffic.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "l3harris_com_gnews",
+   "name": "哈里斯科技（L3Harris）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Al3harris.com",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "rtx_com_gnews",
+   "name": "雷神技术（RTX）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Artx.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "saic_com_gnews",
+   "name": "科学应用国际公司（SAIC）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asaic.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "boozallen_com_gnews",
+   "name": "博思艾伦（Booz Allen）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aboozallen.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "afa_org_gnews",
+   "name": "美国空军协会（AFA）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aafa.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "insideunmannedsystems_com_gnews",
+   "name": "无人系统内情（Inside Unmanned）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ainsideunmannedsystems.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "eurosatory_com_gnews",
+   "name": "欧洲防务展（Eurosatory）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aeurosatory.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "ausa_org_gnews",
+   "name": "美国陆军协会（AUSA）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aausa.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "auterion_com_gnews",
+   "name": "奥泰里昂无人机软件（Auterion）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aauterion.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "ansys_com_gnews",
+   "name": "轨道任务分析软件（Ansys STK）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aansys.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "dst_defence_gov_au_gnews",
+   "name": "澳大利亚国防科技集团（DSTG）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adst.defence.gov.au",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "add_re_kr_gnews",
+   "name": "韩国国防科学研究所（ADD）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aadd.re.kr",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "afwerx_com_gnews",
+   "name": "美国空军创新中心（AFWERX）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aafwerx.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "prozorro_gov_ua_gnews",
+   "name": "乌克兰公开采购平台（Prozorro）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aprozorro.gov.ua",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "jhuapl_edu_gnews",
+   "name": "约翰霍普金斯应用物理实验室（APL）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ajhuapl.edu",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "mod_gov_il_gnews",
+   "name": "以色列国防研发局（DDR&D）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Amod.gov.il",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "ll_mit_edu_gnews",
+   "name": "林肯实验室（MIT LL）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3All.mit.edu",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "ida_org_gnews",
+   "name": "国防分析研究所（IDA）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aida.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "congress_gov_gnews",
+   "name": "美国国会法案库（Congress）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acongress.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "dau_edu_gnews",
+   "name": "美国国防采办大学（DAU）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adau.edu",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "pmddtc_state_gov_gnews",
+   "name": "美国国防贸易管制局（DDTC）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Apmddtc.state.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "ofac_treasury_gov_gnews",
+   "name": "美国财政部外国资产控制办公室（OFAC）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aofac.treasury.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "earthdata_nasa_gov_gnews",
+   "name": "美国航天局对地观测数据（NASA）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aearthdata.nasa.gov",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "neros_tech_gnews",
+   "name": "尼罗斯无人机（Neros）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aneros.tech",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "machindustries_com_gnews",
+   "name": "马赫工业（Mach Industries）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Amachindustries.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "n2yo_com_gnews",
+   "name": "卫星过境追踪（N2YO）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3An2yo.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "sea_machines_com_gnews",
+   "name": "海机自主船舶（Sea Machines）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asea-machines.com",
+   "mode": "http",
+   "section": "舰船"
+  },
+  {
+   "id": "sudanwarmonitor_com_gnews",
+   "name": "苏丹战争观察（Sudan War Monitor）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asudanwarmonitor.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "frontelligence_substack_com_gnews",
+   "name": "前线情报（Frontelligence）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Afrontelligence.substack.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "federalregister_gov_gnews",
+   "name": "美国联邦公报（Federal Register）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Afederalregister.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "heavens_above_com_gnews",
+   "name": "卫星过境预报（Heavens-Above）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aheavens-above.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "sda_mil_gnews",
+   "name": "美国太空发展局（SDA）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asda.mil",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "comspoc_com_gnews",
+   "name": "太空态势感知公司（COMSPOC）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acomspoc.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "gps_gov_gnews",
+   "name": "美国全球定位系统（GPS）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Agps.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "mda_mil_gnews",
+   "name": "美国导弹防御局（MDA）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Amda.mil",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "cybercom_mil_gnews",
+   "name": "美国网络司令部（CYBERCOM）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acybercom.mil",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "attack_mitre_org_gnews",
+   "name": "攻击战术知识库（ATT&CK）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aattack.mitre.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "disa_mil_gnews",
+   "name": "美国国防信息系统局（DISA）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adisa.mil",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "dla_mil_gnews",
+   "name": "美国国防后勤局（DLA）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adla.mil",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "trmc_osd_mil_gnews",
+   "name": "美国试验资源管理中心（TRMC）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Atrmc.osd.mil",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "business_defense_gov_gnews",
+   "name": "美国国防工业基础网（Defense Business）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Abusiness.defense.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "ploughshares_ca_gnews",
+   "name": "犁铧组织（Ploughshares）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aploughshares.ca",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "unidir_org_gnews",
+   "name": "联合国裁军研究所（UNIDIR）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aunidir.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "dcma_mil_gnews",
+   "name": "美国国防合同管理局（DCMA）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adcma.mil",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "unoosa_org_gnews",
+   "name": "联合国外层空间事务厅（UNOOSA）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aunoosa.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "spacewerx_us_gnews",
+   "name": "太空创新中心（SpaceWERX）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aspacewerx.us",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "armscontrol_org_gnews",
+   "name": "美国军控协会（ACA）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aarmscontrol.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "milremrobotics_com_gnews",
+   "name": "米尔雷姆机器人（Milrem Robotics）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Amilremrobotics.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "asc_army_mil_gnews",
+   "name": "美国陆军保障司令部（ASC）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aasc.army.mil",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "ssc_spaceforce_mil_gnews",
+   "name": "美国太空系统司令部（SSC）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Assc.spaceforce.mil",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "sandia_gov_gnews",
+   "name": "桑迪亚国家实验室（Sandia）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asandia.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "energy_gov_gnews",
+   "name": "美国国家核安全局（NNSA）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aenergy.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "iaea_org_gnews",
+   "name": "国际原子能机构（IAEA）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aiaea.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "textron_com_gnews",
+   "name": "德事隆无人系统（Textron Systems）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Atextron.com",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "crfs_com_gnews",
+   "name": "频谱监测系统（CRFS）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acrfs.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "rohde_schwarz_com_gnews",
+   "name": "罗德与施瓦茨（Rohde & Schwarz）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Arohde-schwarz.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "dfrlab_org_gnews",
+   "name": "数字取证研究实验室（DFRLab）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adfrlab.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "afotec_af_mil_gnews",
+   "name": "美国空军作战试验鉴定中心（AFOTEC）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aafotec.af.mil",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "nnss_gov_gnews",
+   "name": "内华达国家安全场址（NNSS）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Annss.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "gdmissionsystems_com_gnews",
+   "name": "通用动力任务系统（GDMS）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Agdmissionsystems.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "navsea_navy_mil_gnews",
+   "name": "美国海军海上系统司令部（NAVSEA）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Anavsea.navy.mil",
+   "mode": "http",
+   "section": "舰船"
+  },
+  {
+   "id": "atlas_elektronik_com_gnews",
+   "name": "阿特拉斯电子（Atlas Elektronik）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aatlas-elektronik.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "hii_com_gnews",
+   "name": "亨廷顿英格尔斯工业（HII）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ahii.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "kongsberg_com_gnews",
+   "name": "康斯伯格海事（Kongsberg）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Akongsberg.com",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "vectornav_com_gnews",
+   "name": "矢量导航（VectorNav）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Avectornav.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "advancednavigation_com_gnews",
+   "name": "先进导航公司（Advanced Navigation）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aadvancednavigation.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "pterodynamics_com_gnews",
+   "name": "翼变垂直起降（PteroDynamics）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Apterodynamics.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "elroyair_com_gnews",
+   "name": "埃尔罗伊（Elroy Air）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aelroyair.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "sof_news_gnews",
+   "name": "特战新闻（SOF News）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asof.news",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "maritimerobotics_com_gnews",
+   "name": "海事机器人（Maritime Robotics）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Amaritimerobotics.com",
+   "mode": "http",
+   "section": "舰船"
+  },
+  {
+   "id": "sofrep_com_gnews",
+   "name": "特战报道（SOFREP）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asofrep.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "edgecortix_com_gnews",
+   "name": "边缘AI加速器（EdgeCortix）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aedgecortix.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "spacepolicyonline_com_gnews",
+   "name": "太空政策在线（Space Policy Online）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aspacepolicyonline.com",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "sonardyne_com_gnews",
+   "name": "索纳达因（Sonardyne）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asonardyne.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "spacecom_mil_gnews",
+   "name": "美国太空司令部（USSPACECOM）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aspacecom.mil",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "govinfo_gov_gnews",
+   "name": "美国政府出版局（GPO）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Agovinfo.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "fortemtech_com_gnews",
+   "name": "福腾科技网捕系统（Fortem）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Afortemtech.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "ornl_gov_gnews",
+   "name": "橡树岭国家实验室（ORNL）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aornl.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "tritech_co_uk_gnews",
+   "name": "特里泰克水下声呐（Tritech）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Atritech.co.uk",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "ccdcoe_org_gnews",
+   "name": "北约合作网络防御卓越中心（CCDCOE）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Accdcoe.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "blighter_com_gnews",
+   "name": "布莱特监视雷达（Blighter）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ablighter.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "nlight_net_gnews",
+   "name": "恩莱特光纤激光（nLIGHT）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Anlight.net",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "epirusinc_com_gnews",
+   "name": "伊庇鲁斯高功率微波（Epirus）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aepirusinc.com",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "tradoc_army_mil_gnews",
+   "name": "美国陆军训练与条令司令部（TRADOC）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Atradoc.army.mil",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "bostonmicromachines_com_gnews",
+   "name": "波士顿微机械（Boston Micromachines）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Abostonmicromachines.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "princetel_com_gnews",
+   "name": "普林斯特尔光纤旋转关节（Princetel）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aprincetel.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "ideaforgetech_com_gnews",
+   "name": "创意锻造无人机（ideaForge）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aideaforgetech.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "glenair_com_gnews",
+   "name": "格雷尔军规连接器（Glenair）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aglenair.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "rgnext_com_gnews",
+   "name": "靶场运营（RGNext）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Argnext.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "zentechnologies_com_gnews",
+   "name": "禅防务科技（Zen Technologies）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Azentechnologies.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "crunchbase_com_gnews",
+   "name": "创投并购数据库（Crunchbase）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acrunchbase.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "hermeus_com_gnews",
+   "name": "赫墨斯高超声速（Hermeus）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ahermeus.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "voragotech_com_gnews",
+   "name": "沃拉戈抗辐照芯片（Vorago）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Avoragotech.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "kearfott_com_gnews",
+   "name": "基尔福特惯导（Kearfott）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Akearfott.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "aftc_af_mil_gnews",
+   "name": "美国空军试验中心（AFTC）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aaftc.af.mil",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "gurit_com_gnews",
+   "name": "固瑞特复材（Gurit）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Agurit.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "sglcarbon_com_gnews",
+   "name": "西格里碳素（SGL Carbon）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asglcarbon.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "stratolaunch_com_gnews",
+   "name": "平流层发射（Stratolaunch）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Astratolaunch.com",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "calspan_com_gnews",
+   "name": "卡尔斯潘风洞试验（Calspan）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acalspan.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "simlat_com_gnews",
+   "name": "西姆拉特无人机仿真（Simlat）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asimlat.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "spearuav_com_gnews",
+   "name": "长矛无人机（Spear UAV）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aspearuav.com",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "cerbair_com_gnews",
+   "name": "塞尔航空（Cerbair）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acerbair.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "uvisionuav_com_gnews",
+   "name": "优视巡飞弹（UVision）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Auvisionuav.com",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "openworksengineering_com_gnews",
+   "name": "欧朋沃克斯网捕（OpenWorks）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aopenworksengineering.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "knds_com_gnews",
+   "name": "法德地面系统集团（KNDS）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aknds.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "ctc_westpoint_edu_gnews",
+   "name": "西点反恐中心（CTC）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Actc.westpoint.edu",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "psicorp_com_gnews",
+   "name": "物理科学公司（Physical Sciences）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Apsicorp.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "sbg_systems_com_gnews",
+   "name": "艾斯比吉系统（SBG Systems）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asbg-systems.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "boeing_com_gnews",
+   "name": "波音定向能（Boeing）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aboeing.com",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "hexcel_com_gnews",
+   "name": "赫氏复材（Hexcel）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ahexcel.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "inertiallabs_com_gnews",
+   "name": "惯性实验室（Inertial Labs）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ainertiallabs.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "iosb_fraunhofer_de_gnews",
+   "name": "弗劳恩霍夫光电系统研究所（IOSB）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aiosb.fraunhofer.de",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "echodyne_com_gnews",
+   "name": "回声达因雷达（Echodyne）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aechodyne.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "nuair_org_gnews",
+   "name": "东北无人机空域走廊（NUAIR）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Anuair.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "ffi_no_gnews",
+   "name": "挪威国防研究所（FFI）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Affi.no",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "qinetiq_com_gnews",
+   "name": "英国奎奈蒂克（QinetiQ）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aqinetiq.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "itea_org_gnews",
+   "name": "国际试验鉴定协会（ITEA）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aitea.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "amentum_com_gnews",
+   "name": "阿门图姆技术服务（Amentum）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aamentum.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "chelton_com_gnews",
+   "name": "切尔顿天线（Chelton）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Achelton.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "department13_com_gnews",
+   "name": "第十三部反无人机（Department 13）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adepartment13.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "sncorp_com_gnews",
+   "name": "内华达山脉公司（SNC）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asncorp.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "v2x_com_gnews",
+   "name": "维克斯基地保障（V2X）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Av2x.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "sierraolympia_com_gnews",
+   "name": "塞拉奥林匹亚光电吊舱（Sierra Olympia）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asierraolympia.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "logostech_net_gnews",
+   "name": "标识科技（Logos Technologies）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Alogostech.net",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "assureuas_org_gnews",
+   "name": "无人机系统安全联盟（ASSURE）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aassureuas.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "dhs_gov_gnews",
+   "name": "美国国土安全部科技局（DHS）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adhs.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "kitware_com_gnews",
+   "name": "基特韦尔（Kitware）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Akitware.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "overwatchimaging_com_gnews",
+   "name": "守望成像（Overwatch Imaging）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aoverwatchimaging.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "embention_com_gnews",
+   "name": "恩本申飞控（Embention）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aembention.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "mhi_com_gnews",
+   "name": "三菱重工低空防御（MHI）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Amhi.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "stm_com_tr_gnews",
+   "name": "土耳其防务技术公司（STM）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Astm.com.tr",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "forumarmstrade_org_gnews",
+   "name": "军贸论坛（Forum Arms Trade）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aforumarmstrade.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "zeroavia_com_gnews",
+   "name": "零排放航空氢电推进（ZeroAvia）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Azeroavia.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "science_house_gov_gnews",
+   "name": "美国众议院科学空间与技术委员会（SST）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ascience.house.gov",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "lightpath_com_gnews",
+   "name": "光路红外光学（LightPath）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Alightpath.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "eos_aus_com_gnews",
+   "name": "澳大利亚光电系统（EOS）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aeos-aus.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "metalsharkboats_com_gnews",
+   "name": "金属鲨鱼无人艇（Metal Shark）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ametalsharkboats.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "forcys_com_gnews",
+   "name": "福西斯水下探测（Forcys）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aforcys.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "smallarmssurvey_org_gnews",
+   "name": "小武器调查（Small Arms Survey）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asmallarmssurvey.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "andoyaspace_no_gnews",
+   "name": "安岛航天靶场（Andøya Space）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aandoyaspace.no",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "dok_ing_hr_gnews",
+   "name": "多克英排爆机器人（DOK-ING）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adok-ing.hr",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "lynred_com_gnews",
+   "name": "林雷德红外（Lynred）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Alynred.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "hdtglobal_com_gnews",
+   "name": "全球防务技术（HDT Global）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ahdtglobal.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "appliedintuition_com_gnews",
+   "name": "应用直觉（Applied Intuition）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aappliedintuition.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "defence_govt_nz_gnews",
+   "name": "新西兰国防试验（NZDF）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adefence.govt.nz",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "prattmiller_com_gnews",
+   "name": "普拉特米勒（Pratt Miller）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aprattmiller.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "krakenrobotics_com_gnews",
+   "name": "海妖机器人（Kraken Robotics）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Akrakenrobotics.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "cellula_com_gnews",
+   "name": "塞卢拉机器人（Cellula）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acellula.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "geospectrum_ca_gnews",
+   "name": "地球频谱（GeoSpectrum）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ageospectrum.ca",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "naval_group_com_gnews",
+   "name": "法国海军集团（Naval Group）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Anaval-group.com",
+   "mode": "http",
+   "section": "舰船"
+  },
+  {
+   "id": "onera_fr_gnews",
+   "name": "法国航空航天研究院（ONERA）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aonera.fr",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "nearthlab_com_gnews",
+   "name": "尼尔思无人机巡检（Nearthlab）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Anearthlab.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "soartech_com_gnews",
+   "name": "翱翔技术监督自主（SoarTech）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asoartech.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "moog_com_gnews",
+   "name": "穆格光电吊舱（Moog）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Amoog.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "mistralsolutions_com_gnews",
+   "name": "米斯特拉尔模块（Mistral）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Amistralsolutions.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "cervoz_com_gnews",
+   "name": "赛沃兹存储模块（Cervoz）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acervoz.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "pabloair_com_gnews",
+   "name": "帕布罗航空无人机（PABLO AIR）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Apabloair.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "attolloengineering_com_gnews",
+   "name": "阿托洛工程（Attollo Engineering）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aattolloengineering.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "defense_aerospace_com_gnews",
+   "name": "防务航空航天（Defense Aerospace）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adefense-aerospace.com",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "cra_com_gnews",
+   "name": "查尔斯河分析（Charles River）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acra.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "modalai_com_gnews",
+   "name": "莫达尔智能飞控（ModalAI）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Amodalai.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "paxforpeace_nl_gnews",
+   "name": "和平组织（PAX）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Apaxforpeace.nl",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "icortechnology_com_gnews",
+   "name": "艾科尔科技（ICOR Technology）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aicortechnology.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "bollingershipyards_com_gnews",
+   "name": "博林格试验采购（Bollinger）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Abollingershipyards.com",
+   "mode": "http",
+   "section": "舰船"
+  },
+  {
+   "id": "irregularwarfare_org_gnews",
+   "name": "非常规战争倡议（IWI）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Airregularwarfare.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "defensepriorities_org_gnews",
+   "name": "国防优先（Defense Priorities）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adefensepriorities.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "sky_drones_com_gnews",
+   "name": "天空无人机飞控（Sky-Drones）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asky-drones.com",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "trakkasystems_com_gnews",
+   "name": "特拉卡系统（Trakka Systems）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Atrakkasystems.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "blueprintsubsea_com_gnews",
+   "name": "蓝图水下声呐（Blueprint Subsea）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ablueprintsubsea.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "varjo_com_gnews",
+   "name": "瓦尔约XR头显（Varjo）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Avarjo.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "codaoctopus_com_gnews",
+   "name": "科达章鱼（Coda Octopus）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acodaoctopus.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "environics_fi_gnews",
+   "name": "环境仪器（Environics）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aenvironics.fi",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "stengg_com_gnews",
+   "name": "新科工程（ST Engineering）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Astengg.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "imsar_com_gnews",
+   "name": "因萨小型合成孔径雷达（ImSAR）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aimsar.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "proengin_com_gnews",
+   "name": "普罗恩金化学探测（Proengin）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aproengin.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "oceaneering_com_gnews",
+   "name": "欧申尼尔水下作业（Oceaneering）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aoceaneering.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "robonic_fi_gnews",
+   "name": "罗博尼克弹射器（Robonic）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Arobonic.fi",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "katmerciler_com_tr_gnews",
+   "name": "卡特梅尔地面系统（Katmerciler）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Akatmerciler.com.tr",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "draganfly_com_gnews",
+   "name": "德拉根弗莱回收（Draganfly）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adraganfly.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "jasco_com_gnews",
+   "name": "杰斯科声学（JASCO）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ajasco.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "sensefly_com_gnews",
+   "name": "森斯飞任务规划（SenseFly）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asensefly.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "skysafe_io_gnews",
+   "name": "天空安全（SkySafe）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Askysafe.io",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "gemsys_ca_gnews",
+   "name": "吉姆系统磁力仪（GEM Systems）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Agemsys.ca",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "spotterglobal_com_gnews",
+   "name": "全球观察者探测（Spotter Global）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aspotterglobal.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "defense_flir_com_gnews",
+   "name": "泰莱达红外防务（Teledyne FLIR Defense）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adefense.flir.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "elsight_com_gnews",
+   "name": "埃尔赛特链路（Elsight）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aelsight.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "fkie_fraunhofer_de_gnews",
+   "name": "弗劳恩霍夫通信研究所（FKIE）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Afkie.fraunhofer.de",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "dedrone_com_gnews",
+   "name": "迪德龙（Dedrone）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adedrone.com",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "exosens_com_gnews",
+   "name": "埃克索森斯光电（Exosens）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aexosens.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "american_robotics_com_gnews",
+   "name": "美国机器人公司（American Robotics）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aamerican-robotics.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "forterra_com_gnews",
+   "name": "福泰拉自主系统（Forterra）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aforterra.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "klein_com_gnews",
+   "name": "克莱因海洋声呐（Klein Marine）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aklein.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "nearearth_aero_gnews",
+   "name": "近地自主飞行（Near Earth Autonomy）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Anearearth.aero",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "tectonicdefense_com_gnews",
+   "name": "构造防务（Tectonic Defense）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Atectonicdefense.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "silent_arrow_com_gnews",
+   "name": "静箭货运无人机（Silent Arrow）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asilent-arrow.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "scd_infrared_com_gnews",
+   "name": "半导体器件公司（SCD）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ascd-infrared.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "swarm_aero_gnews",
+   "name": "蜂群航空（Swarm Aero）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aswarm.aero",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "teledynemarine_com_gnews",
+   "name": "泰莱达海洋（Teledyne Marine）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ateledynemarine.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "tkmsgroup_com_gnews",
+   "name": "蒂森克虏伯海事系统（TKMS）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Atkmsgroup.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "appliedenergetics_com_gnews",
+   "name": "应用能量公司（Applied Energetics）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aappliedenergetics.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "volatusaerospace_com_gnews",
+   "name": "沃拉图斯航空（Volatus Aerospace）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Avolatusaerospace.com",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "all_space_gnews",
+   "name": "全空间相控阵（All.Space）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aall.space",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "ar_admin_ch_gnews",
+   "name": "瑞士国防采办局（armasuisse）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aar.admin.ch",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "aresys_it_gnews",
+   "name": "阿雷西斯遥感（ARESYS）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aaresys.it",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "asisguard_com_tr_gnews",
+   "name": "阿西斯警卫（ASISGUARD）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aasisguard.com.tr",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "autonodyne_com_gnews",
+   "name": "奥托诺丁（Autonodyne）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aautonodyne.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "austal_com_gnews",
+   "name": "奥斯塔造船（Austal）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aaustal.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "deepocean_com_gnews",
+   "name": "深海工程（Deep Ocean Engineering）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adeepocean.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "bluebird_uav_com_gnews",
+   "name": "蓝鸟无人机（BlueBird Aero Systems）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Abluebird-uav.com",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "capellaspace_com_gnews",
+   "name": "卡佩拉航天（Capella Space）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acapellaspace.com",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "chroma_com_gnews",
+   "name": "彩谱光学（Chroma Technology）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Achroma.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "diabgroup_com_gnews",
+   "name": "戴亚布集团（Diab Group）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adiabgroup.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "deeptrekker_com_gnews",
+   "name": "深探机器人（Deep Trekker）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adeeptrekker.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "disarmament_unoda_org_gnews",
+   "name": "联合国裁军事务厅（UNODA）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adisarmament.unoda.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "dronelife_com_gnews",
+   "name": "无人机生活（DroneLife）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adronelife.com",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "drones_magazin_de_gnews",
+   "name": "德国无人机杂志（Drohnen Magazin）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adrones-magazin.de",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "garudaaerospace_com_gnews",
+   "name": "迦楼罗航空航天（Garuda Aerospace）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Agarudaaerospace.com",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "exail_com_gnews",
+   "name": "埃克赛尔（Exail）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aexail.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "eaglenxt_com_gnews",
+   "name": "鹰次无人机（EagleNXT）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aeaglenxt.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "igdefence_com_gnews",
+   "name": "印度防务（IG Defence）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aigdefence.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "hefringmarine_com_gnews",
+   "name": "赫弗林海事（Hefring Marine）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ahefringmarine.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "imar_navigation_de_gnews",
+   "name": "伊玛导航（iMAR Navigation）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aimar-navigation.de",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "kodiak_ai_gnews",
+   "name": "科迪亚克（Kodiak）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Akodiak.ai",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "matrixspace_com_gnews",
+   "name": "矩阵空间（MatrixSpace）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Amatrixspace.com",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "kollmorgen_com_gnews",
+   "name": "科尔摩根（Kollmorgen）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Akollmorgen.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "marss_com_gnews",
+   "name": "马尔斯集团（MARSS）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Amarss.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "liquid_robotics_com_gnews",
+   "name": "液体机器人（Liquid Robotics）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aliquid-robotics.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "maxtena_com_gnews",
+   "name": "麦克泰纳天线（Maxtena）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Amaxtena.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "nortekgroup_com_gnews",
+   "name": "诺泰克集团（Nortek）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Anortekgroup.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "naltec_com_gnews",
+   "name": "诺泰克（NAL Research）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Analtec.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "odu_connectors_com_gnews",
+   "name": "ODU 连接器（ODU）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aodu-connectors.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "payloadspace_com_gnews",
+   "name": "载荷空间（Payload Space）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Apayloadspace.com",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "satellitetoday_com_gnews",
+   "name": "今日卫星（Via Satellite）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asatellitetoday.com",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "q_ctrl_com_gnews",
+   "name": "量子控制（Q-CTRL）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aq-ctrl.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "saildrone_com_gnews",
+   "name": "帆船无人机（Saildrone）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asaildrone.com",
+   "mode": "http",
+   "section": "军机"
+  },
+  {
+   "id": "saabseaeye_com_gnews",
+   "name": "萨博海眼（Saab Seaeye）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asaabseaeye.com",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "quantum3d_com_gnews",
+   "name": "量子3D仿真（Quantum3D）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aquantum3d.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "sima_ai_gnews",
+   "name": "希玛AI（SiMa.ai）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asima.ai",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "sensofusion_com_gnews",
+   "name": "传感融合（Sensofusion）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asensofusion.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "smallwarsjournal_com_gnews",
+   "name": "小型战争杂志（Small Wars Journal）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Asmallwarsjournal.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "swiftships_com_gnews",
+   "name": "迅捷船厂（Swiftships）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aswiftships.com",
+   "mode": "http",
+   "section": "舰船"
+  },
+  {
+   "id": "thinkom_com_gnews",
+   "name": "薄型天线（ThinKom）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Athinkom.com",
+   "mode": "http",
+   "section": "专题"
+  },
+  {
+   "id": "thebureauinvestigates_com_gnews",
+   "name": "调查局（The Bureau of Investigative Journalism）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Athebureauinvestigates.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "dvidshub_net_gnews",
+   "name": "美国国防视觉信息分发系统（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Advidshub.net",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "unmannedairspace_info_gnews",
+   "name": "无人空域情报（Unmanned Airspace）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aunmannedairspace.info",
+   "mode": "http",
+   "section": "航天"
+  },
+  {
+   "id": "washingtontechnology_com_gnews",
+   "name": "华盛顿技术（Washington Technology）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Awashingtontechnology.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "umexabudhabi_ae_gnews",
+   "name": "阿布扎比无人系统展（UMEX）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aumexabudhabi.ae",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "woodward_com_gnews",
+   "name": "伍德沃德（Woodward）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Awoodward.com",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "esd_whs_mil_gnews",
+   "name": "DoD 指令发布站（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aesd.whs.mil",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "designation_systems_net_gnews",
+   "name": "美军火箭与导弹代号目录（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Adesignation-systems.net",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "apps_dtic_mil_gnews",
+   "name": "弹道终点效应试验报告（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aapps.dtic.mil",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "tsm_schar_gmu_edu_gnews",
+   "name": "台湾安全监测项目（TSM）数据库（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Atsm.schar.gmu.edu",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "irp_fas_org_gnews",
+   "name": "FAS情报资源计划文档库（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Airp.fas.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "iranwatch_org_gnews",
+   "name": "伊朗观察 IW (Iran Watch)（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Airanwatch.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "en_missilery_info_gnews",
+   "name": "导弹信息网【英文版】(Missilery.info EN)（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aen.missilery.info",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "arc_aiaa_org_gnews",
+   "name": "AIAA ARC论文库（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aarc.aiaa.org",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "loiteringmunitionshub_com_gnews",
+   "name": "巡飞弹情报中心(Loitering Munitions Hub)（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aloiteringmunitionshub.com",
+   "mode": "http",
+   "section": "武器动态"
+  },
+  {
+   "id": "hwjs_nvir_cn_gnews",
+   "name": "红外技术（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ahwjs.nvir.cn",
+   "mode": "http",
+   "section": "实时态势"
+  },
+  {
+   "id": "cIT",
+   "name": "冲突情报小组（CIT）",
+   "url": "https://citeam.org/feed/",
+   "section": "地区局势",
+   "mode": "http"
+  },
+  {
+   "id": "militarnyi",
+   "name": "Militarnyi",
+   "url": "https://mil.in.ua/en/feed/",
+   "section": "地区局势",
+   "mode": "http"
+  },
+  {
+   "id": "hartpunkt",
+   "name": "Hartpunkt（德）",
+   "url": "https://www.hartpunkt.de/feed/",
+   "section": "武器动态",
+   "mode": "http"
+  },
+  {
+   "id": "soldattechnik",
+   "name": "Soldat & Technik（德）",
+   "url": "https://soldat-und-technik.de/feed/",
+   "section": "武器动态",
+   "mode": "http"
+  },
+  {
+   "id": "defensacom",
+   "name": "Defensa.com（西）",
+   "url": "https://www.defensa.com/rss",
+   "section": "地区局势",
+   "mode": "http"
+  },
+  {
+   "id": "fob",
+   "name": "FOB（法）",
+   "url": "https://www.forcesoperations.com/feed/",
+   "section": "实时态势",
+   "mode": "http"
+  },
+  {
+   "id": "idrw",
+   "name": "IDRW（印度）",
+   "url": "https://idrw.org/feed/",
+   "section": "地区局势",
+   "mode": "http"
+  },
+  {
+   "id": "indiandefencenews",
+   "name": "Indian Defence News",
+   "url": "https://www.indiandefensenews.in/feeds/posts/default",
+   "section": "地区局势",
+   "mode": "http"
+  },
+  {
+   "id": "almonitor",
+   "name": "Al-Monitor",
+   "url": "https://www.al-monitor.com/rss",
+   "section": "地区局势",
+   "mode": "http"
+  },
+  {
+   "id": "zonamiliar",
+   "name": "Zona Militar（拉美）",
+   "url": "https://www.zona-militar.com/feed/",
+   "section": "地区局势",
+   "mode": "http"
+  },
+  {
+   "id": "defpriorities",
+   "name": "Defense Priorities",
+   "url": "https://defensepriorities.org/feed/",
+   "section": "专题",
+   "mode": "http"
+  },
+  {
+   "id": "yonhap",
+   "name": "韩联社（英）",
+   "url": "https://en.yna.co.kr/RSS/news.xml",
+   "section": "地区局势",
+   "mode": "http"
+  },
+  {
+   "id": "janes_gnews",
+   "name": "简氏（Google 镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ajanes.com&hl=en-US&gl=US&ceid=US%3Aen",
+   "section": "实时态势",
+   "mode": "http"
+  },
+  {
+   "id": "isw_gnews",
+   "name": "ISW（Google 镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aunderstandingwar.org&hl=en-US&gl=US&ceid=US%3Aen",
+   "section": "地区局势",
+   "mode": "http"
+  },
+  {
+   "id": "infodefensa_gnews",
+   "name": "Infodefensa（Google 镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ainfodefensa.com&hl=en-US&gl=US&ceid=US%3Aen",
+   "section": "地区局势",
+   "mode": "http"
+  },
+  {
+   "id": "rheinmetall_gnews",
+   "name": "Rheinmetall（Google 镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Arheinmetall.com&hl=en-US&gl=US&ceid=US%3Aen",
+   "section": "军工企业",
+   "mode": "http"
+  },
+  {
+   "id": "mbda_gnews",
+   "name": "MBDA（Google 镜像）",
+   "url": "https://news.google.com/rss/search?q=%22MBDA%22+missile&hl=en-US&gl=US&ceid=US%3Aen",
+   "section": "军工企业",
+   "mode": "http"
+  },
+  {
+   "id": "lockheed_gnews",
+   "name": "Lockheed（Google 镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Alockheedmartin.com&hl=en-US&gl=US&ceid=US%3Aen",
+   "section": "军工企业",
+   "mode": "http"
+  },
+  {
+   "id": "northrop_gnews",
+   "name": "Northrop（Google 镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Anorthropgrumman.com&hl=en-US&gl=US&ceid=US%3Aen",
+   "section": "军工企业",
+   "mode": "http"
+  },
+  {
+   "id": "baes_gnews",
+   "name": "BAE（Google 镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Abaesystems.com&hl=en-US&gl=US&ceid=US%3Aen",
+   "section": "军工企业",
+   "mode": "http"
+  },
+  {
+   "id": "hanwha_gnews",
+   "name": "韩华（Google 镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Ahanwha.com&hl=en-US&gl=US&ceid=US%3Aen",
+   "section": "军工企业",
+   "mode": "http"
+  },
+  {
+   "id": "quwa_gnews",
+   "name": "Quwa（Google 镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aquwa.org&hl=en-US&gl=US&ceid=US%3Aen",
+   "section": "地区局势",
+   "mode": "http"
+  },
+  {
+   "id": "opex_gnews",
+   "name": "Opex360（Google 镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aopex360.com&hl=fr&gl=FR&ceid=FR%3Afr",
+   "section": "实时态势",
+   "mode": "http"
+  },
+  {
+   "id": "esa",
+   "name": "欧洲空间局（ESA）",
+   "url": "http://www.esa.int/rssfeed/Our_Activities/Human_Spaceflight",
+   "section": "航天",
+   "mode": "http"
+  },
+  {
+   "id": "cnes",
+   "name": "法国国家空间研究中心（CNES）",
+   "url": "https://cnes.fr/rss.xml",
+   "section": "航天",
+   "mode": "http"
+  },
+  {
+   "id": "japan_sog_gnews",
+   "name": "日本航空自卫队宇宙作战群（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Amod.go.jp",
+   "section": "航天",
+   "mode": "http"
+  },
+  {
+   "id": "isro_gnews",
+   "name": "印度空间研究组织（ISRO）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aisro.gov.in",
+   "section": "航天",
+   "mode": "http"
+  },
+  {
+   "id": "roscosmos_gnews",
+   "name": "俄罗斯国家航天集团（Roscosmos）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aroscosmos.ru",
+   "section": "航天",
+   "mode": "http"
+  },
+  {
+   "id": "euspa_gnews",
+   "name": "欧盟卫星导航局（EUSPA）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aeuspa.europa.eu",
+   "section": "航天",
+   "mode": "http"
+  },
+  {
+   "id": "cnsa_gnews",
+   "name": "中国国家航天局（CNSA）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acnsa.gov.cn",
+   "section": "航天",
+   "mode": "http"
+  },
+  {
+   "id": "cmse_gnews",
+   "name": "中国载人航天工程官网（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acmse.gov.cn",
+   "section": "航天",
+   "mode": "http"
+  },
+  {
+   "id": "spacechina_gnews",
+   "name": "中国航天科技集团（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aspacechina.com",
+   "section": "航天",
+   "mode": "http"
+  },
+  {
+   "id": "casic_gnews",
+   "name": "中国航天科工集团（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Acasic.com.cn",
+   "section": "航天",
+   "mode": "http"
+  },
+  {
+   "id": "htb_gnews",
+   "name": "中国航天报（镜像）",
+   "url": "https://news.google.com/rss/search?q=%22%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%A4%A9%E6%8A%A5%22",
+   "section": "航天",
+   "mode": "http"
+  },
+  {
+   "id": "spaceflightfans_gnews",
+   "name": "航天爱好者网（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aspaceflightfans.cn",
+   "section": "航天",
+   "mode": "http"
+  },
+  {
+   "id": "leolabs",
+   "name": "低轨实验室（LeoLabs）",
+   "url": "https://leolabs.space/feed/",
+   "section": "航天",
+   "mode": "http"
+  },
+  {
+   "id": "exoanalytic_gnews",
+   "name": "外部分析方案公司（ExoAnalytic Solutions）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aexoanalytic.com",
+   "section": "航天",
+   "mode": "http"
+  },
+  {
+   "id": "slingshot_gnews",
+   "name": "弹弓航天（Slingshot Aerospace）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aslingshotaerospace.com",
+   "section": "航天",
+   "mode": "http"
+  },
+  {
+   "id": "umbra_space",
+   "name": "Umbra 太空（SAR 影像）",
+   "url": "https://umbra.space/feed/",
+   "section": "航天",
+   "mode": "http"
+  },
+  {
+   "id": "csis_aero_gnews",
+   "name": "美国战略与国际研究中心航空航天安全项目（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aaerospace.csis.org",
+   "section": "航天",
+   "mode": "http"
+  },
+  {
+   "id": "aerocorp_gnews",
+   "name": "美国航空航天公司（The Aerospace Corporation）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aaerospace.org",
+   "section": "航天",
+   "mode": "http"
+  },
+  {
+   "id": "spacefoundation",
+   "name": "美国太空基金会（Space Foundation）",
+   "url": "https://www.spacefoundation.org/feed/",
+   "section": "航天",
+   "mode": "http"
+  },
+  {
+   "id": "spacewatch_global",
+   "name": "全球航天观察（SpaceWatch Global）",
+   "url": "https://spacewatch.global/feed/",
+   "section": "航天",
+   "mode": "http"
+  },
+  {
+   "id": "via_satellite",
+   "name": "卫星今日（Via Satellite）",
+   "url": "https://www.satellitetoday.com/feed/",
+   "section": "航天",
+   "mode": "http"
+  },
+  {
+   "id": "spacepolicyonline",
+   "name": "太空政策在线（SpacePolicyOnline）",
+   "url": "https://spacepolicyonline.com/feed/",
+   "section": "航天",
+   "mode": "http"
+  },
+  {
+   "id": "spaceref_gnews",
+   "name": "太空参考（SpaceRef）（镜像）",
+   "url": "https://news.google.com/rss/search?q=site%3Aspaceref.com",
+   "section": "航天",
+   "mode": "http"
+  },
+  {
+   "id": "c4isrnet_space",
+   "name": "C4ISRNET 太空栏目",
+   "url": "https://www.c4isrnet.com/space/feed/",
+   "section": "航天",
+   "mode": "http"
+  },
+  {
+   "id": "defensenews_space",
+   "name": "Defense News 太空栏目",
+   "url": "https://www.defensenews.com/space/feed/",
+   "section": "航天",
+   "mode": "http"
+  }
+ ]
+}

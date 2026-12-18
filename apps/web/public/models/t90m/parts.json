@@ -1,0 +1,237 @@
+[
+  {
+    "key": "hull",
+    "name": "车体",
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "color": "#4e5644",
+    "note": "焊接车体，首上布置复合装甲与反应装甲",
+    "params": [
+      {
+        "key": "combat_weight_t",
+        "name": "战斗全重",
+        "value": 46,
+        "unit": "t",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；T-90M 量级",
+        "confidence": 0.65
+      },
+      {
+        "key": "armor",
+        "name": "装甲",
+        "value": "复合装甲 + Relikt 爆炸反应装甲（首上）",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.7
+      }
+    ]
+  },
+  {
+    "key": "road_wheel",
+    "name": "负重轮组",
+    "offset": [
+      1.7,
+      0.0,
+      -3.0
+    ],
+    "color": "#333a2c",
+    "note": "6 对负重轮 + 前后诱导/主动轮，扭杆悬挂",
+    "params": [
+      {
+        "key": "count",
+        "name": "负重轮",
+        "value": 6,
+        "unit": "对",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.85
+      },
+      {
+        "key": "suspension",
+        "name": "悬挂",
+        "value": "扭杆悬挂 + 液压减振器",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.65
+      }
+    ]
+  },
+  {
+    "key": "track",
+    "name": "履带",
+    "offset": [
+      3.0,
+      0.0,
+      -1.7
+    ],
+    "color": "#23262b",
+    "note": "双销履带，宽 0.58 m，附橡胶衬垫",
+    "params": [
+      {
+        "key": "width_m",
+        "name": "履带宽度",
+        "value": 0.58,
+        "unit": "m",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.6
+      },
+      {
+        "key": "type",
+        "name": "类型",
+        "value": "双销履带（附橡胶衬垫）",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.6
+      }
+    ]
+  },
+  {
+    "key": "turret",
+    "name": "炮塔",
+    "offset": [
+      4.3,
+      0.0,
+      1.4
+    ],
+    "color": "#414a37",
+    "note": "铸造/焊接炮塔，座圈直径 2.2 m",
+    "params": [
+      {
+        "key": "autoloader",
+        "name": "装弹机",
+        "value": "转盘式自动装弹机（125 mm 分装弹）",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.8
+      },
+      {
+        "key": "stabilizer",
+        "name": "稳定器",
+        "value": "双向稳定器（行进间射击）",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.7
+      },
+      {
+        "key": "ring_m",
+        "name": "座圈直径",
+        "value": 2.2,
+        "unit": "m",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.55
+      }
+    ]
+  },
+  {
+    "key": "era_relikt",
+    "name": "Relikt 反应装甲",
+    "offset": [
+      5.7,
+      0.0,
+      2.6
+    ],
+    "color": "#333a2c",
+    "note": "炮塔正面楔形与侧向、首上 Relikt 爆炸反应装甲",
+    "params": [
+      {
+        "key": "type",
+        "name": "类型",
+        "value": "Relikt 爆炸反应装甲",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.8
+      },
+      {
+        "key": "coverage",
+        "name": "覆盖",
+        "value": "炮塔正面楔形 + 炮塔侧面 + 车体首上",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.7
+      }
+    ]
+  },
+  {
+    "key": "rws",
+    "name": "遥控武器站",
+    "offset": [
+      6.9,
+      0.0,
+      2.3
+    ],
+    "color": "#414a37",
+    "note": "12.7 mm 科尔德重机枪遥控武器站",
+    "params": [
+      {
+        "key": "mg",
+        "name": "武器",
+        "value": "12.7 mm 科尔德重机枪（遥控）",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.8
+      },
+      {
+        "key": "sight",
+        "name": "观瞄",
+        "value": "独立热像观瞄通道",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.65
+      }
+    ]
+  },
+  {
+    "key": "gun_125",
+    "name": "125 mm 滑膛炮",
+    "offset": [
+      8.2,
+      0.0,
+      1.4
+    ],
+    "color": "#333a2c",
+    "note": "2A46M-5 125 mm 滑膛炮，配自动装弹机",
+    "params": [
+      {
+        "key": "model",
+        "name": "型号",
+        "value": "2A46M-5 125 mm 滑膛炮",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.8
+      },
+      {
+        "key": "caliber_mm",
+        "name": "口径",
+        "value": 125,
+        "unit": "mm",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.95
+      },
+      {
+        "key": "ammo",
+        "name": "弹药",
+        "value": "3BM59/3BM60 尾翼稳定脱壳穿甲弹；9M119M 炮射导弹",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.7
+      }
+    ]
+  }
+]

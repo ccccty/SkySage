@@ -1,0 +1,255 @@
+{
+  "code": "ab_flight3",
+  "title": "阿利·伯克级 Flight III · 导弹驱逐舰",
+  "title_en": "ARLEIGH BURKE CLASS FLIGHT III GUIDED MISSILE DESTROYER",
+  "spec": "7 PARTS · L=154.9 m · B=20.1 m",
+  "left_header": "部件清单 / PARTS INDEX",
+  "right_header": "爆炸关系 / EXPLODE ORDER",
+  "paragraph": [
+    "沿舰体纵轴 +X 按总段自艏向艉分级分离：舰体为基准，上层建筑、四面阵、",
+    "垂发、舰炮、烟囱与机库依次向 +X 平移并叠加 +Z 抬升，脱离舰体轮廓。",
+    "总爆炸位移 74.00 m，全展开跨距 226.40 m。"
+  ],
+  "dots": [
+    {
+      "n": 1,
+      "key": "hull",
+      "name": "舰体",
+      "color": "#505a66",
+      "x": 1343.5,
+      "y": 994.7,
+      "top": 973.5,
+      "r": 21.1
+    },
+    {
+      "n": 2,
+      "key": "superstructure",
+      "name": "上层建筑",
+      "color": "#4b555f",
+      "x": 1427.5,
+      "y": 791.3,
+      "top": 660.7,
+      "r": 52.0
+    },
+    {
+      "n": 3,
+      "key": "spy6_array",
+      "name": "SPY-6 四面阵",
+      "color": "#3d4652",
+      "x": 1363.6,
+      "y": 791.0,
+      "top": 739.7,
+      "r": 51.1
+    },
+    {
+      "n": 4,
+      "key": "mk41_vls",
+      "name": "MK-41 垂直发射系统",
+      "color": "#4b555f",
+      "x": 1546.6,
+      "y": 969.5,
+      "top": 961.5,
+      "r": 8.0
+    },
+    {
+      "n": 5,
+      "key": "main_gun",
+      "name": "127 mm 舰炮",
+      "color": "#3d4652",
+      "x": 1298.2,
+      "y": 882.0,
+      "top": 870.2,
+      "r": 11.8
+    },
+    {
+      "n": 6,
+      "key": "funnel",
+      "name": "烟囱",
+      "color": "#4b555f",
+      "x": 1800.5,
+      "y": 911.4,
+      "top": 862.7,
+      "r": 48.6
+    },
+    {
+      "n": 7,
+      "key": "helo_deck",
+      "name": "直升机甲板",
+      "color": "#2f3841",
+      "x": 2194.7,
+      "y": 1089.5,
+      "top": 1080.1,
+      "r": 9.4
+    }
+  ],
+  "offsets": [
+    {
+      "n": 1,
+      "key": "hull",
+      "v": 0.0
+    },
+    {
+      "n": 2,
+      "key": "superstructure",
+      "v": 12.0
+    },
+    {
+      "n": 3,
+      "key": "spy6_array",
+      "v": 26.0
+    },
+    {
+      "n": 4,
+      "key": "mk41_vls",
+      "v": 38.0
+    },
+    {
+      "n": 5,
+      "key": "main_gun",
+      "v": 50.0
+    },
+    {
+      "n": 6,
+      "key": "funnel",
+      "v": 62.0
+    },
+    {
+      "n": 7,
+      "key": "helo_deck",
+      "v": 74.0
+    }
+  ],
+  "kv": [
+    [
+      "舰长",
+      "154.9 m"
+    ],
+    [
+      "舰宽",
+      "20.1 m"
+    ],
+    [
+      "部件",
+      "7 组"
+    ],
+    [
+      "爆炸比",
+      "0.48 × L"
+    ],
+    [
+      "总位移",
+      "74.00 m"
+    ]
+  ],
+  "model_params": [
+    {
+      "key": "length_m",
+      "name": "舰长",
+      "value": 155,
+      "unit": "m",
+      "text": "155 m",
+      "source_type": "public"
+    },
+    {
+      "key": "beam_m",
+      "name": "舰宽",
+      "value": 20,
+      "unit": "m",
+      "text": "20 m",
+      "source_type": "public"
+    },
+    {
+      "key": "draft_m",
+      "name": "吃水",
+      "value": 9.4,
+      "unit": "m",
+      "text": "9.4 m",
+      "source_type": "public"
+    },
+    {
+      "key": "power",
+      "name": "动力",
+      "value": "4 × GE LM2500 燃气轮机（COGAG），总功率约 75 MW",
+      "unit": "",
+      "text": "4 × GE LM2500 燃气轮机（COGAG），总功率约 75 MW",
+      "source_type": "public"
+    },
+    {
+      "key": "max_speed_kn",
+      "name": "最大速度",
+      "value": 30,
+      "unit": "kn",
+      "text": "30 kn",
+      "source_type": "public"
+    },
+    {
+      "key": "armament",
+      "name": "武备/载荷",
+      "value": "96 单元 MK-41 垂发；1 × 127 mm Mk 45；SPY-6(V)1 四面阵",
+      "unit": "",
+      "text": "96 单元 MK-41 垂发；1 × 127 mm Mk 45；SPY-6(V)1 四面阵",
+      "source_type": "public"
+    },
+    {
+      "key": "service_year",
+      "name": "服役年份",
+      "value": 2023,
+      "unit": "年",
+      "text": "2023 年",
+      "source_type": "public"
+    },
+    {
+      "key": "crew",
+      "name": "乘员",
+      "value": 300,
+      "unit": "人",
+      "text": "300 人",
+      "source_type": "public"
+    },
+    {
+      "key": "unit_price",
+      "name": "单价",
+      "value": "约 22 亿美元（首舰含研发摊销）",
+      "unit": "",
+      "text": "约 22 亿美元（首舰含研发摊销）",
+      "source_type": "public"
+    }
+  ],
+  "spec_card": [
+    {
+      "name": "舰长",
+      "text": "155 m"
+    },
+    {
+      "name": "舰宽",
+      "text": "20 m"
+    },
+    {
+      "name": "吃水",
+      "text": "9.4 m"
+    },
+    {
+      "name": "动力",
+      "text": "4 × LM2500 燃气轮机（COGAG）"
+    },
+    {
+      "name": "最大速度",
+      "text": "30 kn"
+    },
+    {
+      "name": "武备/载荷",
+      "text": "96 单元 MK-41 + 127 mm 舰炮"
+    }
+  ],
+  "dim": {
+    "total_offset": 74.0,
+    "axis": "x",
+    "label": "轴向爆炸位移 74.00 m  =  0.48 × 舰长 154.9 m",
+    "span": 226.4
+  },
+  "scale": {
+    "px_per_m": 6.37,
+    "len_m": 1.0
+  },
+  "footer": "天穹谋断 · 破甲 / 非导弹装备 · 程序化几何 Blender 4.5.10 LTS · EEVEE Next · 3200x1800"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Writing"
+  short_description: "Research paper writing, rewriting and pre-submission self-review (English + Chinese)"
+  default_prompt: "Use $paper-writing to rewrite my paper's structure, flow, and section writing quality."

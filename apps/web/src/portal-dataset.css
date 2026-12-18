@@ -1,0 +1,62 @@
+.portal-ds { padding: 22px 0 44px; }
+.portal-ds-crumbs { display: flex; align-items: center; gap: 8px; color: var(--portal-muted); font-size: 13px; }
+.portal-ds-crumbs a { display: inline-flex; align-items: center; gap: 5px; color: var(--portal-accent); font-weight: 600; }
+.portal-ds-crumbs span::before { content: "/"; margin-right: 8px; color: var(--portal-line-strong, var(--portal-line)); }
+.portal-ds-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 14px; margin-top: 12px; }
+.portal-ds-head h1 { font-size: clamp(22px, 2.6vw, 30px); letter-spacing: -.03em; color: var(--portal-heading, var(--portal-ink)); }
+.portal-ds-sub { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 8px; color: var(--portal-muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+.portal-ds-tags { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 14px 0 18px; }
+.portal-ds-note { color: var(--portal-muted); font-size: 12.5px; }
+.portal-ds-layout { display: grid; grid-template-columns: minmax(0, 1fr) 322px; gap: 18px; align-items: start; }
+.portal-ds-viewer { min-width: 0; border: 1px solid var(--portal-line); border-radius: var(--portal-radius); background: var(--portal-surface); overflow: hidden; }
+.portal-ds-tabs { display: flex; flex-wrap: wrap; gap: 4px; padding: 10px 12px; border-bottom: 1px solid var(--portal-line); }
+.portal-ds-tabs button { padding: 6px 11px; border: 1px solid transparent; border-radius: 5px; background: transparent; color: var(--portal-muted); font-size: 13px; font-weight: 600; }
+.portal-ds-tabs button:hover { background: var(--portal-tint); color: var(--portal-accent); }
+.portal-ds-tabs button.selected { border-color: var(--portal-accent); background: var(--portal-tint); color: var(--portal-accent); }
+.portal-ds-stage { position: relative; margin: 0; background: #08131a; }
+.portal-ds-stage img { display: block; width: 100%; max-height: 62vh; object-fit: contain; background: #08131a; }
+.portal-ds-stage figcaption { display: flex; flex-wrap: wrap; gap: 6px 18px; padding: 9px 14px; background: #0c1c24; color: #cfe7e0; font-size: 12.5px; font-variant-numeric: tabular-nums; }
+.portal-ds-controls { display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-top: 1px solid var(--portal-line); }
+.portal-ds-icon { display: grid; place-items: center; width: 34px; height: 34px; border: 1px solid var(--portal-line); border-radius: 6px; background: var(--portal-surface); color: var(--portal-accent); }
+.portal-ds-icon:hover { background: var(--portal-tint); }
+.portal-ds-range { flex: 1; min-width: 0; accent-color: var(--portal-accent); }
+.portal-ds-counter { min-width: 42px; text-align: right; color: var(--portal-muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+.portal-ds-strip { display: flex; gap: 8px; margin: 0; padding: 0 14px 14px; list-style: none; overflow-x: auto; }
+.portal-ds-strip button { position: relative; display: block; padding: 0; border: 1px solid var(--portal-line); border-radius: 5px; background: #08131a; overflow: hidden; cursor: pointer; }
+.portal-ds-strip button.selected { border-color: var(--portal-accent); box-shadow: 0 0 0 1px var(--portal-accent); }
+.portal-ds-strip img { display: block; width: 92px; aspect-ratio: 4 / 3; object-fit: cover; }
+.portal-ds-strip span { position: absolute; inset: auto 0 0; padding: 1px 4px; background: rgba(6, 20, 24, .66); color: #e9fbf5; font-size: 10.5px; font-variant-numeric: tabular-nums; }
+.portal-ds-side { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.portal-ds-panel { border: 1px solid var(--portal-line); border-radius: var(--portal-radius); background: var(--portal-surface); padding: 15px 16px; }
+.portal-ds-panel h2 { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-size: 14.5px; color: var(--portal-heading, var(--portal-ink)); }
+.portal-ds-panel h2::before { content: ""; width: 3px; height: 14px; border-radius: 1px; background: var(--portal-accent); }
+.portal-ds-panel dl { display: flex; flex-direction: column; gap: 8px; margin: 0; }
+.portal-ds-panel dl > div { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 8px; align-items: baseline; }
+.portal-ds-panel dt { color: var(--portal-muted); font-size: 12.5px; }
+.portal-ds-panel dd { margin: 0; color: var(--portal-ink); font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+@media (max-width: 950px) {
+  .portal-ds-layout { grid-template-columns: 1fr; }
+  .portal-ds-side { flex-direction: row; flex-wrap: wrap; }
+  .portal-ds-panel { flex: 1 1 260px; }
+}
+@media (max-width: 670px) {
+  .portal-ds-stage img { max-height: 46vh; }
+  .portal-ds-strip img { width: 74px; }
+}
+
+/* —— 关联三维模型 —— */
+.portal-ds-models { margin-top: 18px; padding: 16px 18px 18px; border: 1px solid var(--portal-line); border-radius: var(--portal-radius); background: var(--portal-surface); }
+.portal-ds-models-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin-bottom: 12px; }
+.portal-ds-models-head h2 { margin: 0; font-size: 15px; color: var(--portal-heading, var(--portal-ink)); }
+.portal-ds-models-head > span { color: var(--portal-muted); font-size: 12.5px; }
+.portal-ds-models-filter { margin-left: auto; display: flex; gap: 4px; }
+.portal-ds-models-filter button { padding: 4px 10px; border: 1px solid var(--portal-line); border-radius: 4px; background: transparent; color: var(--portal-muted); font-size: 12.5px; cursor: pointer; }
+.portal-ds-models-filter button.on { border-color: var(--portal-accent); background: var(--portal-tint); color: var(--portal-accent); font-weight: 600; }
+.portal-ds-models-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(178px, 1fr)); gap: 8px; margin-bottom: 14px; }
+.portal-ds-model { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; padding: 9px 11px; border: 1px solid var(--portal-line); border-radius: 5px; background: #fff; text-align: left; cursor: pointer; }
+.portal-ds-model:hover { border-color: var(--portal-accent); }
+.portal-ds-model.on { border-color: var(--portal-accent); background: var(--portal-tint); }
+.portal-ds-model strong { font-size: 13px; color: var(--portal-ink); font-weight: 600; }
+.portal-ds-model span { color: var(--portal-muted); font-size: 12px; }
+.portal-ds-model small { color: var(--portal-accent); font-size: 11.5px; }
+@media (max-width: 670px) { .portal-ds-models-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

@@ -1,0 +1,20 @@
+{
+  "checked_source_files": 3781,
+  "changed_originals": [],
+  "changed_copies": [
+    "simulation/simkit/thermal.py",
+    "sourcing/pyproject.toml",
+    "sourcing/scripts/diag_raw.py",
+    "sourcing/scripts/refresh_cookies.py",
+    "sourcing/scripts/speech_worker.py",
+    "sourcing/scripts/stats.py",
+    "sourcing/sourcing/adapters/feeds.py",
+    "sourcing/sourcing/adapters/osint.py",
+    "sourcing/sourcing/api/app.py",
+    "sourcing/sourcing/core/config.py",
+    "sourcing/sourcing/services/intel.py",
+    "sourcing/sourcing/services/speech.py",
+    "sourcing/sourcing/services/translate.py",
+    "sourcing/tests/capture_screenshots.py"
+  ]
+}

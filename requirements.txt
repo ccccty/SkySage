@@ -1,0 +1,17 @@
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+httpx>=0.27,<1
+python-multipart>=0.0.12
+numpy>=1.26,<3
+Pillow>=10,<14
+python-docx>=1.1,<2
+pypdf>=5,<7
+cryptography>=43
+beautifulsoup4>=4.12
+lxml>=5
+cssselect>=1.2
+orjson>=3.10
+tld>=0.13
+w3lib>=2.2
+latex2mathml>=3.77
+pytest>=8

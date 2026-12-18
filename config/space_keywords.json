@@ -1,0 +1,822 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-08T09:04:10+08:00",
+  "nodes": [
+    {
+      "id": "S1.1",
+      "name": "光学监视卫星",
+      "keywords_zh": [
+        "光学侦察卫星",
+        "空间目标光电监视",
+        "星载光学成像监视"
+      ],
+      "keywords_en": [
+        "optical surveillance satellite",
+        "space-based optical tracking",
+        "electro-optical imaging satellite"
+      ]
+    },
+    {
+      "id": "S1.2",
+      "name": "雷达监视与在轨编目",
+      "keywords_zh": [
+        "空间目标雷达编目",
+        "编目更新",
+        "雷达截面积测量"
+      ],
+      "keywords_en": [
+        "space object catalog maintenance",
+        "radar space surveillance",
+        "radar cross section measurement"
+      ]
+    },
+    {
+      "id": "S1.3",
+      "name": "抵近观察与在轨目标特征描述",
+      "keywords_zh": [
+        "抵近观察",
+        "在轨目标特征",
+        "非合作目标识别"
+      ],
+      "keywords_en": [
+        "rendezvous proximity observation",
+        "on-orbit inspection",
+        "non-cooperative target characterization"
+      ]
+    },
+    {
+      "id": "S2.1",
+      "name": "空间监视雷达网",
+      "keywords_zh": [
+        "空间监视雷达",
+        "相控阵空间目标跟踪",
+        "雷达网覆盖"
+      ],
+      "keywords_en": [
+        "space surveillance radar network",
+        "Space Fence",
+        "phased array tracking radar"
+      ]
+    },
+    {
+      "id": "S2.2",
+      "name": "光电望远镜与广域巡天",
+      "keywords_zh": [
+        "光电望远镜巡天",
+        "广域搜索望远镜",
+        "空间目标普查"
+      ],
+      "keywords_en": [
+        "ground-based electro-optical surveillance",
+        "wide-field survey telescope",
+        "space surveillance telescope"
+      ]
+    },
+    {
+      "id": "S2.3",
+      "name": "商业 SSA 服务",
+      "keywords_zh": [
+        "商业太空态势感知",
+        "商业编目服务",
+        "SSA数据订购"
+      ],
+      "keywords_en": [
+        "commercial SSA service",
+        "commercial space domain awareness",
+        "SSA data subscription"
+      ]
+    },
+    {
+      "id": "S3.1",
+      "name": "编目共享与太空交通管理服务",
+      "keywords_zh": [
+        "太空交通管理",
+        "编目数据共享",
+        "交通管理服务"
+      ],
+      "keywords_en": [
+        "space traffic management",
+        "catalog data sharing",
+        "space traffic coordination"
+      ]
+    },
+    {
+      "id": "S3.2",
+      "name": "多源融合与 AI 判读",
+      "keywords_zh": [
+        "多源数据融合",
+        "人工智能轨道确定",
+        "机器学习交会筛选"
+      ],
+      "keywords_en": [
+        "multi-source data fusion",
+        "AI orbit determination",
+        "machine learning conjunction screening"
+      ]
+    },
+    {
+      "id": "S3.3",
+      "name": "碰撞预警与规避处置",
+      "keywords_zh": [
+        "碰撞预警",
+        "规避机动",
+        "交会评估"
+      ],
+      "keywords_en": [
+        "conjunction assessment",
+        "collision avoidance maneuver",
+        "close approach warning"
+      ]
+    },
+    {
+      "id": "S4.1",
+      "name": "空间天气与卫星效应",
+      "keywords_zh": [
+        "空间天气",
+        "地磁暴卫星效应",
+        "单粒子翻转"
+      ],
+      "keywords_en": [
+        "space weather",
+        "geomagnetic storm satellite effects",
+        "single event upset"
+      ]
+    },
+    {
+      "id": "S4.2",
+      "name": "碎片环境与长期演化",
+      "keywords_zh": [
+        "空间碎片环境",
+        "碎片长期演化",
+        "凯斯勒综合征"
+      ],
+      "keywords_en": [
+        "orbital debris environment",
+        "long-term debris evolution",
+        "Kessler syndrome"
+      ]
+    },
+    {
+      "id": "P1.1",
+      "name": "抗辐射与加固",
+      "keywords_zh": [
+        "抗辐射加固",
+        "辐射硬化器件",
+        "总剂量效应"
+      ],
+      "keywords_en": [
+        "radiation hardened electronics",
+        "rad-hard satellite",
+        "total ionizing dose"
+      ]
+    },
+    {
+      "id": "P1.2",
+      "name": "抗干扰通信与受保护链路",
+      "keywords_zh": [
+        "抗干扰通信",
+        "受保护卫星通信",
+        "跳波束载荷"
+      ],
+      "keywords_en": [
+        "protected satcom",
+        "anti-jam satellite communications",
+        "frequency hopping payload"
+      ]
+    },
+    {
+      "id": "P1.3",
+      "name": "星上自主与自卫感知",
+      "keywords_zh": [
+        "星上自主决策",
+        "自卫感知",
+        "自主规避"
+      ],
+      "keywords_en": [
+        "onboard autonomy",
+        "self-defense sensing",
+        "autonomous maneuver spacecraft"
+      ]
+    },
+    {
+      "id": "P2.1",
+      "name": "分布式星座与冗余",
+      "keywords_zh": [
+        "分布式星座",
+        "扩散式架构",
+        "网状组网卫星"
+      ],
+      "keywords_en": [
+        "distributed constellation",
+        "proliferated architecture",
+        "mesh networked satellites"
+      ]
+    },
+    {
+      "id": "P2.2",
+      "name": "快速补网与响应急发射",
+      "keywords_zh": [
+        "快速补网",
+        "响应急发射",
+        "战术卫星"
+      ],
+      "keywords_en": [
+        "responsive launch",
+        "rapid reconstitution",
+        "tactically responsive space"
+      ]
+    },
+    {
+      "id": "P2.3",
+      "name": "在轨服务与延寿",
+      "keywords_zh": [
+        "在轨服务",
+        "卫星延寿",
+        "在轨加注"
+      ],
+      "keywords_en": [
+        "on-orbit servicing",
+        "satellite life extension",
+        "on-orbit refueling"
+      ]
+    },
+    {
+      "id": "P3.1",
+      "name": "地面站与地面段网络防护",
+      "keywords_zh": [
+        "地面站安全",
+        "地面段网络防护",
+        "测控链路安全"
+      ],
+      "keywords_en": [
+        "ground segment cybersecurity",
+        "ground station security",
+        "TT&C link protection"
+      ]
+    },
+    {
+      "id": "P3.2",
+      "name": "供应链与反情报",
+      "keywords_zh": [
+        "航天供应链风险",
+        "反情报调查",
+        "关键供应商"
+      ],
+      "keywords_en": [
+        "space supply chain risk",
+        "counterintelligence space",
+        "critical supplier dependency"
+      ]
+    },
+    {
+      "id": "P3.3",
+      "name": "任务保障与韧性评估",
+      "keywords_zh": [
+        "任务保障",
+        "韧性评估",
+        "在轨异常处置"
+      ],
+      "keywords_en": [
+        "mission assurance",
+        "resilience assessment",
+        "spacecraft anomaly resolution"
+      ]
+    },
+    {
+      "id": "P4.1",
+      "name": "防护性太空控制",
+      "keywords_zh": [
+        "防护性太空控制",
+        "太空控制",
+        "进攻性太空控制"
+      ],
+      "keywords_en": [
+        "defensive space control",
+        "offensive space control",
+        "space control mission"
+      ]
+    },
+    {
+      "id": "P4.2",
+      "name": "防护演习与红队评估",
+      "keywords_zh": [
+        "太空演习",
+        "太空红队",
+        "兵棋推演"
+      ],
+      "keywords_en": [
+        "space exercise",
+        "red team space operations",
+        "space wargame"
+      ]
+    },
+    {
+      "id": "P4.3",
+      "name": "交战规则与授权",
+      "keywords_zh": [
+        "交战规则",
+        "太空行动授权",
+        "升级控制"
+      ],
+      "keywords_en": [
+        "rules of engagement space",
+        "authorities for space operations",
+        "escalation control"
+      ]
+    },
+    {
+      "id": "C1.1",
+      "name": "直升式反卫",
+      "keywords_zh": [
+        "直升式反卫",
+        "动能拦截弹反卫",
+        "大气层外拦截"
+      ],
+      "keywords_en": [
+        "direct ascent ASAT",
+        "kinetic kill vehicle satellite intercept",
+        "exoatmospheric intercept"
+      ]
+    },
+    {
+      "id": "C1.2",
+      "name": "共轨式反卫与伴飞拦截",
+      "keywords_zh": [
+        "共轨式反卫",
+        "伴飞卫星拦截",
+        "轨道拦截器"
+      ],
+      "keywords_en": [
+        "co-orbital ASAT",
+        "co-orbital interceptor",
+        "inspector satellite intercept"
+      ]
+    },
+    {
+      "id": "C1.3",
+      "name": "反卫试验与碎片生成事件",
+      "keywords_zh": [
+        "反卫试验",
+        "碎片生成事件",
+        "破坏性试验"
+      ],
+      "keywords_en": [
+        "ASAT test",
+        "debris-generating event",
+        "destructive direct ascent test"
+      ]
+    },
+    {
+      "id": "C2.1",
+      "name": "上行下行干扰与压制",
+      "keywords_zh": [
+        "卫星干扰",
+        "上行干扰",
+        "下行压制"
+      ],
+      "keywords_en": [
+        "satellite jamming",
+        "uplink jamming",
+        "downlink interference"
+      ]
+    },
+    {
+      "id": "C2.2",
+      "name": "GNSS 干扰与欺骗",
+      "keywords_zh": [
+        "导航干扰",
+        "GNSS欺骗",
+        "导航战"
+      ],
+      "keywords_en": [
+        "GNSS jamming",
+        "GPS spoofing",
+        "navigation warfare"
+      ]
+    },
+    {
+      "id": "C2.3",
+      "name": "定向能与激光致盲",
+      "keywords_zh": [
+        "激光致盲",
+        "定向能反卫",
+        "高功率微波"
+      ],
+      "keywords_en": [
+        "laser dazzling",
+        "directed energy ASAT",
+        "high power microwave satellite"
+      ]
+    },
+    {
+      "id": "C2.4",
+      "name": "太空网络攻击",
+      "keywords_zh": [
+        "卫星网络攻击",
+        "航天器网络入侵",
+        "地面系统入侵"
+      ],
+      "keywords_en": [
+        "satellite cyberattack",
+        "spacecraft hacking",
+        "ground system intrusion"
+      ]
+    },
+    {
+      "id": "C3.1",
+      "name": "抵近监视与威慑性机动",
+      "keywords_zh": [
+        "抵近监视",
+        "威慑性机动",
+        "交会接近"
+      ],
+      "keywords_en": [
+        "close inspection maneuver",
+        "deterrent maneuver",
+        "rendezvous inspection"
+      ]
+    },
+    {
+      "id": "C3.2",
+      "name": "太空对抗演习与条令",
+      "keywords_zh": [
+        "太空对抗演习",
+        "太空条令",
+        "轨道战"
+      ],
+      "keywords_en": [
+        "counterspace exercise",
+        "space doctrine",
+        "orbital warfare"
+      ]
+    },
+    {
+      "id": "C3.3",
+      "name": "太空威慑与信号传递",
+      "keywords_zh": [
+        "太空威慑",
+        "信号传递",
+        "跨域威慑"
+      ],
+      "keywords_en": [
+        "space deterrence",
+        "signaling in space",
+        "cross-domain deterrence"
+      ]
+    },
+    {
+      "id": "E1.1",
+      "name": "发射节奏与运力",
+      "keywords_zh": [
+        "发射节奏",
+        "年度发射次数",
+        "运力供给"
+      ],
+      "keywords_en": [
+        "launch cadence",
+        "annual launch count",
+        "lift capacity"
+      ]
+    },
+    {
+      "id": "E1.2",
+      "name": "响应急发射与机动发射",
+      "keywords_zh": [
+        "机动发射",
+        "应急发射",
+        "空射火箭"
+      ],
+      "keywords_en": [
+        "mobile launch",
+        "responsive launch operations",
+        "air-launched rocket"
+      ]
+    },
+    {
+      "id": "E2.1",
+      "name": "巨型星座与军事运用",
+      "keywords_zh": [
+        "巨型星座",
+        "星座军事运用",
+        "低轨扩散"
+      ],
+      "keywords_en": [
+        "mega-constellation",
+        "military use of Starlink",
+        "proliferated low earth orbit"
+      ]
+    },
+    {
+      "id": "E2.2",
+      "name": "商业遥感与 ISR 服务",
+      "keywords_zh": [
+        "商业遥感",
+        "商业侦察服务",
+        "合成孔径雷达影像"
+      ],
+      "keywords_en": [
+        "commercial remote sensing",
+        "commercial ISR service",
+        "SAR imagery provider"
+      ]
+    },
+    {
+      "id": "E2.3",
+      "name": "地面终端与卫星通信服务",
+      "keywords_zh": [
+        "地面终端",
+        "卫星通信服务",
+        "用户终端抗干扰",
+        "卫星宽带服务"
+      ],
+      "keywords_en": [
+        "satellite user terminal",
+        "satellite communications service",
+        "anti-jam user terminal",
+        "satcom service provider"
+      ]
+    },
+    {
+      "id": "E3.1",
+      "name": "在轨试验与演示验证",
+      "keywords_zh": [
+        "在轨试验",
+        "技术演示验证",
+        "飞行验证"
+      ],
+      "keywords_en": [
+        "on-orbit experiment",
+        "technology demonstration",
+        "flight demonstration"
+      ]
+    },
+    {
+      "id": "G1.1",
+      "name": "太空军种与司令部",
+      "keywords_zh": [
+        "太空军",
+        "太空司令部",
+        "太空作战司令部"
+      ],
+      "keywords_en": [
+        "Space Force",
+        "Space Command",
+        "space component command"
+      ]
+    },
+    {
+      "id": "G1.2",
+      "name": "编制训练与人员",
+      "keywords_zh": [
+        "太空军编制",
+        "太空训练体系",
+        "太空作战人员"
+      ],
+      "keywords_en": [
+        "space force structure",
+        "space training pipeline",
+        "space warfighter"
+      ]
+    },
+    {
+      "id": "G2.1",
+      "name": "外空条约与军控倡议",
+      "keywords_zh": [
+        "外空条约",
+        "太空军控",
+        "防止外空军备竞赛"
+      ],
+      "keywords_en": [
+        "Outer Space Treaty",
+        "space arms control",
+        "PPWT"
+      ]
+    },
+    {
+      "id": "G2.2",
+      "name": "碎片减缓与负责任行为准则",
+      "keywords_zh": [
+        "碎片减缓准则",
+        "负责任外空行为",
+        "长期可持续性"
+      ],
+      "keywords_en": [
+        "debris mitigation guidelines",
+        "responsible behaviors in space",
+        "long-term sustainability space"
+      ]
+    },
+    {
+      "id": "G3.1",
+      "name": "预算与重大专项",
+      "keywords_zh": [
+        "太空预算",
+        "国防太空拨款",
+        "重大专项"
+      ],
+      "keywords_en": [
+        "space budget",
+        "defense space appropriation",
+        "major space program"
+      ]
+    },
+    {
+      "id": "G3.2",
+      "name": "采办改革与商业服务采购",
+      "keywords_zh": [
+        "采办改革",
+        "商业服务采购",
+        "其他交易授权"
+      ],
+      "keywords_en": [
+        "acquisition reform",
+        "commercial services procurement",
+        "Other Transaction Authority"
+      ]
+    },
+    {
+      "id": "G4.1",
+      "name": "联盟协同与数据共享",
+      "keywords_zh": [
+        "联盟数据共享",
+        "太空联盟合作",
+        "多国太空合作"
+      ],
+      "keywords_en": [
+        "allied data sharing",
+        "coalition space operations",
+        "multinational space cooperation"
+      ]
+    },
+    {
+      "id": "G4.2",
+      "name": "出口管制与产业政策",
+      "keywords_zh": [
+        "航天出口管制",
+        "卫星出口许可",
+        "产业政策"
+      ],
+      "keywords_en": [
+        "export controls space",
+        "ITAR satellite",
+        "space industrial base policy"
+      ]
+    }
+  ],
+  "slices": [
+    {
+      "name": "SSA编目与碰撞预警",
+      "purpose": "抓编目更新、交会评估与规避机动的可核查事件",
+      "queries": [
+        "space object catalog",
+        "conjunction assessment",
+        "collision avoidance maneuver",
+        "太空交通管理",
+        "碰撞预警 卫星"
+      ]
+    },
+    {
+      "name": "在轨抵近与共轨对抗",
+      "purpose": "抓抵近观察、伴飞与共轨拦截的部署与试验",
+      "queries": [
+        "rendezvous proximity operations",
+        "co-orbital interceptor",
+        "inspector satellite",
+        "抵近监视 卫星",
+        "共轨式反卫"
+      ]
+    },
+    {
+      "name": "反卫试验与碎片",
+      "purpose": "抓反卫试验、碎片生成事件与后续外交反应",
+      "queries": [
+        "ASAT test",
+        "debris-generating event",
+        "direct ascent anti-satellite",
+        "反卫试验",
+        "碎片云 轨道"
+      ]
+    },
+    {
+      "name": "卫星通信抗干扰",
+      "purpose": "抓受保护链路、抗干扰载荷与干扰事件",
+      "queries": [
+        "protected satcom",
+        "anti-jam satellite terminal",
+        "satellite jamming incident",
+        "抗干扰 卫星通信",
+        "上行干扰"
+      ]
+    },
+    {
+      "name": "GNSS干扰欺骗",
+      "purpose": "抓导航战、欺骗事件与民航海事受影响记录",
+      "queries": [
+        "GNSS jamming",
+        "GPS spoofing",
+        "navigation warfare",
+        "导航欺骗",
+        "GNSS 干扰"
+      ]
+    },
+    {
+      "name": "太空网络攻击",
+      "purpose": "抓卫星与地面段网络入侵、漏洞与演练",
+      "queries": [
+        "satellite cyberattack",
+        "space ground segment cyber",
+        "spacecraft hacking",
+        "太空网络安全",
+        "地面站 入侵"
+      ]
+    },
+    {
+      "name": "星座韧性与补网",
+      "purpose": "抓扩散式架构、快速补网与在轨服务",
+      "queries": [
+        "proliferated constellation resilience",
+        "rapid reconstitution",
+        "on-orbit servicing",
+        "星座 韧性",
+        "快速补网"
+      ]
+    },
+    {
+      "name": "商业SSA服务",
+      "purpose": "抓商业编目、融合判读与订阅服务采购",
+      "queries": [
+        "commercial space domain awareness",
+        "SSA data subscription",
+        "space situational awareness startup",
+        "商业太空态势感知",
+        "商业编目"
+      ]
+    },
+    {
+      "name": "太空预算与采办",
+      "purpose": "抓预算科目、专项拨款与采办改革",
+      "queries": [
+        "defense space budget",
+        "space procurement reform",
+        "commercial space services contract",
+        "太空预算",
+        "采办改革"
+      ]
+    },
+    {
+      "name": "太空军编制",
+      "purpose": "抓军种编制、司令部调整与人员训练",
+      "queries": [
+        "Space Force structure",
+        "Space Command reorganization",
+        "space training pipeline",
+        "太空军 编制",
+        "太空作战部队"
+      ]
+    },
+    {
+      "name": "联盟数据共享",
+      "purpose": "抓多国数据共享、联合演习与出口许可",
+      "queries": [
+        "allied space data sharing",
+        "coalition space operations",
+        "Combined Space Operations Initiative",
+        "联盟 太空 数据共享",
+        "多国太空演习"
+      ]
+    },
+    {
+      "name": "发射节奏与响应急发射",
+      "purpose": "抓发射次数、运力供给与应急发射演练",
+      "queries": [
+        "launch cadence",
+        "responsive launch",
+        "tactically responsive space",
+        "发射节奏",
+        "应急发射"
+      ]
+    },
+    {
+      "name": "空间天气",
+      "purpose": "抓太阳活动、地磁暴与卫星与导航效应",
+      "queries": [
+        "space weather storm",
+        "geomagnetic storm satellite anomaly",
+        "solar flare GNSS impact",
+        "空间天气",
+        "地磁暴 卫星"
+      ]
+    },
+    {
+      "name": "太空条约与军控",
+      "purpose": "抓外空条约解释、军控提案与负责任行为准则",
+      "queries": [
+        "Outer Space Treaty",
+        "space arms control proposal",
+        "debris mitigation guidelines",
+        "外空军控",
+        "负责任外空行为"
+      ]
+    }
+  ]
+}

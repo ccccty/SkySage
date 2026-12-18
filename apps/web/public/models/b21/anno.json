@@ -1,0 +1,247 @@
+{
+  "code": "b21",
+  "title": "B-21 · 突袭者隐身战略轰炸机",
+  "title_en": "B-21 RAIDER STEALTH STRATEGIC BOMBER",
+  "spec": "7 PARTS · SPAN=40.0 m · L=17.5 m",
+  "left_header": "部件清单 / PARTS INDEX",
+  "right_header": "爆炸关系 / EXPLODE ORDER",
+  "paragraph": [
+    "飞翼无垂尾，部件多为翼面埋入件，故沿翼展纵向 +X 分级位移，",
+    "叠层件（座舱、进气道、喷口）向 +Z 抽离，弹舱与起落架舱向 -Z 抽离。",
+    "总爆炸位移 14.60 m，全展开跨距 30.65 m。"
+  ],
+  "dots": [
+    {
+      "n": 1,
+      "key": "flying_wing",
+      "name": "飞翼机体",
+      "color": "#3a414b",
+      "x": 1455.4,
+      "y": 801.2,
+      "top": 668.7,
+      "r": 52.0
+    },
+    {
+      "n": 2,
+      "key": "cockpit",
+      "name": "座舱",
+      "color": "#16202c",
+      "x": 1354.5,
+      "y": 696.6,
+      "top": 695.7,
+      "r": 6.0
+    },
+    {
+      "n": 3,
+      "key": "intake",
+      "name": "背部进气道",
+      "color": "#2c323a",
+      "x": 1508.6,
+      "y": 735.7,
+      "top": 717.8,
+      "r": 18.1
+    },
+    {
+      "n": 4,
+      "key": "weapon_bay",
+      "name": "弹舱",
+      "color": "#3a444e",
+      "x": 1583.6,
+      "y": 932.6,
+      "top": 929.3,
+      "r": 6.0
+    },
+    {
+      "n": 5,
+      "key": "landing_gear",
+      "name": "起落架舱",
+      "color": "#3a444e",
+      "x": 1617.7,
+      "y": 983.8,
+      "top": 958.6,
+      "r": 25.4
+    },
+    {
+      "n": 6,
+      "key": "nozzle",
+      "name": "尾喷口",
+      "color": "#b87333",
+      "x": 1811.5,
+      "y": 847.7,
+      "top": 826.9,
+      "r": 20.9
+    },
+    {
+      "n": 7,
+      "key": "control_surface",
+      "name": "操纵面",
+      "color": "#2c323a",
+      "x": 1893.0,
+      "y": 956.4,
+      "top": 842.0,
+      "r": 52.0
+    }
+  ],
+  "offsets": [
+    {
+      "n": 1,
+      "key": "flying_wing",
+      "v": 0.0
+    },
+    {
+      "n": 2,
+      "key": "cockpit",
+      "v": 1.0
+    },
+    {
+      "n": 3,
+      "key": "intake",
+      "v": 4.6
+    },
+    {
+      "n": 4,
+      "key": "weapon_bay",
+      "v": 6.2
+    },
+    {
+      "n": 5,
+      "key": "landing_gear",
+      "v": 9.8
+    },
+    {
+      "n": 6,
+      "key": "nozzle",
+      "v": 12.6
+    },
+    {
+      "n": 7,
+      "key": "control_surface",
+      "v": 14.6
+    }
+  ],
+  "kv": [
+    [
+      "翼展",
+      "40.0 m"
+    ],
+    [
+      "机长",
+      "17.5 m"
+    ],
+    [
+      "部件",
+      "7 组"
+    ],
+    [
+      "爆炸比",
+      "0.83 × L"
+    ],
+    [
+      "总位移",
+      "14.60 m"
+    ]
+  ],
+  "model_params": [
+    {
+      "key": "span_m",
+      "name": "翼展",
+      "value": 40,
+      "unit": "m",
+      "text": "40 m",
+      "source_type": "public"
+    },
+    {
+      "key": "length_m",
+      "name": "机长",
+      "value": "约 15–17",
+      "unit": "m",
+      "text": "约 15–17 m",
+      "source_type": "public"
+    },
+    {
+      "key": "power",
+      "name": "动力",
+      "value": "未公开",
+      "unit": "",
+      "text": "未公开",
+      "source_type": "public"
+    },
+    {
+      "key": "max_speed_mach",
+      "name": "最大速度",
+      "value": "亚声速（具体未公开）",
+      "unit": "",
+      "text": "亚声速（具体未公开）",
+      "source_type": "public"
+    },
+    {
+      "key": "payload",
+      "name": "武备/载荷",
+      "value": "未公开（公开表述：常规与核打击能力）",
+      "unit": "",
+      "text": "未公开（公开表述：常规与核打击能力）",
+      "source_type": "public"
+    },
+    {
+      "key": "service_year",
+      "name": "服役年份",
+      "value": "2027（计划）",
+      "unit": "",
+      "text": "2027（计划）",
+      "source_type": "public"
+    },
+    {
+      "key": "crew",
+      "name": "乘员",
+      "value": 2,
+      "unit": "人",
+      "text": "2 人",
+      "source_type": "public"
+    },
+    {
+      "key": "unit_price",
+      "name": "单价",
+      "value": "约 6.92 亿美元（2022 币值，公开采购均价口径）",
+      "unit": "",
+      "text": "约 6.92 亿美元（2022 币值，公开采购均价口径）",
+      "source_type": "public"
+    }
+  ],
+  "spec_card": [
+    {
+      "name": "翼展",
+      "text": "40 m（公开估计）"
+    },
+    {
+      "name": "机长",
+      "text": "约 15–17 m"
+    },
+    {
+      "name": "动力",
+      "text": "未公开"
+    },
+    {
+      "name": "最大速度",
+      "text": "亚声速（具体未公开）"
+    },
+    {
+      "name": "武备/载荷",
+      "text": "常规 + 核打击能力"
+    },
+    {
+      "name": "服役年份",
+      "text": "2027（计划）"
+    }
+  ],
+  "dim": {
+    "total_offset": 14.6,
+    "axis": "x",
+    "label": "轴向爆炸位移 14.60 m  =  0.83 × 机长 17.50 m",
+    "span": 30.647
+  },
+  "scale": {
+    "px_per_m": 21.12,
+    "len_m": 1.0
+  },
+  "footer": "天穹谋断 · 破甲 / 非导弹装备 · 程序化几何 Blender 4.5.10 LTS · EEVEE Next · 3200x1800"
+}

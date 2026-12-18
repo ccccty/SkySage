@@ -1,0 +1,107 @@
+[
+  {
+    "consoleErrors": [
+      "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    ],
+    "name": "board",
+    "pageErrors": [],
+    "routePath": "/sourcing/board",
+    "appMounted": true,
+    "menuTexts": [
+      "分析页",
+      "工作台",
+      "数据展板",
+      "商品明细",
+      "卖家排行",
+      "机会榜单",
+      "Ant Design Vue",
+      "文档",
+      "Github",
+      "Antdv Next 版本",
+      "Naive UI 版本",
+      "TDesign Vue 版本"
+    ],
+    "title": "数据展板 - 闲鱼美容护理货源看板",
+    "url": "http://127.0.0.1:5666/sourcing/board",
+    "visibleText": "闲鱼美容护理货源看板 概览 货源看板 数据展板 商品明细 卖家排行 机会榜单 演示 项目 关于 货源看板 数据展板 搜索 Ctrl K 分析页 数据展板 闲鱼美容护理货源 · 量化展板 数据来源 /api/v1/board/overview 近 7 天 刷新数据 暂无看板数据，请先在后端触发一次采集 无法连接后端服务（http://127.0.0.1:8700），请确认服务已启动"
+  },
+  {
+    "consoleErrors": [
+      "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    ],
+    "name": "items",
+    "pageErrors": [],
+    "routePath": "/sourcing/items",
+    "appMounted": true,
+    "menuTexts": [
+      "分析页",
+      "工作台",
+      "数据展板",
+      "商品明细",
+      "卖家排行",
+      "机会榜单",
+      "Ant Design Vue",
+      "文档",
+      "Github",
+      "Antdv Next 版本",
+      "Naive UI 版本",
+      "TDesign Vue 版本"
+    ],
+    "title": "商品明细 - 闲鱼美容护理货源看板",
+    "url": "http://127.0.0.1:5666/sourcing/items",
+    "visibleText": "闲鱼美容护理货源看板 概览 货源看板 数据展板 商品明细 卖家排行 机会榜单 演示 项目 关于 货源看板 商品明细 搜索 Ctrl K 分析页 数据展板 商品明细 商品明细 服务端分页 · 支持关键词 / 地区 / 价格区间筛选与价格排序 刷 新 最新挂出 查 询 重 置 标题 价格 地区 浏览 想要 卖家 挂出时间 加载失败，请确认后端服务已启动后重试 无法连接后端服务（http://127.0.0.1:8700），请确认服务已启动"
+  },
+  {
+    "consoleErrors": [
+      "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+      "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    ],
+    "name": "sellers",
+    "pageErrors": [],
+    "routePath": "/sourcing/sellers",
+    "appMounted": true,
+    "menuTexts": [
+      "分析页",
+      "工作台",
+      "数据展板",
+      "商品明细",
+      "卖家排行",
+      "机会榜单",
+      "Ant Design Vue",
+      "文档",
+      "Github",
+      "Antdv Next 版本",
+      "Naive UI 版本",
+      "TDesign Vue 版本"
+    ],
+    "title": "卖家排行 - 闲鱼美容护理货源看板",
+    "url": "http://127.0.0.1:5666/sourcing/sellers",
+    "visibleText": "闲鱼美容护理货源看板 概览 货源看板 数据展板 商品明细 卖家排行 机会榜单 演示 项目 关于 货源看板 卖家排行 搜索 Ctrl K 分析页 数据展板 卖家排行 卖家排行 按省份筛选 · 点击行打开卖家闲鱼主页 刷 新 选择或输入省份 在售数最多 查 询 重 置 昵称 地区 好评率 销量 在售数 均价 操作 加载失败，请确认后端服务已启动后重试 无法连接后端服务（http://127.0.0.1:8700），请确认服务已启动"
+  },
+  {
+    "consoleErrors": [
+      "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    ],
+    "name": "opportunities",
+    "pageErrors": [],
+    "routePath": "/sourcing/opportunities",
+    "appMounted": true,
+    "menuTexts": [
+      "分析页",
+      "工作台",
+      "数据展板",
+      "商品明细",
+      "卖家排行",
+      "机会榜单",
+      "Ant Design Vue",
+      "文档",
+      "Github",
+      "Antdv Next 版本",
+      "Naive UI 版本",
+      "TDesign Vue 版本"
+    ],
+    "title": "机会榜单 - 闲鱼美容护理货源看板",
+    "url": "http://127.0.0.1:5666/sourcing/opportunities",
+    "visibleText": "闲鱼美容护理货源看板 概览 货源看板 数据展板 商品明细 卖家排行 机会榜单 演示 项目 关于 货源看板 机会榜单 搜索 Ctrl K 分析页 数据展板 机会榜单 机会榜单 按机会评分降序 · 评分综合售价、预估转售价与利润空间 前 20 条 刷 新 加载失败，请确认后端服务已启动后重试 无法连接后端服务（http://127.0.0.1:8700），请确认服务已启动"
+  }
+]

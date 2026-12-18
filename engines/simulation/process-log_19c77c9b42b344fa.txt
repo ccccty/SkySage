@@ -1,0 +1,1 @@
+{"passed": true, "errors": [], "image_counts": {"optical": 1, "radar": 1, "sar": 1}, "labelled_frames": {"optical": 1, "radar": 1, "sar": 1}}

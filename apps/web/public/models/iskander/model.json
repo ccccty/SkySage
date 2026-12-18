@@ -1,0 +1,121 @@
+{
+  "code": "iskander",
+  "title": "9M723 · 匕首 / 伊斯坎德尔-M 弹道导弹",
+  "title_en": "KINZHAL / ISKANDER-M AEROBALLISTIC",
+  "units": "m",
+  "axis": "+X",
+  "up": "+Z",
+  "length_m": 7.2,
+  "diameter_m": 0.92,
+  "parts_count": 7,
+  "explode_ratio": 1.2,
+  "explode_gap_ratio": 1.2613,
+  "explode_total_m": 8.64,
+  "explode_span_m": 15.84,
+  "engine": "BLENDER_EEVEE_NEXT",
+  "engine_note": "",
+  "render": {
+    "exploded": "exploded.png",
+    "assembled": "assembled.png",
+    "resolution": [
+      3200,
+      1800
+    ],
+    "samples": 128,
+    "color_depth": 16,
+    "denoise": true,
+    "dof": {
+      "fstop": 8.0,
+      "focus_distance_m": 98.21,
+      "focus_target": "body"
+    },
+    "metal_roughness_gain": 0.8,
+    "background": "#05080f"
+  },
+  "params": [
+    {
+      "key": "range_km",
+      "name": "最大射程",
+      "value": 500,
+      "unit": "km",
+      "source_type": "public",
+      "source_ref": "公开条目 missilethreat.csis.org/missile/ss-26-2（9K720 Iskander 射程 up to 500 km）",
+      "confidence": 0.85
+    },
+    {
+      "key": "apogee_km",
+      "name": "弹道顶点",
+      "value": 50,
+      "unit": "km",
+      "source_type": "public",
+      "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）；准弹道飞行顶点（概略）",
+      "confidence": 0.5
+    },
+    {
+      "key": "max_speed_mach",
+      "name": "最大速度",
+      "value": 6.5,
+      "unit": "马赫",
+      "source_type": "public",
+      "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+      "confidence": 0.55
+    },
+    {
+      "key": "launch_method",
+      "name": "发射方式",
+      "value": "9P78-1 发射车倾斜/垂直发射（2 联装）",
+      "unit": "",
+      "source_type": "public",
+      "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）；TEL 运输起竖发射车",
+      "confidence": 0.75
+    },
+    {
+      "key": "warhead",
+      "name": "战斗部",
+      "value": "高爆 / 集束 / 侵彻 480 kg",
+      "unit": "kg",
+      "source_type": "public",
+      "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+      "confidence": 0.7
+    },
+    {
+      "key": "guidance",
+      "name": "制导体制",
+      "value": "惯导 + 光学/雷达复合末制导（全程机动）",
+      "unit": "",
+      "source_type": "public",
+      "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+      "confidence": 0.65
+    },
+    {
+      "key": "service_year",
+      "name": "服役年份",
+      "value": 2006,
+      "unit": "年",
+      "source_type": "public",
+      "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+      "confidence": 0.65
+    }
+  ],
+  "geometry": "procedural_bmesh_lathe",
+  "blender": "4.5.10 LTS",
+  "render_seconds": {
+    "assembled": 30.6,
+    "exploded": 22.0
+  },
+  "camera": {
+    "direction": [
+      0.8,
+      -1.0,
+      0.3
+    ],
+    "lens_mm": 170.0,
+    "fit_rect": [
+      0.175,
+      0.825,
+      0.335,
+      0.685
+    ],
+    "mode": "perspective_near_ortho"
+  }
+}

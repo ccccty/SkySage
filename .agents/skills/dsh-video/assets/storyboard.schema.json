@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 30,
+    "duration": 120,
+    "voice": null,
+    "audio": "assets/audio/bgm_120.wav"
+  },
+  "sections": [
+    {
+      "id": "open",
+      "type": "brand",
+      "t0": 0,
+      "t1": 4.5,
+      "content": [
+        "logo",
+        "wordmark",
+        "slogan",
+        "subtitle",
+        "credit"
+      ]
+    },
+    {
+      "id": "portal",
+      "type": "scroll",
+      "t0": 4.5,
+      "t1": 17.5,
+      "source": "assets/shots/portal_full.png",
+      "passes": 2,
+      "metrics": [
+        "3126",
+        "241",
+        "100"
+      ]
+    },
+    {
+      "id": "workb",
+      "type": "carousel",
+      "t0": 17.5,
+      "t1": 40,
+      "slides": [
+        "proposal_view",
+        "08_sources",
+        "intel_feed_view",
+        "runs_view",
+        "12_simulation"
+      ],
+      "per": 4.5
+    },
+    {
+      "id": "crawl",
+      "type": "pipeline",
+      "t0": 40,
+      "t1": 53,
+      "stages": [
+        "拉取",
+        "归一",
+        "判重",
+        "打分",
+        "打标",
+        "入库"
+      ]
+    },
+    {
+      "id": "clean",
+      "type": "network",
+      "t0": 53,
+      "t1": 64,
+      "sources": 20,
+      "regions": 12,
+      "buckets": 12
+    },
+    {
+      "id": "report",
+      "type": "steps",
+      "t0": 64,
+      "t1": 74,
+      "steps": 6,
+      "source": "assets/shots/report_detail.png"
+    },
+    {
+      "id": "sim",
+      "type": "browse",
+      "t0": 74,
+      "t1": 94,
+      "source": "assets/shots/native_sim_full.png",
+      "then": "3d + modalities"
+    },
+    {
+      "id": "model",
+      "type": "turntable",
+      "t0": 94,
+      "t1": 108,
+      "models": [
+        "mi24",
+        "leclerc",
+        "s400"
+      ]
+    },
+    {
+      "id": "close",
+      "type": "endcard",
+      "t0": 108,
+      "t1": 120,
+      "content": [
+        "logo",
+        "slogan",
+        "metrics"
+      ]
+    }
+  ]
+}

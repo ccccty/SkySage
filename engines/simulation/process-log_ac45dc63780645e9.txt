@@ -1,0 +1,5 @@
+  [提示] lidar 的图幅由物理参数决定，不受 width/height 覆盖影响。要达到目标 W×H，请改这些配置：
+    LiDAR  = sensors.lidar.n_el × sensors.lidar.n_az
+frame 1/2 done
+frame 2/2 done
+done: 2 frames -> D:\work\天穹谋断\runtime\files\job_fd3d7917bc474955\1\products (0.8s)

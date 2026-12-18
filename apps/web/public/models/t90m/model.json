@@ -1,0 +1,140 @@
+{
+  "code": "t90m",
+  "title": "T-90M · 突破主战坦克",
+  "title_en": "T-90M PROZVY MAIN BATTLE TANK",
+  "units": "m",
+  "axis": "+X",
+  "up": "+Z",
+  "explode_axis": "+X",
+  "explode_aux": "主轴 +X 前后分级位移；底盘件另加 -Z、炮塔件另加 +Z 抽离",
+  "length_m": 9.5,
+  "width_m": 3.78,
+  "height_m": 2.22,
+  "span_m": 3.78,
+  "parts_count": 7,
+  "explode_ratio": 1.2,
+  "explode_gap_m": 1.892,
+  "explode_total_m": 8.2,
+  "explode_span_m": 17.66,
+  "explode_span_xyz_m": [
+    17.66,
+    3.9,
+    8.5
+  ],
+  "engine": "BLENDER_EEVEE_NEXT",
+  "engine_note": "",
+  "render": {
+    "exploded": "exploded.png",
+    "assembled": "assembled.png",
+    "resolution": [
+      3200,
+      1800
+    ],
+    "samples": 128,
+    "color_depth": 16,
+    "denoise": true,
+    "dof": {
+      "fstop": 8.0,
+      "focus_distance_m": 254.41,
+      "focus_target": "hull"
+    },
+    "metal_roughness_gain": 0.8,
+    "background": "#05080f"
+  },
+  "params": [
+    {
+      "key": "length_m",
+      "name": "全长（含炮）",
+      "value": 9.5,
+      "unit": "m",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.8
+    },
+    {
+      "key": "width_m",
+      "name": "车宽",
+      "value": 3.78,
+      "unit": "m",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；含侧裙",
+      "confidence": 0.75
+    },
+    {
+      "key": "height_m",
+      "name": "车高（至炮塔顶）",
+      "value": 2.22,
+      "unit": "m",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.7
+    },
+    {
+      "key": "power",
+      "name": "动力",
+      "value": "V-92S2F 柴油机 1,130 hp",
+      "unit": "",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.8
+    },
+    {
+      "key": "max_speed_kmh",
+      "name": "最大速度",
+      "value": 60,
+      "unit": "km/h",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.75
+    },
+    {
+      "key": "armament",
+      "name": "武备",
+      "value": "1 × 2A46M-5 125 mm 滑膛炮；1 × 12.7 mm 科尔德；1 × 7.62 mm PKTM",
+      "unit": "",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.85
+    },
+    {
+      "key": "service_year",
+      "name": "服役年份",
+      "value": 2020,
+      "unit": "年",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；2020 年起批量交付",
+      "confidence": 0.7
+    },
+    {
+      "key": "crew",
+      "name": "乘员",
+      "value": 3,
+      "unit": "人",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.95
+    }
+  ],
+  "geometry": "procedural_bmesh_loft",
+  "blender": "4.5.10 LTS",
+  "render_seconds": {
+    "assembled": 12.4,
+    "exploded": 7.4
+  },
+  "camera": {
+    "direction": [
+      0.78,
+      -1.0,
+      0.46
+    ],
+    "lens_mm": 170.0,
+    "fit_rect": [
+      0.15,
+      0.85,
+      0.3,
+      0.715
+    ],
+    "mode": "perspective_near_ortho"
+  },
+  "category": "地面平台 / GROUND"
+}

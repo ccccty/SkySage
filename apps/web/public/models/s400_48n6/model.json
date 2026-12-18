@@ -1,0 +1,125 @@
+{
+  "code": "s400_48n6",
+  "title": "48N6 · S-400 配套远程防空拦截弹",
+  "title_en": "S-400 48N6 LONG RANGE SAM",
+  "units": "m",
+  "axis": "+X",
+  "up": "+Z",
+  "length_m": 7.5,
+  "diameter_m": 0.515,
+  "parts_count": 8,
+  "explode_ratio": 1.2,
+  "explode_gap_ratio": 1.2587,
+  "explode_total_m": 9.0,
+  "explode_span_m": 16.5,
+  "engine": "BLENDER_EEVEE_NEXT",
+  "engine_note": "",
+  "render": {
+    "exploded": "exploded.png",
+    "assembled": "assembled.png",
+    "resolution": [
+      3200,
+      1800
+    ],
+    "samples": 128,
+    "color_depth": 16,
+    "denoise": true,
+    "dof": {
+      "fstop": 8.0,
+      "focus_distance_m": 98.86,
+      "focus_target": "body"
+    },
+    "metal_roughness_gain": 0.8,
+    "background": "#05080f"
+  },
+  "params": [
+    {
+      "key": "range_km",
+      "name": "最大射程",
+      "value": 250,
+      "unit": "km",
+      "source_type": "public",
+      "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）；48N6 系列远界",
+      "confidence": 0.8
+    },
+    {
+      "key": "intercept_altitude_km",
+      "name": "拦截高度",
+      "value": "0.01–30",
+      "unit": "km",
+      "source_type": "public",
+      "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）；射高区间",
+      "confidence": 0.7,
+      "meta": {
+        "min": 0.01,
+        "max": 30
+      }
+    },
+    {
+      "key": "max_speed_mach",
+      "name": "最大速度",
+      "value": 6.2,
+      "unit": "马赫",
+      "source_type": "public",
+      "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+      "confidence": 0.55
+    },
+    {
+      "key": "launch_method",
+      "name": "发射方式",
+      "value": "4 联装发射车垂直冷发射",
+      "unit": "",
+      "source_type": "public",
+      "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+      "confidence": 0.65
+    },
+    {
+      "key": "warhead",
+      "name": "战斗部",
+      "value": "高爆破片杀伤 180 kg",
+      "unit": "kg",
+      "source_type": "public",
+      "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+      "confidence": 0.75
+    },
+    {
+      "key": "guidance",
+      "name": "制导体制",
+      "value": "无线电指令 + 半主动雷达末制导（TVM）",
+      "unit": "",
+      "source_type": "public",
+      "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+      "confidence": 0.7
+    },
+    {
+      "key": "service_year",
+      "name": "服役年份",
+      "value": 2007,
+      "unit": "年",
+      "source_type": "public",
+      "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）；S-400 系统服役年份",
+      "confidence": 0.7
+    }
+  ],
+  "geometry": "procedural_bmesh_lathe",
+  "blender": "4.5.10 LTS",
+  "render_seconds": {
+    "assembled": 29.5,
+    "exploded": 19.7
+  },
+  "camera": {
+    "direction": [
+      0.8,
+      -1.0,
+      0.3
+    ],
+    "lens_mm": 170.0,
+    "fit_rect": [
+      0.175,
+      0.825,
+      0.335,
+      0.685
+    ],
+    "mode": "perspective_near_ortho"
+  }
+}

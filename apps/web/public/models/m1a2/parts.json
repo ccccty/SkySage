@@ -1,0 +1,246 @@
+[
+  {
+    "key": "hull",
+    "name": "车体",
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "color": "#4e5644",
+    "note": "贫铀复合装甲车体，首上装甲大倾角布置",
+    "params": [
+      {
+        "key": "combat_weight_t",
+        "name": "战斗全重",
+        "value": 73.6,
+        "unit": "t",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；SEPv3 增重后量级",
+        "confidence": 0.7
+      },
+      {
+        "key": "armor",
+        "name": "装甲",
+        "value": "贫铀复合装甲（车体首上 + 炮塔正面）",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.65
+      },
+      {
+        "key": "hull_length_m",
+        "name": "车体长",
+        "value": 7.93,
+        "unit": "m",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.8
+      }
+    ]
+  },
+  {
+    "key": "road_wheel",
+    "name": "负重轮组",
+    "offset": [
+      1.8,
+      0.0,
+      -3.0
+    ],
+    "color": "#333a2c",
+    "note": "7 对负重轮 + 前后诱导/主动轮，扭杆悬挂",
+    "params": [
+      {
+        "key": "count",
+        "name": "负重轮",
+        "value": 7,
+        "unit": "对",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.85
+      },
+      {
+        "key": "suspension",
+        "name": "悬挂",
+        "value": "扭杆悬挂 + 旋转减振器",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.7
+      }
+    ]
+  },
+  {
+    "key": "track",
+    "name": "履带",
+    "offset": [
+      3.2,
+      0.0,
+      -1.7
+    ],
+    "color": "#23262b",
+    "note": "双销挂胶履带，宽 0.63 m，附可拆卸橡胶垫",
+    "params": [
+      {
+        "key": "width_m",
+        "name": "履带宽度",
+        "value": 0.635,
+        "unit": "m",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.7
+      },
+      {
+        "key": "type",
+        "name": "类型",
+        "value": "双销挂胶履带（T158 型）",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.6
+      }
+    ]
+  },
+  {
+    "key": "turret",
+    "name": "炮塔",
+    "offset": [
+      4.6,
+      0.0,
+      1.4
+    ],
+    "color": "#414a37",
+    "note": "低矮炮塔 + 尾舱弹架，炮塔正面为复合装甲模块",
+    "params": [
+      {
+        "key": "bustle",
+        "name": "尾舱",
+        "value": "尾舱弹架（隔舱化弹药存储，顶部泄压板）",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.8
+      },
+      {
+        "key": "fire_control",
+        "name": "火控",
+        "value": "数字化火控 + 车长独立热像仪（猎-歼）",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.75
+      }
+    ]
+  },
+  {
+    "key": "era_blocks",
+    "name": "反应装甲块",
+    "offset": [
+      6.0,
+      0.0,
+      2.6
+    ],
+    "color": "#333a2c",
+    "note": "炮塔侧与首上附加爆炸反应装甲瓦片（TUSK/ARAT）",
+    "params": [
+      {
+        "key": "type",
+        "name": "类型",
+        "value": "附加爆炸反应装甲瓦片（TUSK/ARAT 系列）",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.7
+      },
+      {
+        "key": "coverage",
+        "name": "覆盖",
+        "value": "炮塔侧面 + 车体首上 + 侧裙",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.65
+      }
+    ]
+  },
+  {
+    "key": "cupola",
+    "name": "车长塔",
+    "offset": [
+      7.2,
+      0.0,
+      2.2
+    ],
+    "color": "#414a37",
+    "note": "车长独立热像仪 CITV 与 12.7 mm M2 高射机枪",
+    "params": [
+      {
+        "key": "sight",
+        "name": "观瞄",
+        "value": "车长独立热像仪 CITV（第二代前视红外）",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.75
+      },
+      {
+        "key": "mg",
+        "name": "机枪",
+        "value": "12.7 mm M2 重机枪（车长塔）",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.85
+      }
+    ]
+  },
+  {
+    "key": "gun_120",
+    "name": "120 mm 滑膛炮",
+    "offset": [
+      8.6,
+      0.0,
+      1.4
+    ],
+    "color": "#333a2c",
+    "note": "M256 120 mm 滑膛炮，配炮盾与抽气装置",
+    "params": [
+      {
+        "key": "model",
+        "name": "型号",
+        "value": "M256 120 mm 滑膛炮",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；Rh-120 L/44 许可生产型",
+        "confidence": 0.85
+      },
+      {
+        "key": "caliber_mm",
+        "name": "口径",
+        "value": 120,
+        "unit": "mm",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.95
+      },
+      {
+        "key": "barrel_length_m",
+        "name": "身管长",
+        "value": 5.28,
+        "unit": "m",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；L/44 换算",
+        "confidence": 0.65
+      },
+      {
+        "key": "ammo",
+        "name": "弹药",
+        "value": "M829A4 尾翼稳定脱壳穿甲弹 / M830A1 多用途破甲弹",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.75
+      }
+    ]
+  }
+]

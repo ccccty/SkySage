@@ -1,0 +1,295 @@
+[
+  {
+    "key": "nose_cone",
+    "name": "头锥",
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "color": "#4b535c",
+    "note": "钝头气动整流罩，内部容纳末制导与战斗部前端",
+    "params": [
+      {
+        "key": "shape",
+        "name": "气动外形",
+        "value": "钝头卵形整流罩",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.7
+      },
+      {
+        "key": "material",
+        "name": "材料",
+        "value": "复合材料（含导引头/引信窗口段）",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.55
+      },
+      {
+        "key": "function",
+        "name": "功能",
+        "value": "容纳末制导与战斗部前端，降低超声速阻力",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.65
+      }
+    ]
+  },
+  {
+    "key": "guidance_section",
+    "name": "制导舱",
+    "offset": [
+      0.6415,
+      0.0,
+      0.0
+    ],
+    "color": "#c8ccd4",
+    "note": "惯导与 GPS 复合制导舱，全程解算航路并修正偏差",
+    "params": [
+      {
+        "key": "guidance",
+        "name": "制导体制",
+        "value": "惯导 + GPS + DSMAC 景象匹配 / TERCOM 地形匹配",
+        "unit": "",
+        "source_type": "doc",
+        "source_ref": "A02828（Block III 将双通道 GPS 接收机与既有巡航导航系统集成）",
+        "confidence": 0.8
+      },
+      {
+        "key": "retarget",
+        "name": "在飞重定目标",
+        "value": "Block IV 双向卫星数据链支持在飞重定目标与航路更新",
+        "unit": "",
+        "source_type": "doc",
+        "source_ref": "A02950（Tactical Tomahawk 支持在飞重定目标）",
+        "confidence": 0.75
+      },
+      {
+        "key": "gps_receiver",
+        "name": "GPS 接收机",
+        "value": "双通道（Block III 起集成）",
+        "unit": "",
+        "source_type": "doc",
+        "source_ref": "A02828",
+        "confidence": 0.7
+      }
+    ]
+  },
+  {
+    "key": "body",
+    "name": "弹体主段",
+    "offset": [
+      1.8605,
+      0.0,
+      0.0
+    ],
+    "color": "#c8ccd4",
+    "note": "铝合金油箱与战斗部舱段，构成弹体主要承载结构",
+    "params": [
+      {
+        "key": "length_m",
+        "name": "弹长",
+        "value": 5.56,
+        "unit": "m",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.9
+      },
+      {
+        "key": "diameter_m",
+        "name": "弹径",
+        "value": 0.52,
+        "unit": "m",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.9
+      },
+      {
+        "key": "launch_mass_kg",
+        "name": "发射重量",
+        "value": 1600,
+        "unit": "kg",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）；含助推器",
+        "confidence": 0.6
+      },
+      {
+        "key": "warhead",
+        "name": "战斗部",
+        "value": "常规单一式爆破杀伤 454 kg（WDU-36）",
+        "unit": "kg",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.65
+      }
+    ]
+  },
+  {
+    "key": "wing_set",
+    "name": "折叠翼组",
+    "offset": [
+      3.336,
+      0.0,
+      0.0
+    ],
+    "color": "#c8ccd4",
+    "note": "平直折叠弹翼，巡航段展开提供升力维持平飞",
+    "params": [
+      {
+        "key": "count",
+        "name": "片数",
+        "value": 2,
+        "unit": "片",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）；平直折叠弹翼",
+        "confidence": 0.8
+      },
+      {
+        "key": "span_m",
+        "name": "翼展",
+        "value": 2.67,
+        "unit": "m",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.85
+      },
+      {
+        "key": "control_mode",
+        "name": "控制方式",
+        "value": "发射后展开，气动升力维持平飞",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.7
+      }
+    ]
+  },
+  {
+    "key": "intake",
+    "name": "进气口",
+    "offset": [
+      4.5549,
+      0.0,
+      0.0
+    ],
+    "color": "#a8b0bb",
+    "note": "涡扇发动机进气道与整流罩，保证巡航段持续吸气",
+    "params": [
+      {
+        "key": "intake_type",
+        "name": "类型",
+        "value": "涡扇发动机进气口（腹部埋入式）",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.6
+      },
+      {
+        "key": "function",
+        "name": "功能",
+        "value": "巡航段为涡扇发动机持续供气",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.7
+      },
+      {
+        "key": "position",
+        "name": "位置",
+        "value": "弹体腹部，进气整流罩凸出",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.6
+      }
+    ]
+  },
+  {
+    "key": "booster",
+    "name": "助推器",
+    "offset": [
+      5.4531,
+      0.0,
+      0.0
+    ],
+    "color": "#b9c0ca",
+    "note": "固体火箭助推段，为舰射与潜射型提供初始加速",
+    "params": [
+      {
+        "key": "booster_type",
+        "name": "类型",
+        "value": "固体火箭助推器",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.7
+      },
+      {
+        "key": "function",
+        "name": "功能",
+        "value": "舰射/潜射型初始加速与水下出水",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.7
+      },
+      {
+        "key": "separation",
+        "name": "分离方式",
+        "value": "助推结束后轴向分离，转入涡扇巡航",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.65
+      }
+    ]
+  },
+  {
+    "key": "nozzle",
+    "name": "尾喷管",
+    "offset": [
+      6.672,
+      0.0,
+      0.0
+    ],
+    "color": "#b87333",
+    "note": "涡扇发动机尾喷管，汇聚并加速排气产生推力",
+    "params": [
+      {
+        "key": "nozzle_type",
+        "name": "类型",
+        "value": "涡扇发动机收敛喷管",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.6
+      },
+      {
+        "key": "material",
+        "name": "材料",
+        "value": "高温合金",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.5
+      },
+      {
+        "key": "exit_diameter_m",
+        "name": "出口直径",
+        "value": 0.4,
+        "unit": "m",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.5,
+        "meta": {
+          "derived": "model_geometry",
+          "note": "由本模型几何量测换算（非文献值）"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,121 @@
+{
+  "code": "tomahawk",
+  "title": "BGM-109 · 战斧巡航导弹",
+  "title_en": "BGM-109 TOMAHAWK CRUISE MISSILE",
+  "units": "m",
+  "axis": "+X",
+  "up": "+Z",
+  "length_m": 5.56,
+  "diameter_m": 0.52,
+  "parts_count": 7,
+  "explode_ratio": 1.2,
+  "explode_gap_ratio": 1.2831,
+  "explode_total_m": 6.672,
+  "explode_span_m": 12.232,
+  "engine": "BLENDER_EEVEE_NEXT",
+  "engine_note": "",
+  "render": {
+    "exploded": "exploded.png",
+    "assembled": "assembled.png",
+    "resolution": [
+      3200,
+      1800
+    ],
+    "samples": 128,
+    "color_depth": 16,
+    "denoise": true,
+    "dof": {
+      "fstop": 8.0,
+      "focus_distance_m": 82.85,
+      "focus_target": "body"
+    },
+    "metal_roughness_gain": 0.8,
+    "background": "#05080f"
+  },
+  "params": [
+    {
+      "key": "range_km",
+      "name": "最大射程",
+      "value": 1600,
+      "unit": "km",
+      "source_type": "public",
+      "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）；Block IV 射程",
+      "confidence": 0.8
+    },
+    {
+      "key": "max_speed_mach",
+      "name": "巡航速度",
+      "value": 0.72,
+      "unit": "马赫",
+      "source_type": "public",
+      "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+      "confidence": 0.75
+    },
+    {
+      "key": "launch_method",
+      "name": "发射方式",
+      "value": "MK-41 垂直发射系统 / 潜艇鱼雷管水下发射",
+      "unit": "",
+      "source_type": "public",
+      "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+      "confidence": 0.8
+    },
+    {
+      "key": "warhead",
+      "name": "战斗部",
+      "value": "常规单一式爆破杀伤（WDU-36，约 454 kg）",
+      "unit": "",
+      "source_type": "public",
+      "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+      "confidence": 0.7
+    },
+    {
+      "key": "guidance",
+      "name": "制导体制",
+      "value": "惯导 + GPS + DSMAC 景象匹配 / TERCOM 地形匹配",
+      "unit": "",
+      "source_type": "doc",
+      "source_ref": "A02828（Block III 集成双通道 GPS 接收机，与既有巡航导航系统组合）",
+      "confidence": 0.8
+    },
+    {
+      "key": "service_year",
+      "name": "服役年份",
+      "value": 1983,
+      "unit": "年",
+      "source_type": "public",
+      "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+      "confidence": 0.75
+    },
+    {
+      "key": "length_m",
+      "name": "弹长",
+      "value": 5.56,
+      "unit": "m",
+      "source_type": "public",
+      "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+      "confidence": 0.85
+    }
+  ],
+  "geometry": "procedural_bmesh_lathe",
+  "blender": "4.5.10 LTS",
+  "render_seconds": {
+    "assembled": 30.2,
+    "exploded": 12.1
+  },
+  "camera": {
+    "direction": [
+      0.8,
+      -1.0,
+      0.3
+    ],
+    "lens_mm": 170.0,
+    "fit_rect": [
+      0.175,
+      0.825,
+      0.335,
+      0.685
+    ],
+    "mode": "perspective_near_ortho"
+  }
+}

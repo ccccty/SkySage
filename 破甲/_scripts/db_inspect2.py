@@ -1,0 +1,17 @@
+import sqlite3, json
+p=r'D:\work\天穹谋断\runtime\platform.sqlite3'
+con=sqlite3.connect(p); cur=con.cursor()
+print('PROJECTS')
+for r in cur.execute('select id,name,created_at from projects'): print('  ',r)
+print('DOCUMENTS by kind/project')
+for r in cur.execute('select project_id,kind,count(*) from documents group by 1,2 order by 3 desc'): print('  ',r)
+print('INTEL_IMPORTS by kind')
+for r in cur.execute('select kind,count(*) from intel_imports group by 1 order by 2 desc'): print('  ',r)
+print('SOURCES by kind')
+for r in cur.execute('select kind,count(*) from sources group by 1 order by 2 desc'): print('  ',r)
+print('SAMPLE document')
+row=cur.execute('select id,project_id,title,url,kind,created_at from documents order by created_at desc limit 3').fetchall()
+for r in row: print('  ',r)
+print('SAMPLE intel_import')
+for r in cur.execute('select id,project_id,kind,substr(url,1,60),substr(payload,1,200) from intel_imports order by created_at desc limit 2'): print('  ',r)
+con.close()

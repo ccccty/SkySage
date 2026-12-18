@@ -1,0 +1,270 @@
+{
+  "code": "f35a",
+  "title": "F-35A · 闪电II 隐身多用途战斗机",
+  "title_en": "F-35A LIGHTNING II STEALTH MULTIROLE FIGHTER",
+  "spec": "8 PARTS · L=15.75 m · SPAN=10.70 m",
+  "left_header": "部件清单 / PARTS INDEX",
+  "right_header": "爆炸关系 / EXPLODE ORDER",
+  "paragraph": [
+    "沿机体纵轴 +X 按装配站位逐级分离：机身保持基准，其余部件按站位",
+    "依次向 +X 平移，叠层件（座舱盖、主翼、平垂尾）叠加 ±Z 法向抽离，",
+    "使各部件互不遮挡。总爆炸位移 13.40 m，全展开跨距 29.06 m。"
+  ],
+  "dots": [
+    {
+      "n": 1,
+      "key": "fuselage",
+      "name": "机身",
+      "color": "#c8ccd4",
+      "x": 1396.3,
+      "y": 841.2,
+      "top": 812.6,
+      "r": 28.5
+    },
+    {
+      "n": 2,
+      "key": "canopy",
+      "name": "座舱盖",
+      "color": "#16202c",
+      "x": 1334.5,
+      "y": 663.3,
+      "top": 657.7,
+      "r": 6.0
+    },
+    {
+      "n": 3,
+      "key": "main_wing",
+      "name": "主翼",
+      "color": "#b9c0ca",
+      "x": 1571.4,
+      "y": 1060.7,
+      "top": 1017.9,
+      "r": 43.2
+    },
+    {
+      "n": 4,
+      "key": "intake",
+      "name": "进气道",
+      "color": "#4b535c",
+      "x": 1514.0,
+      "y": 750.0,
+      "top": 744.1,
+      "r": 6.0
+    },
+    {
+      "n": 5,
+      "key": "weapon_bay",
+      "name": "内置弹舱",
+      "color": "#3a444e",
+      "x": 1653.7,
+      "y": 1039.3,
+      "top": 1038.0,
+      "r": 6.0
+    },
+    {
+      "n": 6,
+      "key": "vertical_tail",
+      "name": "垂尾",
+      "color": "#96a2b4",
+      "x": 1872.4,
+      "y": 758.4,
+      "top": 734.3,
+      "r": 24.0
+    },
+    {
+      "n": 7,
+      "key": "horizontal_tail",
+      "name": "平尾",
+      "color": "#96a2b4",
+      "x": 1951.0,
+      "y": 1066.2,
+      "top": 1038.5,
+      "r": 27.8
+    },
+    {
+      "n": 8,
+      "key": "nozzle_f135",
+      "name": "F135 尾喷管",
+      "color": "#b87333",
+      "x": 2016.7,
+      "y": 981.0,
+      "top": 967.7,
+      "r": 13.3
+    }
+  ],
+  "offsets": [
+    {
+      "n": 1,
+      "key": "fuselage",
+      "v": 0.0
+    },
+    {
+      "n": 2,
+      "key": "canopy",
+      "v": 1.2
+    },
+    {
+      "n": 3,
+      "key": "main_wing",
+      "v": 3.6
+    },
+    {
+      "n": 4,
+      "key": "intake",
+      "v": 5.8
+    },
+    {
+      "n": 5,
+      "key": "weapon_bay",
+      "v": 7.8
+    },
+    {
+      "n": 6,
+      "key": "vertical_tail",
+      "v": 9.8
+    },
+    {
+      "n": 7,
+      "key": "horizontal_tail",
+      "v": 11.8
+    },
+    {
+      "n": 8,
+      "key": "nozzle_f135",
+      "v": 13.4
+    }
+  ],
+  "kv": [
+    [
+      "机长",
+      "15.75 m"
+    ],
+    [
+      "翼展",
+      "10.70 m"
+    ],
+    [
+      "部件",
+      "8 组"
+    ],
+    [
+      "爆炸比",
+      "0.85 × L"
+    ],
+    [
+      "总位移",
+      "13.40 m"
+    ]
+  ],
+  "model_params": [
+    {
+      "key": "length_m",
+      "name": "机长",
+      "value": 15.7,
+      "unit": "m",
+      "text": "15.7 m",
+      "source_type": "public"
+    },
+    {
+      "key": "span_m",
+      "name": "翼展",
+      "value": 10.7,
+      "unit": "m",
+      "text": "10.7 m",
+      "source_type": "public"
+    },
+    {
+      "key": "height_m",
+      "name": "机高",
+      "value": 4.38,
+      "unit": "m",
+      "text": "4.38 m",
+      "source_type": "public"
+    },
+    {
+      "key": "power",
+      "name": "动力",
+      "value": "1 × F135-PW-100 涡扇发动机，加力推力 191 kN",
+      "unit": "",
+      "text": "1 × F135-PW-100 涡扇发动机，加力推力 191 kN",
+      "source_type": "public"
+    },
+    {
+      "key": "max_speed_mach",
+      "name": "最大速度",
+      "value": 1.6,
+      "unit": "马赫",
+      "text": "1.6 马赫",
+      "source_type": "public"
+    },
+    {
+      "key": "payload",
+      "name": "武备/载荷",
+      "value": "内置弹舱 8,160 kg；内置 AIM-120 ×4 + GBU-31 ×2；1 × 25 mm GAU-22/A",
+      "unit": "",
+      "text": "内置弹舱 8,160 kg；内置 AIM-120 ×4 + GBU-31 ×2；1 × 25 mm GAU-22/A",
+      "source_type": "public"
+    },
+    {
+      "key": "service_year",
+      "name": "服役年份",
+      "value": 2016,
+      "unit": "年",
+      "text": "2016 年",
+      "source_type": "public"
+    },
+    {
+      "key": "crew",
+      "name": "乘员",
+      "value": 1,
+      "unit": "人",
+      "text": "1 人",
+      "source_type": "public"
+    },
+    {
+      "key": "unit_price",
+      "name": "单价",
+      "value": "约 8,250 万美元（Lot 15 批次公开合同均价，含机体与发动机）",
+      "unit": "",
+      "text": "约 8,250 万美元（Lot 15 批次公开合同均价，含机体与发动机）",
+      "source_type": "public"
+    }
+  ],
+  "spec_card": [
+    {
+      "name": "机长",
+      "text": "15.7 m"
+    },
+    {
+      "name": "翼展",
+      "text": "10.7 m"
+    },
+    {
+      "name": "机高",
+      "text": "4.38 m"
+    },
+    {
+      "name": "动力",
+      "text": "1 × F135，191 kN 加力"
+    },
+    {
+      "name": "最大速度",
+      "text": "1.6 马赫"
+    },
+    {
+      "name": "武备/载荷",
+      "text": "内置 8,160 kg"
+    }
+  ],
+  "dim": {
+    "total_offset": 13.4,
+    "axis": "x",
+    "label": "轴向爆炸位移 13.40 m  =  0.85 × 机长 15.75 m",
+    "span": 29.059
+  },
+  "scale": {
+    "px_per_m": 29.09,
+    "len_m": 1.0
+  },
+  "footer": "天穹谋断 · 破甲 / 非导弹装备 · 程序化几何 Blender 4.5.10 LTS · EEVEE Next · 3200x1800"
+}

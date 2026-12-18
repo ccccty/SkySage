@@ -1,0 +1,240 @@
+{
+  "code": "ford_cvn",
+  "title": "福特级 · 核动力航空母舰",
+  "title_en": "GERALD R. FORD CLASS NUCLEAR-POWERED AIRCRAFT CARRIER",
+  "spec": "6 PARTS · L=337.0 m · B=78.0 m",
+  "left_header": "部件清单 / PARTS INDEX",
+  "right_header": "爆炸关系 / EXPLODE ORDER",
+  "paragraph": [
+    "航母体量大、构件沿垂直方向叠置，故采用 +Z 垂直分层爆炸：球鼻艏向 -Z 抽离，",
+    "舰体为基准层，飞行甲板、升降机、电磁弹射器、舰岛依次向上抬升。",
+    "总爆炸位移 74.00 m，全展开高度 157.50 m。"
+  ],
+  "dots": [
+    {
+      "n": 1,
+      "key": "bulbous_bow",
+      "name": "球鼻艏",
+      "color": "#4b555f",
+      "x": 1199.4,
+      "y": 1019.1,
+      "top": 1014.0,
+      "r": 6.0
+    },
+    {
+      "n": 2,
+      "key": "hull",
+      "name": "舰体",
+      "color": "#505a66",
+      "x": 1592.8,
+      "y": 1005.9,
+      "top": 974.8,
+      "r": 31.0
+    },
+    {
+      "n": 3,
+      "key": "flight_deck",
+      "name": "飞行甲板",
+      "color": "#262e36",
+      "x": 1594.1,
+      "y": 868.2,
+      "top": 842.0,
+      "r": 26.4
+    },
+    {
+      "n": 4,
+      "key": "deck_elevator",
+      "name": "舰载机升降机",
+      "color": "#262e36",
+      "x": 1583.4,
+      "y": 811.5,
+      "top": 780.9,
+      "r": 30.8
+    },
+    {
+      "n": 5,
+      "key": "catapult_emals",
+      "name": "电磁弹射器",
+      "color": "#3d4652",
+      "x": 1435.2,
+      "y": 754.3,
+      "top": 740.5,
+      "r": 13.8
+    },
+    {
+      "n": 6,
+      "key": "island",
+      "name": "舰岛",
+      "color": "#4b555f",
+      "x": 1812.3,
+      "y": 702.3,
+      "top": 662.7,
+      "r": 39.6
+    }
+  ],
+  "offsets": [
+    {
+      "n": 1,
+      "key": "bulbous_bow",
+      "v": -24.0
+    },
+    {
+      "n": 2,
+      "key": "hull",
+      "v": 0.0
+    },
+    {
+      "n": 3,
+      "key": "flight_deck",
+      "v": 30.0
+    },
+    {
+      "n": 4,
+      "key": "deck_elevator",
+      "v": 46.0
+    },
+    {
+      "n": 5,
+      "key": "catapult_emals",
+      "v": 58.0
+    },
+    {
+      "n": 6,
+      "key": "island",
+      "v": 74.0
+    }
+  ],
+  "kv": [
+    [
+      "舰长",
+      "337.0 m"
+    ],
+    [
+      "甲板宽",
+      "78.0 m"
+    ],
+    [
+      "部件",
+      "6 组"
+    ],
+    [
+      "分层",
+      "6 层 / +Z"
+    ],
+    [
+      "总位移",
+      "74.00 m"
+    ]
+  ],
+  "model_params": [
+    {
+      "key": "length_m",
+      "name": "舰长",
+      "value": 337,
+      "unit": "m",
+      "text": "337 m",
+      "source_type": "public"
+    },
+    {
+      "key": "beam_m",
+      "name": "飞行甲板宽",
+      "value": 78,
+      "unit": "m",
+      "text": "78 m",
+      "source_type": "public"
+    },
+    {
+      "key": "draft_m",
+      "name": "吃水",
+      "value": 12,
+      "unit": "m",
+      "text": "12 m",
+      "source_type": "public"
+    },
+    {
+      "key": "power",
+      "name": "动力",
+      "value": "2 × A1B 核反应堆（4 轴推进）",
+      "unit": "",
+      "text": "2 × A1B 核反应堆（4 轴推进）",
+      "source_type": "public"
+    },
+    {
+      "key": "max_speed_kn",
+      "name": "最大速度",
+      "value": 30,
+      "unit": "kn",
+      "text": "30 kn",
+      "source_type": "public"
+    },
+    {
+      "key": "airwing",
+      "name": "武备/载荷",
+      "value": "各型舰载机 75 架以上；EMALS 电磁弹射 4 条；RIM-162 等自卫武器",
+      "unit": "",
+      "text": "各型舰载机 75 架以上；EMALS 电磁弹射 4 条；RIM-162 等自卫武器",
+      "source_type": "public"
+    },
+    {
+      "key": "service_year",
+      "name": "服役年份",
+      "value": 2017,
+      "unit": "年",
+      "text": "2017 年",
+      "source_type": "public"
+    },
+    {
+      "key": "crew",
+      "name": "乘员",
+      "value": 4500,
+      "unit": "人",
+      "text": "4500 人",
+      "source_type": "public"
+    },
+    {
+      "key": "unit_price",
+      "name": "单价",
+      "value": "约 133 亿美元（首舰 CVN-78 含研发摊销）",
+      "unit": "",
+      "text": "约 133 亿美元（首舰 CVN-78 含研发摊销）",
+      "source_type": "public"
+    }
+  ],
+  "spec_card": [
+    {
+      "name": "舰长",
+      "text": "337 m"
+    },
+    {
+      "name": "飞行甲板宽",
+      "text": "78 m"
+    },
+    {
+      "name": "吃水",
+      "text": "12 m"
+    },
+    {
+      "name": "动力",
+      "text": "2 × A1B 核反应堆"
+    },
+    {
+      "name": "最大速度",
+      "text": "30 kn"
+    },
+    {
+      "name": "武备/载荷",
+      "text": "舰载机 75 架以上"
+    }
+  ],
+  "dim": {
+    "total_offset": 74.0,
+    "axis": "z",
+    "label": "垂直爆炸位移 74.00 m（沿 +Z 分层展开）",
+    "span": 157.5
+  },
+  "scale": {
+    "px_per_m": 2.66,
+    "len_m": 1.0
+  },
+  "footer": "天穹谋断 · 破甲 / 非导弹装备 · 程序化几何 Blender 4.5.10 LTS · EEVEE Next · 3200x1800"
+}

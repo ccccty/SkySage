@@ -1,0 +1,238 @@
+{
+  "code": "iskander",
+  "title": "9M723 · 匕首 / 伊斯坎德尔-M 弹道导弹",
+  "title_en": "KINZHAL / ISKANDER-M AEROBALLISTIC",
+  "spec": "7 PARTS · L=7.20 m · D=0.92 m",
+  "left_header": "部件清单 / PARTS INDEX",
+  "right_header": "爆炸关系 / EXPLODE ORDER",
+  "paragraph": [
+    "沿弹体纵轴 +X 单轴逐级分离：自头锥起按装配顺序依次向 +X 平移，",
+    "级间间隙按各部件轴向长度等比分配，保持原始相对位置不变。",
+    "总爆炸位移 8.64 m = 1.2 × 弹长；全展开跨距 15.84 m。"
+  ],
+  "dots": [
+    {
+      "n": 1,
+      "key": "seeker",
+      "name": "导引头",
+      "color": "#3a444e",
+      "x": 660.8,
+      "y": 704.2,
+      "top": 671.7,
+      "r": 32.4
+    },
+    {
+      "n": 2,
+      "key": "nose_cone",
+      "name": "头锥",
+      "color": "#4b535c",
+      "x": 827.5,
+      "y": 734.4,
+      "top": 678.0,
+      "r": 56.1
+    },
+    {
+      "n": 3,
+      "key": "body",
+      "name": "弹体主段",
+      "color": "#c8ccd4",
+      "x": 1157.5,
+      "y": 794.2,
+      "top": 736.2,
+      "r": 57.7
+    },
+    {
+      "n": 4,
+      "key": "control_section",
+      "name": "姿控舱",
+      "color": "#96a2b4",
+      "x": 1660.6,
+      "y": 885.3,
+      "top": 825.3,
+      "r": 59.7
+    },
+    {
+      "n": 5,
+      "key": "fin_set",
+      "name": "尾翼组",
+      "color": "#c8ccd4",
+      "x": 2025.0,
+      "y": 951.3,
+      "top": 864.4,
+      "r": 86.4
+    },
+    {
+      "n": 6,
+      "key": "motor",
+      "name": "固体发动机",
+      "color": "#b9c0ca",
+      "x": 2349.9,
+      "y": 1010.2,
+      "top": 958.9,
+      "r": 51.0
+    },
+    {
+      "n": 7,
+      "key": "nozzle",
+      "name": "喷管",
+      "color": "#b87333",
+      "x": 2550.4,
+      "y": 1046.5,
+      "top": 1003.6,
+      "r": 42.7
+    }
+  ],
+  "offsets": [
+    {
+      "n": 1,
+      "key": "seeker",
+      "v": 0.0
+    },
+    {
+      "n": 2,
+      "key": "nose_cone",
+      "v": 0.6863
+    },
+    {
+      "n": 3,
+      "key": "body",
+      "v": 2.0181
+    },
+    {
+      "n": 4,
+      "key": "control_section",
+      "v": 4.5407
+    },
+    {
+      "n": 5,
+      "key": "fin_set",
+      "v": 6.1804
+    },
+    {
+      "n": 6,
+      "key": "motor",
+      "v": 7.694
+    },
+    {
+      "n": 7,
+      "key": "nozzle",
+      "v": 8.64
+    }
+  ],
+  "kv": [
+    [
+      "弹长",
+      "7.20 m"
+    ],
+    [
+      "弹径",
+      "0.92 m"
+    ],
+    [
+      "部件",
+      "7 组"
+    ],
+    [
+      "爆炸比",
+      "1.2 × L"
+    ],
+    [
+      "总位移",
+      "8.64 m"
+    ]
+  ],
+  "model_params": [
+    {
+      "key": "range_km",
+      "name": "最大射程",
+      "value": 500,
+      "unit": "km",
+      "text": "500 km",
+      "source_type": "public"
+    },
+    {
+      "key": "apogee_km",
+      "name": "弹道顶点",
+      "value": 50,
+      "unit": "km",
+      "text": "50 km",
+      "source_type": "public"
+    },
+    {
+      "key": "max_speed_mach",
+      "name": "最大速度",
+      "value": 6.5,
+      "unit": "马赫",
+      "text": "6.5 马赫",
+      "source_type": "public"
+    },
+    {
+      "key": "launch_method",
+      "name": "发射方式",
+      "value": "9P78-1 发射车倾斜/垂直发射（2 联装）",
+      "unit": "",
+      "text": "9P78-1 发射车倾斜/垂直发射（2 联装）",
+      "source_type": "public"
+    },
+    {
+      "key": "warhead",
+      "name": "战斗部",
+      "value": "高爆 / 集束 / 侵彻 480 kg",
+      "unit": "kg",
+      "text": "高爆 / 集束 / 侵彻 480 kg",
+      "source_type": "public"
+    },
+    {
+      "key": "guidance",
+      "name": "制导体制",
+      "value": "惯导 + 光学/雷达复合末制导（全程机动）",
+      "unit": "",
+      "text": "惯导 + 光学/雷达复合末制导（全程机动）",
+      "source_type": "public"
+    },
+    {
+      "key": "service_year",
+      "name": "服役年份",
+      "value": 2006,
+      "unit": "年",
+      "text": "2006 年",
+      "source_type": "public"
+    }
+  ],
+  "spec_card": [
+    {
+      "name": "最大射程",
+      "text": "500 km"
+    },
+    {
+      "name": "最大速度",
+      "text": "6.5 马赫"
+    },
+    {
+      "name": "发射方式",
+      "text": "9P78-1 倾斜/垂直"
+    },
+    {
+      "name": "战斗部",
+      "text": "高爆/集束/侵彻 480 kg"
+    },
+    {
+      "name": "制导体制",
+      "text": "惯导 + 光学/雷达末制导"
+    },
+    {
+      "name": "弹道顶点",
+      "text": "50 km"
+    }
+  ],
+  "dim": {
+    "total_offset": 8.64,
+    "label": "轴向爆炸位移 8.64 m  =  1.2 × 弹长 7.20 m",
+    "span": 15.84
+  },
+  "scale": {
+    "px_per_m": 115.99,
+    "len_m": 1.0
+  },
+  "footer": "天穹谋断 · 破甲 / 程序化几何 Blender 4.5.10 LTS · EEVEE Next · 3200x1800"
+}

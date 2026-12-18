@@ -1,0 +1,529 @@
+/* ==========================================================================
+   天穹谋断 · 工作台主题层（workbench-theme.css，最后加载）
+   定位：只做「主题」——颜色、描边、圆角、状态色、焦点环、等宽数字，以及
+   style.css 尚未覆盖的补充规则。结构尺寸与断点归 style.css，本文件刻意不
+   重复声明布局，以免压掉其响应式规则（本文件后加载，后者会无条件生效）。
+   本文件不定义调色板变量：颜色一律引用 style.css 的 v0.7 令牌。
+   ========================================================================== */
+
+/* 配色方案声明；令牌块在 style.css（保留该选择器以维持样式层契约） */
+:root {
+  color-scheme: light;
+}
+
+/* 旧变量名收敛：intel.css 与组件 scoped 样式仍在引用 --navy/--teal/--border/
+   --muted，这里统一指向令牌。作用域限定 .app-shell，不产生第二套色板，
+   也不污染顶层令牌块。 */
+.app-shell {
+  --navy: var(--bg-shell);
+  --teal: var(--accent);
+  --border: var(--line);
+  --muted: var(--text-3);
+}
+
+/* --------------------------------------------------------------------------
+   1. 深空外壳：只调色，不动宽度/高度/断点（规范 5.1–5.3）
+   -------------------------------------------------------------------------- */
+
+.workbench-skip {
+  position: fixed;
+  top: var(--s3);
+  left: var(--s4);
+  z-index: 90;
+  padding: var(--s2) var(--s3);
+  background: var(--bg-surface);
+  border: 2px solid var(--accent);
+  border-radius: var(--r);
+  color: var(--text-1);
+  font-size: var(--fs-13);
+  transform: translateY(-160%);
+}
+
+.workbench-skip:focus {
+  transform: none;
+}
+
+.sidebar {
+  border-right-color: var(--line-shell);
+}
+
+.brand {
+  color: var(--text-on-shell);
+}
+
+.brand small {
+  color: var(--text-on-shell-dim);
+}
+
+.brand-mark {
+  transform: none;
+}
+
+.workspace-selector {
+  border-color: var(--line-shell);
+}
+
+.workspace-selector small {
+  color: var(--text-on-shell-dim);
+}
+
+.nav-group {
+  color: var(--text-on-shell-dim);
+}
+
+.workspace-selector select {
+  color: var(--text-on-shell);
+}
+
+.workspace-avatar {
+  color: var(--accent-glow);
+}
+
+.sidebar .user-avatar {
+  background: var(--bg-shell-3);
+  color: var(--accent-glow);
+}
+
+.nav-item {
+  color: var(--text-on-shell);
+  transition: color var(--t-fast), background var(--t-fast);
+}
+
+.nav-item:hover {
+  background: color-mix(in srgb, var(--text-on-shell) 6%, transparent);
+  color: var(--text-on-shell);
+}
+
+.nav-item.active {
+  color: var(--accent-wash);
+}
+
+.nav-item.active::before {
+  background: var(--accent-glow);
+}
+
+.nav-count {
+  background: color-mix(in srgb, var(--accent-glow) 12%, transparent);
+  color: var(--accent-glow);
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.local-mode {
+  color: var(--text-on-shell-dim);
+}
+
+.profile small {
+  color: var(--text-on-shell-dim);
+}
+
+.local-mode>span:last-child {
+  color: var(--text-on-shell-dim);
+}
+
+.local-mode .status-dot {
+  background: var(--ok);
+}
+
+.topbar {
+  background: var(--bg-surface);
+  border-bottom-color: var(--line);
+}
+
+.topbar .breadcrumb {
+  color: var(--text-3);
+}
+
+.topbar .breadcrumb strong {
+  color: var(--text-1);
+  font-weight: 500;
+}
+
+.page-heading {
+  color: var(--text-1);
+}
+
+.page-heading h1 {
+  color: var(--text-1);
+  letter-spacing: 0;
+}
+
+.page-heading p {
+  color: var(--text-3);
+}
+
+/* --------------------------------------------------------------------------
+   2. 面板与卡片：白底 + 发丝线，面板一律无投影（规范 5.4 / 5.12 / 5.13）
+   -------------------------------------------------------------------------- */
+
+.panel,
+.stat-card,
+.tool-card,
+.add-card {
+  box-shadow: none;
+  border-color: var(--line);
+}
+
+.panel-heading {
+  border-bottom-color: var(--line);
+}
+
+.panel-heading h3,
+.section-heading h3 {
+  color: var(--text-1);
+}
+
+/* --------------------------------------------------------------------------
+   3. 按钮与文字按钮（规范 5.6）
+   -------------------------------------------------------------------------- */
+
+.button,
+.icon-btn,
+.text-button {
+  transition: background var(--t-fast), color var(--t-fast), border-color var(--t-fast);
+}
+
+.button {
+  border-radius: var(--r);
+}
+
+.button.small {
+  border-radius: var(--r-sm);
+  font-size: var(--fs-12);
+}
+
+.button.primary {
+  color: var(--bg-surface);
+}
+
+.button.primary:hover:not(:disabled) {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
+
+.button.secondary {
+  background: var(--bg-surface);
+  border-color: var(--line);
+  color: var(--text-2);
+}
+
+.button.secondary:hover:not(:disabled) {
+  background: var(--bg-subtle);
+  border-color: var(--line-strong);
+}
+
+.text-button,
+.table-link {
+  color: var(--accent-ink);
+}
+
+/* --------------------------------------------------------------------------
+   4. 提示条 / 辅助文字 / 空状态（规范 5.9）
+   -------------------------------------------------------------------------- */
+
+.notice {
+  border-radius: var(--r);
+}
+
+.notice.error-text,
+.error-text {
+  color: var(--danger);
+}
+
+.notice.error-text {
+  background: var(--danger-wash);
+  border-color: color-mix(in srgb, var(--danger) 22%, transparent);
+}
+
+.helper {
+  color: var(--text-3);
+}
+
+.field-heading small {
+  color: var(--text-3);
+}
+
+.empty p {
+  color: var(--text-3);
+  max-width: 46ch;
+}
+
+/* --------------------------------------------------------------------------
+   5. 键盘焦点：补齐 style.css 未覆盖的控件类型（规范 6）
+   -------------------------------------------------------------------------- */
+
+button:focus-visible,
+a:focus-visible,
+summary:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.sidebar :focus-visible {
+  outline-color: var(--accent-glow);
+}
+
+/* --------------------------------------------------------------------------
+   6. 状态标签：统一到令牌色对（规范 5.7）
+   -------------------------------------------------------------------------- */
+
+.app-shell .tag {
+  border-radius: var(--r-sm);
+  font-size: var(--fs-12);
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.app-shell .tag.RUNNING {
+  background: var(--info-wash);
+  border-color: color-mix(in srgb, var(--info) 22%, transparent);
+  color: var(--info);
+}
+
+.app-shell .tag.WAITING_INPUT,
+.app-shell .tag.QUEUED {
+  background: var(--warn-wash);
+  border-color: color-mix(in srgb, var(--warn) 22%, transparent);
+  color: var(--warn);
+}
+
+.app-shell .tag.FAILED {
+  background: var(--danger-wash);
+  border-color: color-mix(in srgb, var(--danger) 22%, transparent);
+  color: var(--danger);
+}
+
+.app-shell .tag.SUCCEEDED {
+  background: var(--ok-wash);
+  border-color: color-mix(in srgb, var(--ok) 22%, transparent);
+  color: var(--ok);
+}
+
+.app-shell .tag.CANCELED {
+  background: var(--danger-wash);
+  border-color: color-mix(in srgb, var(--danger) 22%, transparent);
+  color: var(--danger);
+}
+
+/* --------------------------------------------------------------------------
+   7. 概览主视觉：深底上的文字与按钮可辨性（规范 5.11）
+   -------------------------------------------------------------------------- */
+
+.overview-command {
+  border-radius: var(--r-lg);
+}
+
+.overview-kicker {
+  color: var(--accent-glow);
+}
+
+.overview-command h2 {
+  color: var(--text-on-shell);
+}
+
+.overview-command p {
+  color: var(--text-on-shell-dim);
+}
+
+.overview-command .button.primary {
+  border-color: var(--accent-glow);
+  color: var(--accent-glow);
+}
+
+.overview-command .button.primary:hover {
+  background: color-mix(in srgb, var(--accent-glow) 26%, transparent);
+  border-color: var(--accent-glow);
+  color: var(--bg-surface);
+}
+
+.overview-command .button.secondary {
+  border-color: var(--line-shell);
+  color: var(--text-on-shell);
+}
+
+.overview-command .button.secondary:hover {
+  background: color-mix(in srgb, var(--text-on-shell) 12%, transparent);
+  border-color: var(--line-shell);
+}
+
+.overview-active {
+  color: var(--text-on-shell);
+}
+
+.overview-active:hover {
+  border-color: var(--accent-glow);
+}
+
+.overview-active strong {
+  font-variant-numeric: tabular-nums;
+}
+
+/* --------------------------------------------------------------------------
+   8. 数字与元信息：等宽 + 等宽数字（规范 3）
+   -------------------------------------------------------------------------- */
+
+.stat-card strong,
+.activity-row small,
+.dataset-row small {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.stat-card strong {
+  color: var(--text-1);
+}
+
+.tool-card:hover,
+.add-card:hover {
+  background: var(--bg-subtle);
+  border-color: var(--line-strong);
+}
+
+.tool-icon.teal,
+.activity-icon,
+.provider-icon {
+  background: var(--accent-wash);
+  color: var(--accent-ink);
+}
+
+.activity-row:hover,
+.document-row:hover,
+.search-result:hover,
+.portfolio-card:hover {
+  background: var(--bg-subtle);
+}
+
+/* --------------------------------------------------------------------------
+   9. 表单控件与写作工作区：只调色与选中态，不改布局
+   -------------------------------------------------------------------------- */
+
+.search-box,
+.filter-input,
+.portfolio-search,
+.editor-heading,
+.form-body :is(input,select,textarea),
+.workflow-inputs :is(select,textarea),
+.assistant-body textarea {
+  border-color: var(--line);
+  color: var(--text-1);
+}
+
+.editor-tabs {
+  background: var(--bg-subtle);
+  border-color: var(--line);
+}
+
+.editor-tabs button.selected,
+.manuscript-item.selected,
+.mode-switch .selected {
+  background: var(--accent-wash);
+  color: var(--accent-ink);
+}
+
+.markdown-editor,
+.markdown-preview {
+  background: var(--bg-surface);
+  color: var(--text-1);
+}
+
+.log-view {
+  background: var(--bg-shell);
+  border-radius: var(--r);
+  color: var(--text-on-shell);
+}
+
+.editor-footer,
+.settings-section,
+.studio-container,
+.portfolio-backdrop,
+.job-details {
+  border-color: var(--line);
+}
+
+.workflow-step.selected,
+.workflow-step.done {
+  border-color: var(--accent);
+}
+
+.workflow-step.done {
+  border-color: color-mix(in srgb, var(--ok) 32%, transparent);
+}
+
+/* --------------------------------------------------------------------------
+   10. 在线检索与交付卡（style.css 未覆盖的补充规则）
+   -------------------------------------------------------------------------- */
+
+.writing-online {
+  margin: var(--s2) 0;
+  padding: var(--s2) var(--s3);
+  background: var(--bg-subtle);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  color: var(--text-2);
+  font-size: var(--fs-13);
+}
+
+.writing-online summary {
+  color: var(--accent-ink);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.writing-online label {
+  display: grid;
+  gap: var(--s1);
+  margin-top: var(--s2);
+  font-size: var(--fs-13);
+  color: var(--text-2);
+}
+
+.writing-online input {
+  min-height: 38px;
+  max-width: 100%;
+  padding: 0 var(--s3);
+  background: var(--bg-surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  color: var(--text-1);
+  font-size: var(--fs-14);
+}
+
+.writing-online small {
+  display: block;
+  margin-top: var(--s1);
+  font-size: var(--fs-12);
+  line-height: 1.7;
+  color: var(--text-3);
+}
+
+.delivery-card .delivery-card-top .delivery-kind,
+.delivery-card .delivery-meta {
+  color: var(--text-3);
+  font-size: var(--fs-12);
+}
+
+.assets-hub .portfolio-card-body h3 {
+  overflow-wrap: anywhere;
+}
+
+/* --------------------------------------------------------------------------
+   11. 动效偏好（断点由 style.css 负责，这里只保留动效与触控目标）
+   -------------------------------------------------------------------------- */
+
+@media (max-width:760px) {
+  .button:not(.small) {
+    min-height: 44px;
+  }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  .app-shell button,
+  .app-shell a,
+  .app-shell input,
+  .app-shell select {
+    transition: none;
+  }
+}

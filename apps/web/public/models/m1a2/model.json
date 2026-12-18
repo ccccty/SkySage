@@ -1,0 +1,140 @@
+{
+  "code": "m1a2",
+  "title": "M1A2 SEPv3 · 艾布拉姆斯主战坦克",
+  "title_en": "M1A2 SEPV3 ABRAMS MAIN BATTLE TANK",
+  "units": "m",
+  "axis": "+X",
+  "up": "+Z",
+  "explode_axis": "+X",
+  "explode_aux": "主轴 +X 前后分级位移；车体之外的底盘件另加 -Z、炮塔件另加 +Z 抽离",
+  "length_m": 9.83,
+  "width_m": 3.66,
+  "height_m": 2.44,
+  "span_m": 3.66,
+  "parts_count": 7,
+  "explode_ratio": 0.88,
+  "explode_gap_m": 1.4388,
+  "explode_total_m": 8.6,
+  "explode_span_m": 18.41,
+  "explode_span_xyz_m": [
+    18.41,
+    3.66,
+    8.46
+  ],
+  "engine": "BLENDER_EEVEE_NEXT",
+  "engine_note": "",
+  "render": {
+    "exploded": "exploded.png",
+    "assembled": "assembled.png",
+    "resolution": [
+      3200,
+      1800
+    ],
+    "samples": 128,
+    "color_depth": 16,
+    "denoise": true,
+    "dof": {
+      "fstop": 8.0,
+      "focus_distance_m": 230.16,
+      "focus_target": "hull"
+    },
+    "metal_roughness_gain": 0.8,
+    "background": "#05080f"
+  },
+  "params": [
+    {
+      "key": "length_m",
+      "name": "全长（含炮）",
+      "value": 9.8,
+      "unit": "m",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.85
+    },
+    {
+      "key": "width_m",
+      "name": "车宽",
+      "value": 3.7,
+      "unit": "m",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.85
+    },
+    {
+      "key": "height_m",
+      "name": "车高（至炮塔顶）",
+      "value": 2.44,
+      "unit": "m",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.8
+    },
+    {
+      "key": "power",
+      "name": "动力",
+      "value": "AGT1500 燃气轮机 1,500 hp + 液力机械传动",
+      "unit": "",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.9
+    },
+    {
+      "key": "max_speed_kmh",
+      "name": "最大速度",
+      "value": 67,
+      "unit": "km/h",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.8
+    },
+    {
+      "key": "armament",
+      "name": "武备",
+      "value": "1 × M256 120 mm 滑膛炮；1 × 12.7 mm M2；2 × 7.62 mm M240",
+      "unit": "",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.9
+    },
+    {
+      "key": "service_year",
+      "name": "服役年份",
+      "value": 1992,
+      "unit": "年",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；M1A2 1992 年服役，SEPv3 批次 2017 年起交付",
+      "confidence": 0.75
+    },
+    {
+      "key": "crew",
+      "name": "乘员",
+      "value": 4,
+      "unit": "人",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.95
+    }
+  ],
+  "geometry": "procedural_bmesh_loft",
+  "blender": "4.5.10 LTS",
+  "render_seconds": {
+    "assembled": 14.9,
+    "exploded": 9.1
+  },
+  "camera": {
+    "direction": [
+      0.78,
+      -1.0,
+      0.46
+    ],
+    "lens_mm": 170.0,
+    "fit_rect": [
+      0.15,
+      0.85,
+      0.3,
+      0.715
+    ],
+    "mode": "perspective_near_ortho"
+  },
+  "category": "地面平台 / GROUND"
+}

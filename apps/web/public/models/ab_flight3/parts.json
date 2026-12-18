@@ -1,0 +1,246 @@
+[
+  {
+    "key": "hull",
+    "name": "舰体",
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "color": "#505a66",
+    "note": "钢质舰体，舷弧与方尾，满载排水量 9,700 t 级",
+    "params": [
+      {
+        "key": "displacement_t",
+        "name": "满载排水量",
+        "value": 9700,
+        "unit": "t",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.75
+      },
+      {
+        "key": "material",
+        "name": "舰体材料",
+        "value": "高强度低合金钢（HSLA 系列）",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.6
+      }
+    ]
+  },
+  {
+    "key": "superstructure",
+    "name": "上层建筑",
+    "offset": [
+      12.0,
+      0.0,
+      10.0
+    ],
+    "color": "#4b555f",
+    "note": "封闭式上层建筑与主桅，集成指挥与电子设备",
+    "params": [
+      {
+        "key": "material",
+        "name": "结构",
+        "value": "钢质封闭式上层建筑（Flight III 强化生存性）",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.55
+      },
+      {
+        "key": "mast_h_m",
+        "name": "桅高",
+        "value": 22.6,
+        "unit": "m",
+        "source_type": "public",
+        "source_ref": "本模型几何量测（自甲板起算）",
+        "confidence": 0.35
+      }
+    ]
+  },
+  {
+    "key": "spy6_array",
+    "name": "SPY-6 四面阵",
+    "offset": [
+      26.0,
+      0.0,
+      15.0
+    ],
+    "color": "#3d4652",
+    "note": "SPY-6(V)1 四面有源相控阵，每面 37 个 RMA",
+    "params": [
+      {
+        "key": "array_m",
+        "name": "阵面尺寸",
+        "value": 4.27,
+        "unit": "m",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；14 ft 见方（37 个 RMA 组成）",
+        "confidence": 0.65
+      },
+      {
+        "key": "rma_count",
+        "name": "阵元模块",
+        "value": 37,
+        "unit": "个 RMA/面",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.7
+      },
+      {
+        "key": "sensitivity",
+        "name": "灵敏度",
+        "value": "约为 SPY-1D 的 30 倍（厂商公开口径）",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；雷神公开宣传口径",
+        "confidence": 0.55
+      }
+    ]
+  },
+  {
+    "key": "mk41_vls",
+    "name": "MK-41 垂直发射系统",
+    "offset": [
+      38.0,
+      0.0,
+      6.5
+    ],
+    "color": "#4b555f",
+    "note": "96 单元 MK-41 垂发（前 32 + 后 64），热发射",
+    "params": [
+      {
+        "key": "cells",
+        "name": "单元数",
+        "value": 96,
+        "unit": "单元",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；前 32 + 后 64",
+        "confidence": 0.85
+      },
+      {
+        "key": "cell_size_m",
+        "name": "单元尺寸",
+        "value": "0.635 × 0.635 × 7.7",
+        "unit": "m",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；打击型（Strike-length）模块",
+        "confidence": 0.65
+      },
+      {
+        "key": "launch",
+        "name": "发射方式",
+        "value": "热发射（箱式垂直发射）",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.85
+      }
+    ]
+  },
+  {
+    "key": "main_gun",
+    "name": "127 mm 舰炮",
+    "offset": [
+      50.0,
+      0.0,
+      8.0
+    ],
+    "color": "#3d4652",
+    "note": "Mk 45 Mod 4 127 mm 舰炮，兼顾对海/对陆火力",
+    "params": [
+      {
+        "key": "model",
+        "name": "型号",
+        "value": "Mk 45 Mod 4 127 mm 舰炮",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.85
+      },
+      {
+        "key": "caliber_mm",
+        "name": "口径",
+        "value": 127,
+        "unit": "mm",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.95
+      },
+      {
+        "key": "range_km",
+        "name": "射程",
+        "value": 23,
+        "unit": "km",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；常规弹，增程弹另计",
+        "confidence": 0.55
+      }
+    ]
+  },
+  {
+    "key": "funnel",
+    "name": "烟囱",
+    "offset": [
+      62.0,
+      0.0,
+      14.0
+    ],
+    "color": "#4b555f",
+    "note": "双烟囱排气舱，燃气轮机排气与红外抑制",
+    "params": [
+      {
+        "key": "count",
+        "name": "数量",
+        "value": 2,
+        "unit": "座",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.85
+      },
+      {
+        "key": "note",
+        "name": "排气",
+        "value": "燃气轮机排气，设红外抑制与排气冷却",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.55
+      }
+    ]
+  },
+  {
+    "key": "helo_deck",
+    "name": "直升机甲板",
+    "offset": [
+      74.0,
+      0.0,
+      4.0
+    ],
+    "color": "#2f3841",
+    "note": "双机库与直升机甲板，可搭载 2 架 MH-60R",
+    "params": [
+      {
+        "key": "hangar",
+        "name": "机库",
+        "value": "双机库",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.85
+      },
+      {
+        "key": "helo",
+        "name": "搭载",
+        "value": "2 × MH-60R 反潜直升机",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.75
+      }
+    ]
+  }
+]

@@ -1,0 +1,125 @@
+{
+  "code": "thaad",
+  "title": "THAAD · 萨德末段高空区域防御拦截弹",
+  "title_en": "THAAD TERMINAL HIGH ALTITUDE AREA DEFENSE",
+  "units": "m",
+  "axis": "+X",
+  "up": "+Z",
+  "length_m": 6.17,
+  "diameter_m": 0.37,
+  "parts_count": 7,
+  "explode_ratio": 1.2,
+  "explode_gap_ratio": 1.2465,
+  "explode_total_m": 7.404,
+  "explode_span_m": 13.574,
+  "engine": "BLENDER_EEVEE_NEXT",
+  "engine_note": "",
+  "render": {
+    "exploded": "exploded.png",
+    "assembled": "assembled.png",
+    "resolution": [
+      3200,
+      1800
+    ],
+    "samples": 128,
+    "color_depth": 16,
+    "denoise": true,
+    "dof": {
+      "fstop": 8.0,
+      "focus_distance_m": 82.62,
+      "focus_target": "body"
+    },
+    "metal_roughness_gain": 0.8,
+    "background": "#05080f"
+  },
+  "params": [
+    {
+      "key": "range_km",
+      "name": "最大射程",
+      "value": 200,
+      "unit": "km",
+      "source_type": "public",
+      "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+      "confidence": 0.8
+    },
+    {
+      "key": "intercept_altitude_km",
+      "name": "拦截高度",
+      "value": "40–150",
+      "unit": "km",
+      "source_type": "public",
+      "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）；拦截高度区间",
+      "confidence": 0.75,
+      "meta": {
+        "min": 40,
+        "max": 150
+      }
+    },
+    {
+      "key": "max_speed_mach",
+      "name": "最大速度",
+      "value": 8.24,
+      "unit": "马赫",
+      "source_type": "public",
+      "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+      "confidence": 0.6
+    },
+    {
+      "key": "launch_method",
+      "name": "发射方式",
+      "value": "8 联装发射车垂直热发射",
+      "unit": "",
+      "source_type": "public",
+      "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+      "confidence": 0.8
+    },
+    {
+      "key": "warhead",
+      "name": "战斗部",
+      "value": "动能碰撞 KKV（无爆炸性战斗部）",
+      "unit": "",
+      "source_type": "public",
+      "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）；动能杀伤飞行器",
+      "confidence": 0.85
+    },
+    {
+      "key": "guidance",
+      "name": "制导体制",
+      "value": "惯导 + 红外成像末制导（直接碰撞）",
+      "unit": "",
+      "source_type": "public",
+      "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+      "confidence": 0.8
+    },
+    {
+      "key": "service_year",
+      "name": "服役年份",
+      "value": 2008,
+      "unit": "年",
+      "source_type": "public",
+      "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+      "confidence": 0.75
+    }
+  ],
+  "geometry": "procedural_bmesh_lathe",
+  "blender": "4.5.10 LTS",
+  "render_seconds": {
+    "assembled": 31.7,
+    "exploded": 18.3
+  },
+  "camera": {
+    "direction": [
+      0.8,
+      -1.0,
+      0.3
+    ],
+    "lens_mm": 170.0,
+    "fit_rect": [
+      0.175,
+      0.825,
+      0.335,
+      0.685
+    ],
+    "mode": "perspective_near_ortho"
+  }
+}

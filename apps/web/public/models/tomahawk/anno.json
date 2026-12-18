@@ -1,0 +1,238 @@
+{
+  "code": "tomahawk",
+  "title": "BGM-109 · 战斧巡航导弹",
+  "title_en": "BGM-109 TOMAHAWK CRUISE MISSILE",
+  "spec": "7 PARTS · L=5.56 m · D=0.52 m",
+  "left_header": "部件清单 / PARTS INDEX",
+  "right_header": "爆炸关系 / EXPLODE ORDER",
+  "paragraph": [
+    "沿弹体纵轴 +X 单轴逐级分离：自头锥起按装配顺序依次向 +X 平移，",
+    "级间间隙按各部件轴向长度等比分配，保持原始相对位置不变。",
+    "总爆炸位移 6.67 m = 1.2 × 弹长；全展开跨距 12.23 m。"
+  ],
+  "dots": [
+    {
+      "n": 1,
+      "key": "nose_cone",
+      "name": "头锥",
+      "color": "#4b535c",
+      "x": 752.8,
+      "y": 705.1,
+      "top": 667.6,
+      "r": 37.3
+    },
+    {
+      "n": 2,
+      "key": "guidance_section",
+      "name": "制导舱",
+      "color": "#c8ccd4",
+      "x": 935.9,
+      "y": 738.1,
+      "top": 699.7,
+      "r": 38.3
+    },
+    {
+      "n": 3,
+      "key": "body",
+      "name": "弹体主段",
+      "color": "#c8ccd4",
+      "x": 1248.1,
+      "y": 794.4,
+      "top": 755.3,
+      "r": 38.9
+    },
+    {
+      "n": 4,
+      "key": "wing_set",
+      "name": "折叠翼组",
+      "color": "#c8ccd4",
+      "x": 1608.1,
+      "y": 859.3,
+      "top": 854.5,
+      "r": 6.0
+    },
+    {
+      "n": 5,
+      "key": "intake",
+      "name": "进气口",
+      "color": "#a8b0bb",
+      "x": 1909.4,
+      "y": 931.0,
+      "top": 873.8,
+      "r": 57.1
+    },
+    {
+      "n": 6,
+      "key": "booster",
+      "name": "助推器",
+      "color": "#b9c0ca",
+      "x": 2171.0,
+      "y": 960.8,
+      "top": 916.9,
+      "r": 43.7
+    },
+    {
+      "n": 7,
+      "key": "nozzle",
+      "name": "尾喷管",
+      "color": "#b87333",
+      "x": 2463.4,
+      "y": 1013.5,
+      "top": 983.0,
+      "r": 30.4
+    }
+  ],
+  "offsets": [
+    {
+      "n": 1,
+      "key": "nose_cone",
+      "v": 0.0
+    },
+    {
+      "n": 2,
+      "key": "guidance_section",
+      "v": 0.6415
+    },
+    {
+      "n": 3,
+      "key": "body",
+      "v": 1.8605
+    },
+    {
+      "n": 4,
+      "key": "wing_set",
+      "v": 3.336
+    },
+    {
+      "n": 5,
+      "key": "intake",
+      "v": 4.5549
+    },
+    {
+      "n": 6,
+      "key": "booster",
+      "v": 5.4531
+    },
+    {
+      "n": 7,
+      "key": "nozzle",
+      "v": 6.672
+    }
+  ],
+  "kv": [
+    [
+      "弹长",
+      "5.56 m"
+    ],
+    [
+      "弹径",
+      "0.52 m"
+    ],
+    [
+      "部件",
+      "7 组"
+    ],
+    [
+      "爆炸比",
+      "1.2 × L"
+    ],
+    [
+      "总位移",
+      "6.67 m"
+    ]
+  ],
+  "model_params": [
+    {
+      "key": "range_km",
+      "name": "最大射程",
+      "value": 1600,
+      "unit": "km",
+      "text": "1600 km",
+      "source_type": "public"
+    },
+    {
+      "key": "max_speed_mach",
+      "name": "巡航速度",
+      "value": 0.72,
+      "unit": "马赫",
+      "text": "0.72 马赫",
+      "source_type": "public"
+    },
+    {
+      "key": "launch_method",
+      "name": "发射方式",
+      "value": "MK-41 垂直发射系统 / 潜艇鱼雷管水下发射",
+      "unit": "",
+      "text": "MK-41 垂直发射系统 / 潜艇鱼雷管水下发射",
+      "source_type": "public"
+    },
+    {
+      "key": "warhead",
+      "name": "战斗部",
+      "value": "常规单一式爆破杀伤（WDU-36，约 454 kg）",
+      "unit": "",
+      "text": "常规单一式爆破杀伤（WDU-36，约 454 kg）",
+      "source_type": "public"
+    },
+    {
+      "key": "guidance",
+      "name": "制导体制",
+      "value": "惯导 + GPS + DSMAC 景象匹配 / TERCOM 地形匹配",
+      "unit": "",
+      "text": "惯导 + GPS + DSMAC 景象匹配 / TERCOM 地形匹配",
+      "source_type": "doc"
+    },
+    {
+      "key": "service_year",
+      "name": "服役年份",
+      "value": 1983,
+      "unit": "年",
+      "text": "1983 年",
+      "source_type": "public"
+    },
+    {
+      "key": "length_m",
+      "name": "弹长",
+      "value": 5.56,
+      "unit": "m",
+      "text": "5.56 m",
+      "source_type": "public"
+    }
+  ],
+  "spec_card": [
+    {
+      "name": "最大射程",
+      "text": "1600 km"
+    },
+    {
+      "name": "巡航速度",
+      "text": "0.72 马赫"
+    },
+    {
+      "name": "发射方式",
+      "text": "MK-41 垂发 / 鱼雷管"
+    },
+    {
+      "name": "战斗部",
+      "text": "单一爆破 454 kg"
+    },
+    {
+      "name": "制导体制",
+      "text": "惯导 + GPS + DSMAC/TERCOM"
+    },
+    {
+      "name": "弹长",
+      "text": "5.56 m"
+    }
+  ],
+  "dim": {
+    "total_offset": 6.672,
+    "label": "轴向爆炸位移 6.67 m  =  1.2 × 弹长 5.56 m",
+    "span": 12.232
+  },
+  "scale": {
+    "px_per_m": 137.61,
+    "len_m": 1.0
+  },
+  "footer": "天穹谋断 · 破甲 / 程序化几何 Blender 4.5.10 LTS · EEVEE Next · 3200x1800"
+}

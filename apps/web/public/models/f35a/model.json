@@ -1,0 +1,149 @@
+{
+  "code": "f35a",
+  "title": "F-35A · 闪电II 隐身多用途战斗机",
+  "title_en": "F-35A LIGHTNING II STEALTH MULTIROLE FIGHTER",
+  "units": "m",
+  "axis": "+X",
+  "up": "+Z",
+  "explode_axis": "+X",
+  "explode_aux": "主轴 +X 纵向分级位移；叠层部件（座舱盖 / 主翼 / 尾翼）另加 ±Z 法向抽离以便分离",
+  "length_m": 15.75,
+  "width_m": 3.7,
+  "height_m": 3.7,
+  "span_m": 10.7,
+  "parts_count": 8,
+  "explode_ratio": 0.85,
+  "explode_gap_m": 1.9014,
+  "explode_total_m": 13.4,
+  "explode_span_m": 29.0586,
+  "explode_span_xyz_m": [
+    29.059,
+    10.8,
+    11.464
+  ],
+  "engine": "BLENDER_EEVEE_NEXT",
+  "engine_note": "",
+  "render": {
+    "exploded": "exploded.png",
+    "assembled": "assembled.png",
+    "resolution": [
+      3200,
+      1800
+    ],
+    "samples": 128,
+    "color_depth": 16,
+    "denoise": true,
+    "dof": {
+      "fstop": 8.0,
+      "focus_distance_m": 390.21,
+      "focus_target": "fuselage"
+    },
+    "metal_roughness_gain": 0.8,
+    "background": "#05080f"
+  },
+  "params": [
+    {
+      "key": "length_m",
+      "name": "机长",
+      "value": 15.7,
+      "unit": "m",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.9
+    },
+    {
+      "key": "span_m",
+      "name": "翼展",
+      "value": 10.7,
+      "unit": "m",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.9
+    },
+    {
+      "key": "height_m",
+      "name": "机高",
+      "value": 4.38,
+      "unit": "m",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.85
+    },
+    {
+      "key": "power",
+      "name": "动力",
+      "value": "1 × F135-PW-100 涡扇发动机，加力推力 191 kN",
+      "unit": "",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；普·惠 F135 公开参数",
+      "confidence": 0.85
+    },
+    {
+      "key": "max_speed_mach",
+      "name": "最大速度",
+      "value": 1.6,
+      "unit": "马赫",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.75
+    },
+    {
+      "key": "payload",
+      "name": "武备/载荷",
+      "value": "内置弹舱 8,160 kg；内置 AIM-120 ×4 + GBU-31 ×2；1 × 25 mm GAU-22/A",
+      "unit": "",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.75
+    },
+    {
+      "key": "service_year",
+      "name": "服役年份",
+      "value": 2016,
+      "unit": "年",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；美空军 2016 年 8 月宣布初始作战能力",
+      "confidence": 0.85
+    },
+    {
+      "key": "crew",
+      "name": "乘员",
+      "value": 1,
+      "unit": "人",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.95
+    },
+    {
+      "key": "unit_price",
+      "name": "单价",
+      "value": "约 8,250 万美元（Lot 15 批次公开合同均价，含机体与发动机）",
+      "unit": "",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；批次合同均价，非单机报价",
+      "confidence": 0.55
+    }
+  ],
+  "geometry": "procedural_bmesh_loft",
+  "blender": "4.5.10 LTS",
+  "render_seconds": {
+    "assembled": 12.8,
+    "exploded": 7.4
+  },
+  "camera": {
+    "direction": [
+      0.86,
+      -1.0,
+      0.4
+    ],
+    "lens_mm": 170.0,
+    "fit_rect": [
+      0.15,
+      0.85,
+      0.315,
+      0.712
+    ],
+    "mode": "perspective_near_ortho"
+  },
+  "category": "空中平台 / AIR"
+}

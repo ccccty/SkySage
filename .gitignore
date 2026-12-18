@@ -1,0 +1,57 @@
+# ===== 运行时与本地产物 =====
+.venv/
+runtime/
+audit/
+*.log
+*.pid
+
+# ===== 本地秘密 =====
+.env
+secret*.*
+*.pem
+*.key
+
+# ===== 前端 =====
+apps/web/node_modules/
+apps/web/dist/
+apps/web/.vite/
+
+# ===== Python 缓存 =====
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# ===== 大型成果、工具链、数据与参考资料（本地保留，不上传） =====
+big.bin
+/成果库/
+/tools/
+/data/
+/参考站点/
+/汇报截图/
+破甲/*
+!破甲/_scripts/
+!破甲/README.md
+/知识库灌库/
+dsh-a800-handoff.md
+崔天一同志工作鉴定.docx
+out.html
+build_thanks_letter.py
+verify_letter.py
+word_pdf.py
+_montage.py
+
+# ===== 引擎自带的版本库、虚拟环境与运行时数据 =====
+engines/**/.git/
+engines/**/.venv/
+engines/**/__pycache__/
+engines/sourcing/ui/node_modules/
+engines/sourcing/vendor/
+engines/sourcing/browsers/
+engines/sourcing/voice/
+engines/sourcing/data/
+engines/sourcing/ui/**/node_modules/
+engines/simulation/third_party/
+engines/simulation/assets/
+engines/simulation/datasets/
+engines/simulation/_tmp/
+engines/simulation/data/

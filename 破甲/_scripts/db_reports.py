@@ -1,0 +1,16 @@
+import sqlite3, json
+p=r'D:\work\天穹谋断\runtime\platform.sqlite3'
+con=sqlite3.connect(p); con.row_factory=sqlite3.Row; cur=con.cursor()
+print('== manuscripts schema ==')
+for r in cur.execute('PRAGMA table_info(manuscripts)'): print('  ',r[1],r[2])
+print('== manuscript_versions schema ==')
+for r in cur.execute('PRAGMA table_info(manuscript_versions)'): print('  ',r[1],r[2])
+print('== manuscripts rows ==')
+for r in cur.execute('select * from manuscripts'): print('  ',dict(r))
+print('== versions count ==')
+print('  ',cur.execute('select count(*) from manuscript_versions').fetchone()[0])
+print('== artifacts schema ==')
+for r in cur.execute('PRAGMA table_info(artifacts)'): print('  ',r[1],r[2])
+print('== artifacts kinds ==')
+for r in cur.execute('select kind,count(*) from artifacts group by 1'): print('  ',r[0],r[1])
+con.close()

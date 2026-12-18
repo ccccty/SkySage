@@ -1,0 +1,58 @@
+# 网络与限速配置
+[profiles.domestic]
+# 国内站点：直连，不走代理
+proxy = ""
+timeout = 20
+retries = 2
+user_agent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"
+
+[profiles.overseas]
+# 海外站点：本机实测 127.0.0.1:7897 可用（2026-11-12）
+proxy = "http://127.0.0.1:7897"
+timeout = 30
+retries = 2
+user_agent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"
+
+[platform_profiles]
+xianyu = "domestic"
+baidu = "domestic"
+douyin = "domestic"
+xiaohongshu = "domestic"
+news = "domestic"
+# 海外情报源
+defense_news = "overseas"     # 政府/军事站海外直连不通，走 127.0.0.1:7897
+telegram = "overseas"
+mastodon = "overseas"
+youtube = "overseas"
+gdelt = "overseas"
+flights = "domestic"           # adsb.lol / OpenSky
+launches = "domestic"          # thespacedevs
+fchan = "domestic"             # a.4cdn.org
+translate = "overseas"         # 汉化走 Google gtx，需要代理
+
+[ratelimit]
+# 闲鱼：人类水平，宁可慢
+xianyu_rps = 0.3
+baidu_rps = 1.0
+default_rps = 0.5
+defense_news_rps = 2.0
+telegram_rps = 0.5
+mastodon_rps = 1.0
+youtube_rps = 0.5
+flights_rps = 1.0
+launches_rps = 0.5
+fchan_rps = 1.0
+gdelt_rps = 0.1
+translate_rps = 4.0
+
+[browser]
+# 浏览器通道（闲鱼必须）
+headless = true
+network_idle = true
+record_requests = true
+max_recorded_requests = 400
+page_timeout = 60000
+
+[storage]
+db_path = "data/sourcing.db"
+raw_dir = "data/raw"

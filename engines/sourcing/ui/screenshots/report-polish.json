@@ -1,0 +1,52 @@
+{
+  "menu": {
+    "menuTexts": [],
+    "topGroups": []
+  },
+  "items": {
+    "cells": [
+      {
+        "sellerHtml": "<!----><a data-v-44f532dd=\"\" title=\"打开卖家主页：闲鱼护理小铺\" class=\"si-seller-link\">闲鱼护理小铺</a><!---->",
+        "sellerText": "闲鱼护理小铺",
+        "title": "Sisley 希思黎头皮护理服务，"
+      },
+      {
+        "sellerHtml": "<!----><span data-v-44f532dd=\"\" class=\"si-detail-muted\">—</span><!---->",
+        "sellerText": "—",
+        "title": "娇兰奇迹90分钟奢护"
+      },
+      {
+        "sellerHtml": "<!----><a data-v-44f532dd=\"\" title=\"打开卖家主页：卖家昵称3\" class=\"si-seller-link\">卖家昵称3</a><!---->",
+        "sellerText": "卖家昵称3",
+        "title": "娇兰兰花60分钟护理"
+      },
+      {
+        "sellerHtml": "<!----><a data-v-44f532dd=\"\" title=\"打开卖家主页：卖家昵称4\" class=\"si-seller-link\">卖家昵称4</a><!---->",
+        "sellerText": "卖家昵称4",
+        "title": "娇兰60分钟经典焕活护理"
+      }
+    ],
+    "drawerOpened": 0,
+    "errors": [],
+    "linkCount": 19,
+    "popupUrl": "https://www.goofish.com/personal?userId=878315498"
+  },
+  "opportunitiesEmpty": {
+    "text": "闲鱼美容护理货源看板 概览 货源看板 数据展板 商品明细 卖家排行 机会榜单 货源看板 机会榜单 搜索 Ctrl K 分析页 数据展板 机会榜单 机会榜单 按机会评分降序 · 评分综合售价、预估转售价与利润空间 前 20 条 刷 新 暂无机会 当前采集到的商品都还没达到机会条件：预估转售价与售价的差值不足、或缺少可比价参照。补充采集或放宽筛选阈值后，达标商品会自动出现在这里。 刷新数据"
+  },
+  "opportunities-real": {
+    "canvasCount": 0,
+    "cardCount": 2,
+    "kpiValues": []
+  },
+  "board-real": {
+    "canvasCount": 3,
+    "cardCount": 0,
+    "kpiValues": [
+      "31件",
+      "30人",
+      "¥230",
+      "31件"
+    ]
+  }
+}

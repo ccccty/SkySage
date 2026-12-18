@@ -1,0 +1,140 @@
+{
+  "code": "b21",
+  "title": "B-21 · 突袭者隐身战略轰炸机",
+  "title_en": "B-21 RAIDER STEALTH STRATEGIC BOMBER",
+  "units": "m",
+  "axis": "+X",
+  "up": "+Z",
+  "explode_axis": "+X",
+  "explode_aux": "主轴 +X 纵向分级位移；座舱/进气道/喷口向 +Z 抽离，弹舱/起落架舱向 -Z 抽离",
+  "length_m": 17.5,
+  "width_m": 40.0,
+  "height_m": 4.2,
+  "span_m": 40.0,
+  "parts_count": 7,
+  "explode_ratio": 1.2,
+  "explode_gap_m": 3.2095,
+  "explode_total_m": 14.6,
+  "explode_span_m": 30.6474,
+  "explode_span_xyz_m": [
+    30.647,
+    40.0,
+    10.222
+  ],
+  "engine": "BLENDER_EEVEE_NEXT",
+  "engine_note": "",
+  "render": {
+    "exploded": "exploded.png",
+    "assembled": "assembled.png",
+    "resolution": [
+      3200,
+      1800
+    ],
+    "samples": 128,
+    "color_depth": 16,
+    "denoise": true,
+    "dof": {
+      "fstop": 8.0,
+      "focus_distance_m": 576.75,
+      "focus_target": "flying_wing"
+    },
+    "metal_roughness_gain": 0.8,
+    "background": "#05080f"
+  },
+  "params": [
+    {
+      "key": "span_m",
+      "name": "翼展",
+      "value": 40,
+      "unit": "m",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；公开估计值（约 132 ft），官方未公布精确值",
+      "confidence": 0.5
+    },
+    {
+      "key": "length_m",
+      "name": "机长",
+      "value": "约 15–17",
+      "unit": "m",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；公开估计区间，官方未公布",
+      "confidence": 0.35
+    },
+    {
+      "key": "power",
+      "name": "动力",
+      "value": "未公开",
+      "unit": "",
+      "source_type": "public",
+      "source_ref": "官方未公开发动机型号与推力，留空避免推测",
+      "confidence": 0.2
+    },
+    {
+      "key": "max_speed_mach",
+      "name": "最大速度",
+      "value": "亚声速（具体未公开）",
+      "unit": "",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；公开表述为亚声速隐身平台",
+      "confidence": 0.4
+    },
+    {
+      "key": "payload",
+      "name": "武备/载荷",
+      "value": "未公开（公开表述：常规与核打击能力）",
+      "unit": "",
+      "source_type": "public",
+      "source_ref": "官方仅给能力表述，未公布弹药型号与挂载量",
+      "confidence": 0.3
+    },
+    {
+      "key": "service_year",
+      "name": "服役年份",
+      "value": "2027（计划）",
+      "unit": "",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；计划形成初始作战能力的时间，非既成事实",
+      "confidence": 0.45
+    },
+    {
+      "key": "crew",
+      "name": "乘员",
+      "value": 2,
+      "unit": "人",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.75
+    },
+    {
+      "key": "unit_price",
+      "name": "单价",
+      "value": "约 6.92 亿美元（2022 币值，公开采购均价口径）",
+      "unit": "",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；平均采购单价口径，非单机报价",
+      "confidence": 0.5
+    }
+  ],
+  "geometry": "procedural_bmesh_loft",
+  "blender": "4.5.10 LTS",
+  "render_seconds": {
+    "assembled": 11.1,
+    "exploded": 6.7
+  },
+  "camera": {
+    "direction": [
+      0.72,
+      -1.0,
+      0.52
+    ],
+    "lens_mm": 170.0,
+    "fit_rect": [
+      0.15,
+      0.85,
+      0.3,
+      0.715
+    ],
+    "mode": "perspective_near_ortho"
+  },
+  "category": "空中平台 / AIR"
+}

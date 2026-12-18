@@ -1,0 +1,1085 @@
+/* ==========================================================================
+   天穹谋断 · 工作区样式（workspace.css）
+   覆盖：成果中心 · 分阶段写作面板 · 图文素材登记 · Markdown 阅读区 ·
+         数学公式 · 仿真工作室外框
+   令牌全部来自 style.css 的顶层令牌块（规范 v0.7 第 2 节）；本文件不定义任何变量。
+   排版：正文 14px / 元信息 13px / 辅助 12px；间距走 8px 网格；面板无投影。
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. 成果中心：工具栏、检索、资产卡
+   -------------------------------------------------------------------------- */
+
+.portfolio-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--s4);
+  flex-wrap: wrap;
+  margin: var(--s5) 0 var(--s4);
+}
+
+.portfolio-search {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  height: 38px;
+  padding: 0 var(--s3);
+  background: var(--bg-surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  color: var(--text-3);
+  transition: border-color var(--t-fast), box-shadow var(--t-fast);
+}
+
+.portfolio-search:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+.portfolio-search input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font-family: inherit;
+  font-size: var(--fs-14);
+  color: var(--text-1);
+}
+
+.portfolio-search input::placeholder {
+  color: var(--text-4);
+}
+
+.portfolio-links {
+  display: flex;
+  gap: var(--s3);
+  margin-bottom: var(--s5);
+}
+
+.portfolio-links a {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+  min-width: 288px;
+  padding: var(--s4) var(--s5);
+  background: var(--bg-surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  text-decoration: none;
+  color: var(--text-2);
+  transition: border-color var(--t-fast), background var(--t-fast);
+}
+
+.portfolio-links a:hover {
+  border-color: var(--line-strong);
+  background: var(--bg-subtle);
+}
+
+.portfolio-links strong {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  font-size: var(--fs-14);
+  font-weight: 600;
+  color: var(--text-1);
+}
+
+.portfolio-links small {
+  font-size: var(--fs-12);
+  color: var(--text-3);
+  line-height: 1.7;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s3);
+}
+
+.portfolio-card {
+  text-align: left;
+  padding: 0;
+  overflow: hidden;
+  cursor: pointer;
+  background: var(--bg-surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  transition: border-color var(--t-fast), background var(--t-fast);
+}
+
+.portfolio-card:hover {
+  border-color: var(--line-strong);
+  background: var(--bg-subtle);
+}
+
+.portfolio-cover {
+  display: grid;
+  place-items: center;
+  height: 190px;
+  background: var(--bg-inset);
+  color: var(--text-4);
+}
+
+.portfolio-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: var(--bg-subtle);
+}
+
+.portfolio-card-body {
+  padding: var(--s4) var(--s5);
+}
+
+.portfolio-card h3 {
+  min-height: 48px;
+  margin: var(--s3) 0;
+  font-size: var(--fs-14);
+  font-weight: 600;
+  line-height: 1.7;
+  color: var(--text-1);
+  overflow-wrap: anywhere;
+}
+
+.portfolio-card p,
+.portfolio-card small {
+  font-size: var(--fs-12);
+  line-height: 1.7;
+  color: var(--text-3);
+}
+
+.portfolio-open {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  margin-top: var(--s4);
+  font-size: var(--fs-13);
+  font-weight: 500;
+  color: var(--accent-ink);
+}
+
+.portfolio-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  padding: var(--s6);
+  background: rgba(8, 17, 31, .55);
+}
+
+.portfolio-dialog {
+  width: 100%;
+  max-width: 1450px;
+  max-height: 94vh;
+  overflow: auto;
+  background: var(--bg-surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-overlay);
+}
+
+.portfolio-detail {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  min-height: 60vh;
+}
+
+.portfolio-detail aside {
+  padding: var(--s3);
+  max-height: 72vh;
+  overflow: auto;
+  border-right: 1px solid var(--line);
+}
+
+.portfolio-detail aside>input {
+  box-sizing: border-box;
+  width: 100%;
+  height: 38px;
+  padding: 0 var(--s3);
+  background: var(--bg-surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  font-family: inherit;
+  font-size: var(--fs-14);
+  color: var(--text-1);
+}
+
+.portfolio-detail aside>input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.portfolio-file {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s1);
+  width: 100%;
+  padding: var(--s2) var(--s3);
+  border: 0;
+  border-left: 2px solid transparent;
+  border-radius: var(--r);
+  background: none;
+  text-align: left;
+  color: var(--text-2);
+  cursor: pointer;
+  transition: background var(--t-fast), color var(--t-fast);
+}
+
+.portfolio-file:hover {
+  background: var(--bg-subtle);
+}
+
+.portfolio-file strong {
+  font-size: var(--fs-13);
+  font-weight: 500;
+  color: inherit;
+  overflow-wrap: anywhere;
+}
+
+.portfolio-file small {
+  font-size: var(--fs-12);
+  color: var(--text-3);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -.01em;
+}
+
+.portfolio-file.selected {
+  background: var(--accent-wash);
+  border-left-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+.portfolio-preview {
+  padding: var(--s5);
+  min-width: 0;
+}
+
+.portfolio-preview>iframe {
+  width: 100%;
+  height: 58vh;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  background: var(--bg-surface);
+}
+
+.portfolio-preview>img {
+  display: block;
+  width: 100%;
+  height: 50vh;
+  object-fit: contain;
+  background: var(--bg-subtle);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+}
+
+.portfolio-file-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--s3);
+  margin-bottom: var(--s3);
+  font-size: var(--fs-13);
+  color: var(--text-3);
+}
+
+.portfolio-file-actions strong {
+  font-size: var(--fs-14);
+  font-weight: 600;
+  color: var(--text-1);
+  overflow-wrap: anywhere;
+}
+
+.portfolio-text {
+  max-height: 55vh;
+  overflow: auto;
+  padding: var(--s5);
+  background: var(--bg-inset);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  color: var(--text-2);
+  font-family: var(--font-mono);
+  font-size: var(--fs-13);
+  line-height: 1.8;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.portfolio-use {
+  display: flex;
+  gap: var(--s2);
+  flex-wrap: wrap;
+  margin-top: var(--s5);
+}
+
+.portfolio-use small {
+  width: 100%;
+  font-size: var(--fs-12);
+  line-height: 1.7;
+  color: var(--text-3);
+}
+
+.portfolio-provenance {
+  padding: var(--s4) var(--s5);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-12);
+  line-height: 1.7;
+  color: var(--text-3);
+}
+
+.portfolio-provenance pre {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: var(--fs-12);
+  line-height: 1.7;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* --------------------------------------------------------------------------
+   2. 分阶段写作面板（项目书 / 论文 / 专利的流程区）
+   -------------------------------------------------------------------------- */
+
+.workflow-panel {
+  margin-bottom: var(--s6);
+}
+
+.workflow-content {
+  padding: var(--s5) var(--s6);
+}
+
+.workflow-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+  margin: var(--s4) 0 var(--s5);
+}
+
+.workflow-step {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  padding: var(--s2) var(--s3);
+  background: var(--bg-subtle);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  color: var(--text-2);
+  font-size: var(--fs-12);
+  cursor: pointer;
+  transition: border-color var(--t-fast), background var(--t-fast), color var(--t-fast);
+}
+
+.workflow-step:hover {
+  border-color: var(--line-strong);
+  color: var(--text-1);
+}
+
+.workflow-step strong {
+  font-weight: 600;
+}
+
+.workflow-step>span {
+  min-width: 18px;
+  padding: 1px var(--s1);
+  background: var(--bg-inset);
+  border-radius: var(--r-sm);
+  font-family: var(--font-mono);
+  font-size: var(--fs-12);
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+.workflow-step.done {
+  background: var(--ok-wash);
+  border-color: color-mix(in srgb, var(--ok) 30%, transparent);
+  color: var(--ok);
+}
+
+.workflow-step.selected {
+  background: var(--accent-wash);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+.workflow-inputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s5);
+}
+
+.workflow-inputs label {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+  margin-bottom: var(--s4);
+  font-size: var(--fs-13);
+  font-weight: 500;
+  color: var(--text-2);
+}
+
+.workflow-inputs select,
+.workflow-inputs textarea,
+.workflow-launch>select {
+  max-width: 100%;
+  min-height: 38px;
+  padding: 0 var(--s3);
+  background: var(--bg-surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  font-family: inherit;
+  font-size: var(--fs-14);
+  line-height: 1.6;
+  color: var(--text-1);
+}
+
+.workflow-inputs textarea {
+  min-height: 96px;
+  padding: var(--s2) var(--s3);
+  line-height: 1.75;
+  resize: vertical;
+}
+
+.workflow-inputs select:focus,
+.workflow-inputs textarea:focus,
+.workflow-launch>select:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+.workflow-content summary {
+  margin: var(--s3) 0;
+  font-size: var(--fs-13);
+  color: var(--text-2);
+  cursor: pointer;
+}
+
+.workflow-content summary:hover {
+  color: var(--text-1);
+}
+
+.workflow-materials {
+  max-height: 168px;
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  padding: var(--s2) var(--s3);
+  background: var(--bg-subtle);
+}
+
+.workflow-materials label {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: var(--s2);
+  margin: var(--s2) 0;
+  font-size: var(--fs-13);
+  color: var(--text-2);
+}
+
+.workflow-materials input {
+  flex-shrink: 0;
+  margin-top: 3px;
+  accent-color: var(--accent);
+}
+
+.workflow-materials small,
+.workflow-launch small {
+  font-size: var(--fs-12);
+  line-height: 1.7;
+  color: var(--text-3);
+}
+
+.workflow-launch {
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+  flex-wrap: wrap;
+  margin-top: var(--s2);
+  padding: var(--s3) 0;
+  border-top: 1px solid var(--line);
+}
+
+.workflow-history {
+  max-height: 240px;
+  overflow: auto;
+}
+
+.workflow-history>button {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  width: 100%;
+  padding: var(--s3) 0;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+  text-align: left;
+  font-size: var(--fs-13);
+  color: var(--text-2);
+  cursor: pointer;
+  transition: background var(--t-fast);
+}
+
+.workflow-history>button:hover {
+  background: var(--bg-subtle);
+}
+
+.workflow-history small {
+  display: block;
+  margin-top: var(--s1);
+  font-size: var(--fs-12);
+  line-height: 1.7;
+  color: var(--text-3);
+  font-variant-numeric: tabular-nums;
+}
+
+.workflow-history a {
+  margin-left: auto;
+  font-size: var(--fs-12);
+  color: var(--accent-ink);
+}
+
+.workflow-output {
+  margin-top: var(--s4);
+  padding: var(--s4) var(--s5);
+  background: var(--bg-inset);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+}
+
+.workflow-output>div {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--s3);
+  font-size: var(--fs-13);
+  color: var(--text-2);
+}
+
+.workflow-output pre {
+  margin: var(--s2) 0 0;
+  max-height: 420px;
+  overflow: auto;
+  font-family: var(--font-mono);
+  font-size: var(--fs-13);
+  line-height: 1.75;
+  color: var(--text-2);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* --------------------------------------------------------------------------
+   3. 原生仿真工作室外框（iframe，内部样式由 sim-workbench.css 负责）
+   -------------------------------------------------------------------------- */
+
+.studio-switch {
+  margin-bottom: var(--s4);
+}
+
+.studio-container {
+  overflow: hidden;
+}
+
+.studio-container>.notice {
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+}
+
+.native-studio {
+  width: 100%;
+  height: calc(100vh - 180px);
+  min-height: 780px;
+  border: 0;
+  background: var(--bg-subtle);
+}
+
+/* --------------------------------------------------------------------------
+   4. 图文素材登记（visual authoring）
+   -------------------------------------------------------------------------- */
+
+.visual-authoring {
+  margin: var(--s5) 0;
+}
+
+.visual-authoring-body {
+  padding: var(--s4) var(--s5);
+}
+
+.visual-spec-row {
+  display: flex;
+  align-items: center;
+  gap: var(--s4);
+  margin: var(--s4) 0;
+}
+
+.visual-spec-row textarea {
+  flex: 1;
+  min-width: 0;
+  padding: var(--s2) var(--s3);
+  background: var(--bg-surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  font-family: inherit;
+  font-size: var(--fs-14);
+  line-height: 1.75;
+  color: var(--text-1);
+  resize: vertical;
+}
+
+.visual-spec-row textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+.visual-authoring summary {
+  margin: var(--s3) 0;
+  font-size: var(--fs-13);
+  color: var(--text-2);
+  cursor: pointer;
+}
+
+.visual-authoring summary svg {
+  vertical-align: middle;
+}
+
+.authoring-tool-list {
+  display: flex;
+  gap: var(--s3);
+  flex-wrap: wrap;
+  margin: var(--s3) 0;
+  font-size: var(--fs-12);
+  color: var(--text-2);
+}
+
+.authoring-tool-list .missing {
+  color: var(--warn);
+}
+
+/* <small> 在 12px 父级里会被浏览器压到 10px，这里钉回令牌 */
+.authoring-tool-list small {
+  font-size: var(--fs-12);
+  color: var(--text-3);
+}
+
+.visual-authoring details>small {
+  display: block;
+  margin: var(--s2) 0;
+  font-size: var(--fs-12);
+  line-height: 1.7;
+  color: var(--text-3);
+}
+
+.visual-summary {
+  margin-top: var(--s4);
+  font-size: var(--fs-13);
+  line-height: 1.7;
+  color: var(--text-2);
+}
+
+.visual-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s3);
+  margin-top: var(--s5);
+}
+
+.visual-gallery figure {
+  margin: 0;
+  padding: var(--s3);
+  background: var(--bg-subtle);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+}
+
+.visual-gallery img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  background: var(--bg-surface);
+  border-radius: var(--r-sm);
+}
+
+.visual-gallery figcaption {
+  margin: var(--s2) 0;
+  font-size: var(--fs-12);
+  line-height: 1.7;
+  color: var(--text-2);
+}
+
+.visual-gallery a {
+  display: flex;
+  align-items: center;
+  gap: var(--s1);
+  font-size: var(--fs-12);
+  color: var(--accent-ink);
+}
+
+.visual-gallery a:hover {
+  text-decoration: underline;
+}
+
+/* --------------------------------------------------------------------------
+   5. Markdown 阅读区：正文 14px / 1.85 / 74ch，表格横向滚动，代码块 --bg-inset
+   -------------------------------------------------------------------------- */
+
+.markdown-preview {
+  max-height: 800px;
+  min-height: 470px;
+  overflow: auto;
+  padding: var(--s5) var(--s6);
+  background: var(--bg-surface);
+  color: var(--text-1);
+  font-size: var(--fs-14);
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+}
+
+.markdown-preview :is(h1, h2, h3, h4, h5, h6, p, ul, ol, blockquote) {
+  max-width: 74ch;
+}
+
+.markdown-preview h1,
+.markdown-preview h2,
+.markdown-preview h3,
+.markdown-preview h4,
+.markdown-preview h5,
+.markdown-preview h6 {
+  margin: var(--s5) 0 var(--s3);
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--text-1);
+  letter-spacing: 0;
+}
+
+.markdown-preview h1 {
+  font-size: var(--fs-22);
+  padding-bottom: var(--s2);
+  border-bottom: 1px solid var(--line);
+}
+
+.markdown-preview h2 {
+  font-size: var(--fs-18);
+  padding-bottom: var(--s1);
+  border-bottom: 1px solid var(--line);
+}
+
+.markdown-preview h3 {
+  font-size: var(--fs-15);
+}
+
+.markdown-preview h4 {
+  font-size: var(--fs-14);
+  color: var(--text-2);
+}
+
+.markdown-preview h5,
+.markdown-preview h6 {
+  font-size: var(--fs-13);
+  color: var(--text-3);
+}
+
+.markdown-preview p {
+  margin: 0 0 var(--s3);
+}
+
+.markdown-preview :is(ul, ol) {
+  margin: 0 0 var(--s3);
+  padding-left: var(--s5);
+}
+
+.markdown-preview li {
+  margin: var(--s1) 0;
+}
+
+.markdown-preview li>p {
+  margin: 0;
+}
+
+.markdown-preview hr {
+  height: 1px;
+  margin: var(--s5) 0;
+  border: 0;
+  background: var(--line);
+}
+
+.markdown-preview a {
+  color: var(--accent-ink);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.markdown-preview a:hover {
+  color: var(--accent-hover);
+}
+
+.markdown-preview strong {
+  font-weight: 600;
+  color: var(--text-1);
+}
+
+.markdown-preview blockquote {
+  margin: 0 0 var(--s3);
+  padding: var(--s2) var(--s4);
+  border-left: 2px solid var(--accent);
+  background: var(--bg-subtle);
+  color: var(--text-2);
+}
+
+.markdown-preview table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  font-size: var(--fs-13);
+  line-height: 1.7;
+}
+
+.markdown-preview th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: var(--s2) var(--s3);
+  background: var(--bg-subtle);
+  border: 1px solid var(--line);
+  font-size: var(--fs-12);
+  font-weight: 600;
+  color: var(--text-2);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.markdown-preview td {
+  padding: var(--s2) var(--s3);
+  border: 1px solid var(--line);
+  color: var(--text-2);
+  vertical-align: top;
+}
+
+.markdown-preview pre {
+  max-width: 100%;
+  margin: 0 0 var(--s3);
+  padding: var(--s3) var(--s4);
+  overflow-x: auto;
+  background: var(--bg-inset);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  font-family: var(--font-mono);
+  font-size: var(--fs-13);
+  line-height: 1.75;
+  color: var(--text-1);
+}
+
+.markdown-preview code {
+  padding: 1px 4px;
+  border-radius: var(--r-sm);
+  background: var(--bg-inset);
+  font-family: var(--font-mono);
+  font-size: .92em;
+  color: var(--text-1);
+}
+
+.markdown-preview pre code {
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  font-size: inherit;
+}
+
+.markdown-preview img {
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--r-sm);
+}
+
+.markdown-preview figure {
+  margin: var(--s5) auto;
+  text-align: center;
+}
+
+.markdown-preview figure img {
+  max-width: 100%;
+  max-height: 650px;
+  object-fit: contain;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+}
+
+.markdown-preview figcaption {
+  margin: var(--s2) 0;
+  font-size: var(--fs-12);
+  line-height: 1.7;
+  color: var(--text-3);
+  text-align: center;
+}
+
+/* --- 正文编辑器：等宽、1.9 行高、聚焦 --accent --- */
+
+.markdown-editor {
+  display: block;
+  width: 100%;
+  min-height: 470px;
+  padding: var(--s5) var(--s6);
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--bg-surface);
+  color: var(--text-1);
+  font-family: var(--font-mono);
+  font-size: var(--fs-14);
+  line-height: 1.9;
+  letter-spacing: 0;
+  resize: vertical;
+  transition: border-color var(--t-fast), box-shadow var(--t-fast);
+}
+
+.markdown-editor::placeholder {
+  color: var(--text-4);
+}
+
+.markdown-editor:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+.markdown-editor:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -3px;
+}
+
+/* --- 数学公式 --- */
+
+.math-block {
+  display: block;
+  position: relative;
+  margin: var(--s5) 0;
+  padding: 0 var(--s8);
+  overflow: auto;
+}
+
+.equation-number {
+  position: absolute;
+  right: var(--s1);
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: var(--font-mono);
+  font-size: var(--fs-13);
+  font-variant-numeric: tabular-nums;
+  color: var(--text-3);
+}
+
+.math-error {
+  color: var(--danger);
+  font-family: var(--font-mono);
+  font-size: var(--fs-13);
+}
+
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.markdown-preview .katex {
+  font-size: 1.07em;
+}
+
+/* --- JSON 输入（素材元数据） --- */
+
+.visual-json {
+  box-sizing: border-box;
+  width: 100%;
+  padding: var(--s3);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  background: var(--bg-surface);
+  color: var(--text-1);
+  font-family: var(--font-mono);
+  font-size: var(--fs-13);
+  line-height: 1.8;
+  resize: vertical;
+}
+
+.visual-json:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+/* --------------------------------------------------------------------------
+   6. 响应式（与 style.css 断点保持一致）
+   -------------------------------------------------------------------------- */
+
+@media (min-width: 1600px) {
+  .portfolio-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1000px) {
+  .portfolio-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .portfolio-detail {
+    grid-template-columns: 210px minmax(0, 1fr);
+  }
+
+  .workflow-inputs {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .visual-spec-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .visual-gallery {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 650px) {
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .portfolio-backdrop {
+    padding: var(--s2);
+  }
+
+  .portfolio-detail {
+    display: block;
+  }
+
+  .portfolio-detail aside {
+    max-height: 190px;
+    border: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .portfolio-preview {
+    padding: var(--s3);
+  }
+
+  .native-studio {
+    min-height: 1000px;
+  }
+
+  .portfolio-links a {
+    min-width: 0;
+    width: 100%;
+  }
+}
+
+.workbench-portal-link { text-decoration:none; white-space:nowrap; }
+.workbench-intel-path .panel-heading h3 { display:flex; align-items:center; gap:8px; }
+.workbench-path-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; padding:16px; }
+.workbench-path-grid button { display:grid; grid-template-columns:minmax(0,1fr) auto; align-content:start; gap:8px; padding:13px; text-align:left; }
+.workbench-path-grid button span { grid-column:1/-1; color:var(--text-3); font-size:var(--fs-13); }
+@media(max-width:1000px) { .workbench-path-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:520px) { .workbench-path-grid { grid-template-columns:1fr; } .workbench-portal-link svg { display:none; } }

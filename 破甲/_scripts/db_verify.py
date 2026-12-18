@@ -1,0 +1,21 @@
+import sqlite3, json, collections
+p=r'D:\work\天穹谋断\runtime\platform.sqlite3'
+con=sqlite3.connect(p); con.row_factory=sqlite3.Row; cur=con.cursor()
+print('intel docs total:', cur.execute("select count(*) from documents where kind='intel'").fetchone()[0])
+print('tianwang docs:', cur.execute("select count(*) from documents d join document_versions v on v.id=d.current_version_id where json_extract(v.metadata,'$.platform')='tianwang'").fetchone()[0])
+print('intel_imports:', cur.execute('select count(*) from intel_imports').fetchone()[0])
+print('versions delta:', cur.execute('select count(*) from document_versions').fetchone()[0])
+print()
+print('BY SECTION')
+for r in cur.execute("select json_extract(v.metadata,'$.section') s,count(*) n from documents d join document_versions v on v.id=d.current_version_id where json_extract(v.metadata,'$.platform')='tianwang' group by 1 order by 2 desc"): print('  ',r[0],r[1])
+print('BY CATEGORY')
+for r in cur.execute("select json_extract(v.metadata,'$.category') s,count(*) n from documents d join document_versions v on v.id=d.current_version_id where json_extract(v.metadata,'$.platform')='tianwang' group by 1 order by 2 desc"): print('  ',r[0],r[1])
+print('BY TOPIC')
+for r in cur.execute("select json_extract(v.metadata,'$.topic') s,count(*) n from documents d join document_versions v on v.id=d.current_version_id where json_extract(v.metadata,'$.platform')='tianwang' group by 1 order by 2 desc limit 12"): print('  ',r[0],r[1])
+print()
+print('SAMPLE')
+for r in cur.execute("select d.id,d.title,substr(v.content,1,80),v.metadata from documents d join document_versions v on v.id=d.current_version_id where json_extract(v.metadata,'$.platform')='tianwang' order by d.created_at desc limit 3"):
+    m=json.loads(r[3])
+    print(' ',r[1][:40],'|',m.get('section'),m.get('category'),m.get('topic'),'|',m.get('published_at'),'|',m.get('source'))
+    print('    ',r[2][:80])
+con.close()

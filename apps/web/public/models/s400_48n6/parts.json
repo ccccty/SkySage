@@ -1,0 +1,321 @@
+[
+  {
+    "key": "seeker",
+    "name": "雷达导引头",
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "color": "#3a444e",
+    "note": "半主动雷达导引头，接收地面照射回波跟踪目标",
+    "params": [
+      {
+        "key": "seeker_type",
+        "name": "体制",
+        "value": "半主动雷达（TVM 末制导）",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.7
+      },
+      {
+        "key": "function",
+        "name": "功能",
+        "value": "接收地面照射回波，跟踪目标并输出制导指令",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.7
+      },
+      {
+        "key": "antenna",
+        "name": "天线形式",
+        "value": "雷达天线罩内平板/抛物面天线",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.5
+      }
+    ]
+  },
+  {
+    "key": "nose_cone",
+    "name": "头锥",
+    "offset": [
+      0.4783,
+      0.0,
+      0.0
+    ],
+    "color": "#4b535c",
+    "note": "气动整流罩，保护导引头天线并降低激波阻力",
+    "params": [
+      {
+        "key": "material",
+        "name": "材料",
+        "value": "石英陶瓷 / 复合材料雷达罩",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.5
+      },
+      {
+        "key": "thermal",
+        "name": "防热方式",
+        "value": "烧蚀防热",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.6
+      },
+      {
+        "key": "function",
+        "name": "功能",
+        "value": "保护导引头天线并降低超声速激波阻力",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.7
+      }
+    ]
+  },
+  {
+    "key": "control_section",
+    "name": "舵机舱",
+    "offset": [
+      1.2587,
+      0.0,
+      0.0
+    ],
+    "color": "#96a2b4",
+    "note": "前置舵面与舵机舱，提供初始段快速姿态响应",
+    "params": [
+      {
+        "key": "actuator",
+        "name": "执行机构",
+        "value": "伺服舵机（4 片前置舵）",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.6
+      },
+      {
+        "key": "control_mode",
+        "name": "控制方式",
+        "value": "气动前置舵，初始段快速姿态响应",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.6
+      }
+    ]
+  },
+  {
+    "key": "body",
+    "name": "弹体主段",
+    "offset": [
+      2.4545,
+      0.0,
+      0.0
+    ],
+    "color": "#c8ccd4",
+    "note": "主承力弹体与燃料舱，连接前段与后级发动机",
+    "params": [
+      {
+        "key": "length_m",
+        "name": "弹长",
+        "value": 7.5,
+        "unit": "m",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.85
+      },
+      {
+        "key": "diameter_m",
+        "name": "弹径",
+        "value": 0.515,
+        "unit": "m",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.8
+      },
+      {
+        "key": "launch_mass_kg",
+        "name": "发射重量",
+        "value": 1800,
+        "unit": "kg",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.7
+      },
+      {
+        "key": "stages",
+        "name": "级数",
+        "value": 1,
+        "unit": "级",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.7
+      }
+    ]
+  },
+  {
+    "key": "interstage",
+    "name": "级间段",
+    "offset": [
+      5.1608,
+      0.0,
+      0.0
+    ],
+    "color": "#b9c0ca",
+    "note": "连接前后舱段的过渡结构，内含级间分离与点火装置",
+    "params": [
+      {
+        "key": "function",
+        "name": "功能",
+        "value": "前后舱段过渡，内含分离与点火装置",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.65
+      },
+      {
+        "key": "structure",
+        "name": "结构形式",
+        "value": "锥形过渡承力段",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.6
+      }
+    ]
+  },
+  {
+    "key": "motor",
+    "name": "固体发动机",
+    "offset": [
+      6.4825,
+      0.0,
+      0.0
+    ],
+    "color": "#b9c0ca",
+    "note": "单级固体火箭发动机，为全程飞行提供主推力",
+    "params": [
+      {
+        "key": "propellant",
+        "name": "推进剂",
+        "value": "AP/Al/HTPB 复合固体",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.65
+      },
+      {
+        "key": "isp_s",
+        "name": "比冲",
+        "value": 250,
+        "unit": "s",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）；同级固体发动机典型量级",
+        "confidence": 0.45
+      },
+      {
+        "key": "stages",
+        "name": "级数",
+        "value": 1,
+        "unit": "级",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.7
+      }
+    ]
+  },
+  {
+    "key": "fin_set",
+    "name": "尾翼组",
+    "offset": [
+      8.1189,
+      0.0,
+      0.0
+    ],
+    "color": "#c8ccd4",
+    "note": "四片大展弦比稳定翼，保证超声速段飞行稳定",
+    "params": [
+      {
+        "key": "count",
+        "name": "片数",
+        "value": 4,
+        "unit": "片",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.8
+      },
+      {
+        "key": "span_m",
+        "name": "翼展",
+        "value": 1.06,
+        "unit": "m",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.5,
+        "meta": {
+          "derived": "model_geometry",
+          "note": "由本模型几何量测换算（非文献值）"
+        }
+      },
+      {
+        "key": "control_mode",
+        "name": "控制方式",
+        "value": "气动稳定面",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.6
+      }
+    ]
+  },
+  {
+    "key": "nozzle",
+    "name": "喷管",
+    "offset": [
+      9.0,
+      0.0,
+      0.0
+    ],
+    "color": "#b87333",
+    "note": "铜合金喷管组件，控制燃气膨胀与推力矢量",
+    "params": [
+      {
+        "key": "nozzle_type",
+        "name": "类型",
+        "value": "固定喷管",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.6
+      },
+      {
+        "key": "material",
+        "name": "材料",
+        "value": "铜合金壳体 / 碳-碳喉衬",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.45
+      },
+      {
+        "key": "exit_diameter_m",
+        "name": "出口直径",
+        "value": 0.35,
+        "unit": "m",
+        "source_type": "public",
+        "source_ref": "公开资料（CSIS Missile Threat / 厂商与官方公开条目等公开通识）",
+        "confidence": 0.5,
+        "meta": {
+          "derived": "model_geometry",
+          "note": "由本模型几何量测换算（非文献值）"
+        }
+      }
+    ]
+  }
+]

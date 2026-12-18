@@ -1,0 +1,247 @@
+{
+  "code": "m1a2",
+  "title": "M1A2 SEPv3 · 艾布拉姆斯主战坦克",
+  "title_en": "M1A2 SEPV3 ABRAMS MAIN BATTLE TANK",
+  "spec": "7 PARTS · L=9.83 m · W=3.66 m",
+  "left_header": "部件清单 / PARTS INDEX",
+  "right_header": "爆炸关系 / EXPLODE ORDER",
+  "paragraph": [
+    "沿车体纵轴 +X 前后分级分离：车体为基准，底盘件（负重轮、履带）向 -Z 抽离，",
+    "炮塔、反应装甲、车长塔、火炮依次向 +X 与 +Z 位移，形成上中下三层。",
+    "总爆炸位移 8.60 m，全展开跨距 18.41 m。"
+  ],
+  "dots": [
+    {
+      "n": 1,
+      "key": "hull",
+      "name": "车体",
+      "color": "#4e5644",
+      "x": 1455.9,
+      "y": 846.5,
+      "top": 841.4,
+      "r": 6.0
+    },
+    {
+      "n": 2,
+      "key": "road_wheel",
+      "name": "负重轮组",
+      "color": "#333a2c",
+      "x": 1549.6,
+      "y": 1093.9,
+      "top": 1083.7,
+      "r": 10.3
+    },
+    {
+      "n": 3,
+      "key": "track",
+      "name": "履带",
+      "color": "#23262b",
+      "x": 1623.2,
+      "y": 1026.2,
+      "top": 1025.6,
+      "r": 6.0
+    },
+    {
+      "n": 4,
+      "key": "turret",
+      "name": "炮塔",
+      "color": "#414a37",
+      "x": 1737.6,
+      "y": 770.5,
+      "top": 766.5,
+      "r": 6.0
+    },
+    {
+      "n": 5,
+      "key": "era_blocks",
+      "name": "反应装甲块",
+      "color": "#333a2c",
+      "x": 1727.1,
+      "y": 710.4,
+      "top": 698.2,
+      "r": 12.1
+    },
+    {
+      "n": 6,
+      "key": "cupola",
+      "name": "车长塔",
+      "color": "#414a37",
+      "x": 1885.8,
+      "y": 735.0,
+      "top": 728.0,
+      "r": 7.0
+    },
+    {
+      "n": 7,
+      "key": "gun_120",
+      "name": "120 mm 滑膛炮",
+      "color": "#333a2c",
+      "x": 1714.0,
+      "y": 764.4,
+      "top": 755.3,
+      "r": 9.1
+    }
+  ],
+  "offsets": [
+    {
+      "n": 1,
+      "key": "hull",
+      "v": 0.0
+    },
+    {
+      "n": 2,
+      "key": "road_wheel",
+      "v": 1.8
+    },
+    {
+      "n": 3,
+      "key": "track",
+      "v": 3.2
+    },
+    {
+      "n": 4,
+      "key": "turret",
+      "v": 4.6
+    },
+    {
+      "n": 5,
+      "key": "era_blocks",
+      "v": 6.0
+    },
+    {
+      "n": 6,
+      "key": "cupola",
+      "v": 7.2
+    },
+    {
+      "n": 7,
+      "key": "gun_120",
+      "v": 8.6
+    }
+  ],
+  "kv": [
+    [
+      "全长",
+      "9.83 m"
+    ],
+    [
+      "车宽",
+      "3.66 m"
+    ],
+    [
+      "部件",
+      "7 组"
+    ],
+    [
+      "爆炸比",
+      "0.88 × L"
+    ],
+    [
+      "总位移",
+      "8.60 m"
+    ]
+  ],
+  "model_params": [
+    {
+      "key": "length_m",
+      "name": "全长（含炮）",
+      "value": 9.8,
+      "unit": "m",
+      "text": "9.8 m",
+      "source_type": "public"
+    },
+    {
+      "key": "width_m",
+      "name": "车宽",
+      "value": 3.7,
+      "unit": "m",
+      "text": "3.7 m",
+      "source_type": "public"
+    },
+    {
+      "key": "height_m",
+      "name": "车高（至炮塔顶）",
+      "value": 2.44,
+      "unit": "m",
+      "text": "2.44 m",
+      "source_type": "public"
+    },
+    {
+      "key": "power",
+      "name": "动力",
+      "value": "AGT1500 燃气轮机 1,500 hp + 液力机械传动",
+      "unit": "",
+      "text": "AGT1500 燃气轮机 1,500 hp + 液力机械传动",
+      "source_type": "public"
+    },
+    {
+      "key": "max_speed_kmh",
+      "name": "最大速度",
+      "value": 67,
+      "unit": "km/h",
+      "text": "67 km/h",
+      "source_type": "public"
+    },
+    {
+      "key": "armament",
+      "name": "武备",
+      "value": "1 × M256 120 mm 滑膛炮；1 × 12.7 mm M2；2 × 7.62 mm M240",
+      "unit": "",
+      "text": "1 × M256 120 mm 滑膛炮；1 × 12.7 mm M2；2 × 7.62 mm M240",
+      "source_type": "public"
+    },
+    {
+      "key": "service_year",
+      "name": "服役年份",
+      "value": 1992,
+      "unit": "年",
+      "text": "1992 年",
+      "source_type": "public"
+    },
+    {
+      "key": "crew",
+      "name": "乘员",
+      "value": 4,
+      "unit": "人",
+      "text": "4 人",
+      "source_type": "public"
+    }
+  ],
+  "spec_card": [
+    {
+      "name": "全长（含炮）",
+      "text": "9.8 m"
+    },
+    {
+      "name": "车宽",
+      "text": "3.7 m"
+    },
+    {
+      "name": "车高（至炮塔顶）",
+      "text": "2.44 m"
+    },
+    {
+      "name": "动力",
+      "text": "AGT1500 燃气轮机 1,500 hp"
+    },
+    {
+      "name": "最大速度",
+      "text": "67 km/h"
+    },
+    {
+      "name": "武备",
+      "text": "120 mm 滑膛炮 + 12.7 mm"
+    }
+  ],
+  "dim": {
+    "total_offset": 8.6,
+    "axis": "x",
+    "label": "轴向爆炸位移 8.60 m  =  0.88 × 全长 9.83 m",
+    "span": 18.41
+  },
+  "scale": {
+    "px_per_m": 51.2,
+    "len_m": 1.0
+  },
+  "footer": "天穹谋断 · 破甲 / 非导弹装备 · 程序化几何 Blender 4.5.10 LTS · EEVEE Next · 3200x1800"
+}

@@ -1,0 +1,238 @@
+{
+  "code": "thaad",
+  "title": "THAAD · 萨德末段高空区域防御拦截弹",
+  "title_en": "THAAD TERMINAL HIGH ALTITUDE AREA DEFENSE",
+  "spec": "7 PARTS · L=6.17 m · D=0.37 m",
+  "left_header": "部件清单 / PARTS INDEX",
+  "right_header": "爆炸关系 / EXPLODE ORDER",
+  "paragraph": [
+    "沿弹体纵轴 +X 单轴逐级分离：自头锥起按装配顺序依次向 +X 平移，",
+    "级间间隙按各部件轴向长度等比分配，保持原始相对位置不变。",
+    "总爆炸位移 7.40 m = 1.2 × 弹长；全展开跨距 13.57 m。"
+  ],
+  "dots": [
+    {
+      "n": 1,
+      "key": "seeker",
+      "name": "导引头",
+      "color": "#3a444e",
+      "x": 626.1,
+      "y": 700.7,
+      "top": 685.4,
+      "r": 15.2
+    },
+    {
+      "n": 2,
+      "key": "nose_cone",
+      "name": "头锥",
+      "color": "#4b535c",
+      "x": 749.7,
+      "y": 723.1,
+      "top": 696.1,
+      "r": 26.9
+    },
+    {
+      "n": 3,
+      "key": "body",
+      "name": "弹体主段",
+      "color": "#c8ccd4",
+      "x": 1013.2,
+      "y": 770.9,
+      "top": 742.8,
+      "r": 28.0
+    },
+    {
+      "n": 4,
+      "key": "control_section",
+      "name": "姿控舱",
+      "color": "#96a2b4",
+      "x": 1486.6,
+      "y": 856.7,
+      "top": 827.3,
+      "r": 29.3
+    },
+    {
+      "n": 5,
+      "key": "fin_set",
+      "name": "尾翼组",
+      "color": "#c8ccd4",
+      "x": 1915.9,
+      "y": 934.5,
+      "top": 880.9,
+      "r": 53.4
+    },
+    {
+      "n": 6,
+      "key": "motor",
+      "name": "单级发动机",
+      "color": "#b9c0ca",
+      "x": 2354.0,
+      "y": 1013.9,
+      "top": 987.1,
+      "r": 26.8
+    },
+    {
+      "n": 7,
+      "key": "nozzle",
+      "name": "喷管",
+      "color": "#b87333",
+      "x": 2580.3,
+      "y": 1055.0,
+      "top": 1031.7,
+      "r": 23.2
+    }
+  ],
+  "offsets": [
+    {
+      "n": 1,
+      "key": "seeker",
+      "v": 0.0
+    },
+    {
+      "n": 2,
+      "key": "nose_cone",
+      "v": 0.4238
+    },
+    {
+      "n": 3,
+      "key": "body",
+      "v": 1.2465
+    },
+    {
+      "n": 4,
+      "key": "control_section",
+      "v": 3.1785
+    },
+    {
+      "n": 5,
+      "key": "fin_set",
+      "v": 4.7366
+    },
+    {
+      "n": 6,
+      "key": "motor",
+      "v": 6.4816
+    },
+    {
+      "n": 7,
+      "key": "nozzle",
+      "v": 7.404
+    }
+  ],
+  "kv": [
+    [
+      "弹长",
+      "6.17 m"
+    ],
+    [
+      "弹径",
+      "0.37 m"
+    ],
+    [
+      "部件",
+      "7 组"
+    ],
+    [
+      "爆炸比",
+      "1.2 × L"
+    ],
+    [
+      "总位移",
+      "7.40 m"
+    ]
+  ],
+  "model_params": [
+    {
+      "key": "range_km",
+      "name": "最大射程",
+      "value": 200,
+      "unit": "km",
+      "text": "200 km",
+      "source_type": "public"
+    },
+    {
+      "key": "intercept_altitude_km",
+      "name": "拦截高度",
+      "value": "40–150",
+      "unit": "km",
+      "text": "40–150 km",
+      "source_type": "public"
+    },
+    {
+      "key": "max_speed_mach",
+      "name": "最大速度",
+      "value": 8.24,
+      "unit": "马赫",
+      "text": "8.24 马赫",
+      "source_type": "public"
+    },
+    {
+      "key": "launch_method",
+      "name": "发射方式",
+      "value": "8 联装发射车垂直热发射",
+      "unit": "",
+      "text": "8 联装发射车垂直热发射",
+      "source_type": "public"
+    },
+    {
+      "key": "warhead",
+      "name": "战斗部",
+      "value": "动能碰撞 KKV（无爆炸性战斗部）",
+      "unit": "",
+      "text": "动能碰撞 KKV（无爆炸性战斗部）",
+      "source_type": "public"
+    },
+    {
+      "key": "guidance",
+      "name": "制导体制",
+      "value": "惯导 + 红外成像末制导（直接碰撞）",
+      "unit": "",
+      "text": "惯导 + 红外成像末制导（直接碰撞）",
+      "source_type": "public"
+    },
+    {
+      "key": "service_year",
+      "name": "服役年份",
+      "value": 2008,
+      "unit": "年",
+      "text": "2008 年",
+      "source_type": "public"
+    }
+  ],
+  "spec_card": [
+    {
+      "name": "最大射程",
+      "text": "200 km"
+    },
+    {
+      "name": "拦截高度",
+      "text": "40~150 km"
+    },
+    {
+      "name": "最大速度",
+      "text": "8.24 马赫"
+    },
+    {
+      "name": "发射方式",
+      "text": "8 联装垂发"
+    },
+    {
+      "name": "战斗部",
+      "text": "动能碰撞 KKV"
+    },
+    {
+      "name": "制导体制",
+      "text": "惯导 + 红外成像"
+    }
+  ],
+  "dim": {
+    "total_offset": 7.404,
+    "label": "轴向爆炸位移 7.40 m  =  1.2 × 弹长 6.17 m",
+    "span": 13.574
+  },
+  "scale": {
+    "px_per_m": 138.74,
+    "len_m": 1.0
+  },
+  "footer": "天穹谋断 · 破甲 / 程序化几何 Blender 4.5.10 LTS · EEVEE Next · 3200x1800"
+}

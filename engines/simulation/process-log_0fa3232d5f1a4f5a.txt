@@ -1,0 +1,12 @@
+  [提示] sar/radar 的图幅由物理参数决定，不受 width/height 覆盖影响。要达到目标 W×H，请改这些配置：
+    SAR    = sensors.sar.n_cross × sensors.sar.n_samples
+    雷达RD = (sensors.radar.n_samples // 2) × sensors.radar.n_chirps
+  blender: D:\work\天穹谋断\engines\simulation\third_party\blender\blender.exe -b --factory-startup -noaudio -P D:\work\天穹谋断\engines\simulation\blender\render_optical.py ...
+  [simkit] auto exposure [seeker] pass 1: mean 0.748 -> -0.64 stops (at +0.00)
+  [simkit] auto exposure [seeker] pass 2: mean 0.682 -> -0.51 stops (at -0.64)
+  [simkit] auto exposure [seeker] pass 3: mean 0.609 -> -0.34 stops (at -1.15)
+  [simkit] auto exposure [seeker] pass 4: mean 0.548 -> -0.19 stops (at -1.49)
+  [simkit] auto exposure [seeker] pass 5: mean 0.516 -> -0.10 stops (at -1.68)
+  [simkit] frame 1/1 view seeker done (1/1)
+frame 1/1 done
+done: 1 frames -> D:\work\天穹谋断\runtime\verification\files\job_fd08f34c254049a5\1\products (4.4s)

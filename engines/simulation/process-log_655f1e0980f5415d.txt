@@ -1,0 +1,81 @@
+{
+  "passed": false,
+  "errors": [],
+  "warnings": [],
+  "interference": {
+    "enabled": false,
+    "events": 0,
+    "domain": "image_codes"
+  },
+  "frames_to_render": 2,
+  "nominal_frames_per_clip": 2,
+  "checks_cover": "full nominal clip, including analytic derivative consistency",
+  "tracks": [
+    {
+      "clip": 0,
+      "name": "car_01",
+      "max_speed_mps": 3.0,
+      "min_speed_mps": 3.0,
+      "max_accel_mps2": 0.0,
+      "max_climb_mps": 0.0,
+      "min_altitude_m": 0.0,
+      "max_bank_deg": 0.0,
+      "derivative_error_mps": 1.1368683772161603e-13
+    },
+    {
+      "clip": 0,
+      "name": "car_02",
+      "max_speed_mps": 0.0,
+      "min_speed_mps": 0.0,
+      "max_accel_mps2": 0.0,
+      "max_climb_mps": 0.0,
+      "min_altitude_m": 0.0,
+      "max_bank_deg": 0.0,
+      "derivative_error_mps": 0.0
+    },
+    {
+      "clip": 0,
+      "name": "truck_01",
+      "max_speed_mps": 0.0,
+      "min_speed_mps": 0.0,
+      "max_accel_mps2": 0.0,
+      "max_climb_mps": 0.0,
+      "min_altitude_m": 0.0,
+      "max_bank_deg": 0.0,
+      "derivative_error_mps": 0.0
+    },
+    {
+      "clip": 0,
+      "name": "ped_01",
+      "max_speed_mps": 0.0,
+      "min_speed_mps": 0.0,
+      "max_accel_mps2": 0.0,
+      "max_climb_mps": 0.0,
+      "min_altitude_m": 0.0,
+      "max_bank_deg": 0.0,
+      "derivative_error_mps": 0.0
+    },
+    {
+      "clip": 0,
+      "name": "pole_01",
+      "max_speed_mps": 0.0,
+      "min_speed_mps": 0.0,
+      "max_accel_mps2": 0.0,
+      "max_climb_mps": 0.0,
+      "min_altitude_m": 0.0,
+      "max_bank_deg": 0.0,
+      "derivative_error_mps": 0.0
+    },
+    {
+      "clip": 0,
+      "name": "observer",
+      "max_speed_mps": 0.0,
+      "min_speed_mps": 0.0,
+      "max_accel_mps2": 0.0,
+      "max_climb_mps": 0.0,
+      "min_altitude_m": 2.4,
+      "derivative_error_mps": 0.0
+    }
+  ],
+  "stage": "preflight"
+}

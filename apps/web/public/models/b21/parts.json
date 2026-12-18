@@ -1,0 +1,210 @@
+[
+  {
+    "key": "flying_wing",
+    "name": "飞翼机体",
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "color": "#3a414b",
+    "note": "大展弦比飞翼布局，翼身融合、无垂尾，全向隐身外形",
+    "params": [
+      {
+        "key": "layout",
+        "name": "布局",
+        "value": "飞翼（翼身融合、无垂尾）",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.85
+      },
+      {
+        "key": "stealth",
+        "name": "隐身",
+        "value": "全向宽带低可探测外形与吸波结构",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.6
+      }
+    ]
+  },
+  {
+    "key": "cockpit",
+    "name": "座舱",
+    "offset": [
+      1.0,
+      0.0,
+      3.0
+    ],
+    "color": "#16202c",
+    "note": "低矮纵列双座座舱，前风挡与机体共形",
+    "params": [
+      {
+        "key": "crew",
+        "name": "乘员",
+        "value": 2,
+        "unit": "人",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；纵列双座",
+        "confidence": 0.7
+      },
+      {
+        "key": "glass",
+        "name": "风挡",
+        "value": "与机体共形的低反射座舱盖",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.55
+      }
+    ]
+  },
+  {
+    "key": "intake",
+    "name": "背部进气道",
+    "offset": [
+      4.6,
+      0.0,
+      2.6
+    ],
+    "color": "#2c323a",
+    "note": "背负式埋入进气道，遮挡压气机叶片雷达回波",
+    "params": [
+      {
+        "key": "type",
+        "name": "类型",
+        "value": "背负式埋入进气道",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.7
+      },
+      {
+        "key": "count",
+        "name": "数量",
+        "value": 2,
+        "unit": "侧",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.85
+      }
+    ]
+  },
+  {
+    "key": "weapon_bay",
+    "name": "弹舱",
+    "offset": [
+      6.2,
+      0.0,
+      -2.6
+    ],
+    "color": "#3a444e",
+    "note": "机腹主弹舱，可挂载常规/核打击弹药",
+    "params": [
+      {
+        "key": "position",
+        "name": "位置",
+        "value": "机腹主弹舱",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.65
+      },
+      {
+        "key": "load",
+        "name": "挂载量",
+        "value": "未公开",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "官方未公布载弹量与弹药型号",
+        "confidence": 0.2
+      }
+    ]
+  },
+  {
+    "key": "landing_gear",
+    "name": "起落架舱",
+    "offset": [
+      9.8,
+      0.0,
+      -4.4
+    ],
+    "color": "#3a444e",
+    "note": "前起落架 + 两侧主起落架舱门",
+    "params": [
+      {
+        "key": "count",
+        "name": "数量",
+        "value": 3,
+        "unit": "组",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；前起落架 1 + 主起落架 2",
+        "confidence": 0.6
+      }
+    ]
+  },
+  {
+    "key": "nozzle",
+    "name": "尾喷口",
+    "offset": [
+      12.6,
+      0.0,
+      1.8
+    ],
+    "color": "#b87333",
+    "note": "背部埋入式矩形喷口，抑制红外与雷达特征",
+    "params": [
+      {
+        "key": "type",
+        "name": "类型",
+        "value": "背部埋入式矩形喷口",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.6
+      },
+      {
+        "key": "treat",
+        "name": "红外处理",
+        "value": "喷口上置 + 遮蔽式排气降低红外特征",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.55
+      }
+    ]
+  },
+  {
+    "key": "control_surface",
+    "name": "操纵面",
+    "offset": [
+      14.6,
+      0.0,
+      -1.2
+    ],
+    "color": "#2c323a",
+    "note": "翼尖升降副翼与内侧阻力方向舵（无垂尾偏航控制）",
+    "params": [
+      {
+        "key": "type",
+        "name": "类型",
+        "value": "升降副翼 + 阻力方向舵",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；无垂尾布局的偏航控制手段",
+        "confidence": 0.55
+      },
+      {
+        "key": "count",
+        "name": "数量",
+        "value": 4,
+        "unit": "片",
+        "source_type": "public",
+        "source_ref": "本模型几何设定（左右各 2 组）",
+        "confidence": 0.35
+      }
+    ]
+  }
+]

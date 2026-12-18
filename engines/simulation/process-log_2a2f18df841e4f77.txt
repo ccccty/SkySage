@@ -1,0 +1,1 @@
+{"passed": true, "errors": [], "image_counts": {"lidar": 2, "ir_lwir": 2}, "labelled_frames": {"lidar": 2, "ir_lwir": 2}}

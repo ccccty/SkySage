@@ -1,0 +1,149 @@
+{
+  "code": "ford_cvn",
+  "title": "福特级 · 核动力航空母舰",
+  "title_en": "GERALD R. FORD CLASS NUCLEAR-POWERED AIRCRAFT CARRIER",
+  "units": "m",
+  "axis": "+Z",
+  "up": "+Z",
+  "explode_axis": "+Z",
+  "explode_aux": "航母按水平分层沿 +Z 垂直爆炸：球鼻艏下移，甲板以上各层依次抬升",
+  "length_m": 337.0,
+  "width_m": 78.0,
+  "height_m": 40.0,
+  "span_m": 78.0,
+  "parts_count": 6,
+  "explode_ratio": 1.2,
+  "explode_gap_m": 14.28,
+  "explode_total_m": 74.0,
+  "explode_span_m": 157.5,
+  "explode_span_xyz_m": [
+    337.0,
+    80.0,
+    157.5
+  ],
+  "engine": "BLENDER_EEVEE_NEXT",
+  "engine_note": "",
+  "render": {
+    "exploded": "exploded.png",
+    "assembled": "assembled.png",
+    "resolution": [
+      3200,
+      1800
+    ],
+    "samples": 128,
+    "color_depth": 16,
+    "denoise": true,
+    "dof": {
+      "fstop": 8.0,
+      "focus_distance_m": 4610.82,
+      "focus_target": "hull"
+    },
+    "metal_roughness_gain": 0.8,
+    "background": "#05080f"
+  },
+  "params": [
+    {
+      "key": "length_m",
+      "name": "舰长",
+      "value": 337,
+      "unit": "m",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.9
+    },
+    {
+      "key": "beam_m",
+      "name": "飞行甲板宽",
+      "value": 78,
+      "unit": "m",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.85
+    },
+    {
+      "key": "draft_m",
+      "name": "吃水",
+      "value": 12,
+      "unit": "m",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.75
+    },
+    {
+      "key": "power",
+      "name": "动力",
+      "value": "2 × A1B 核反应堆（4 轴推进）",
+      "unit": "",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.8
+    },
+    {
+      "key": "max_speed_kn",
+      "name": "最大速度",
+      "value": 30,
+      "unit": "kn",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；30 节以上",
+      "confidence": 0.65
+    },
+    {
+      "key": "airwing",
+      "name": "武备/载荷",
+      "value": "各型舰载机 75 架以上；EMALS 电磁弹射 4 条；RIM-162 等自卫武器",
+      "unit": "",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.7
+    },
+    {
+      "key": "service_year",
+      "name": "服役年份",
+      "value": 2017,
+      "unit": "年",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；CVN-78 2017 年服役",
+      "confidence": 0.9
+    },
+    {
+      "key": "crew",
+      "name": "乘员",
+      "value": 4500,
+      "unit": "人",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；舰员 + 航空联队合计约 4,500 人",
+      "confidence": 0.55
+    },
+    {
+      "key": "unit_price",
+      "name": "单价",
+      "value": "约 133 亿美元（首舰 CVN-78 含研发摊销）",
+      "unit": "",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；首舰口径",
+      "confidence": 0.5
+    }
+  ],
+  "geometry": "procedural_bmesh_loft",
+  "blender": "4.5.10 LTS",
+  "render_seconds": {
+    "assembled": 12.4,
+    "exploded": 7.2
+  },
+  "camera": {
+    "direction": [
+      0.72,
+      -1.0,
+      0.4
+    ],
+    "lens_mm": 170.0,
+    "fit_rect": [
+      0.15,
+      0.85,
+      0.3,
+      0.715
+    ],
+    "mode": "perspective_near_ortho"
+  },
+  "category": "水面平台 / SURFACE"
+}

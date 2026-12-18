@@ -1,0 +1,153 @@
+/* 全球态势地图（IntelMap · MapLibre 2D/3D）· 深空指挥台
+   全幅三维地球 + 悬浮工具条 + 左图层抽屉 + 左下国家列表 + 右详情面板。 */
+
+.imap{background:var(--bg-shell);border-radius:var(--r);padding:0;min-width:0}
+.imap *{box-sizing:border-box}
+.imap strong,.imap .imap-detail-count,.imap .imap-rank-count,.imap .imap-stat strong,.imap .imap-time{font-family:var(--font-mono);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+
+.imap-globe-wrap{position:relative;width:100%;min-height:min(72vh,760px);height:calc(100vh - 250px);background:#04070d;border:1px solid var(--line-shell);border-radius:var(--r);overflow:hidden}
+@media(max-width:760px){.imap-globe-wrap{height:68vh;min-height:480px}}
+.imap-cesium{position:absolute;inset:0}
+.imap-cesium canvas{outline:none}
+.imap-cesium .cesium-widget-credits{display:none!important}
+.imap-cesium .cesium-viewer-bottom{display:none!important}
+.imap-cesium .cesium-viewer-toolbar{display:none!important}
+.imap-cesium .cesium-viewer-animationContainer,.imap-cesium .cesium-viewer-timelineContainer,.imap-cesium .cesium-viewer-fullscreenContainer,.imap-cesium .cesium-viewer-geocoderContainer{display:none!important}
+
+/* 顶部条 */
+.imap-top{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:var(--s3);padding:var(--s3) var(--s4);pointer-events:none;background:linear-gradient(180deg,rgba(4,7,13,.82),rgba(4,7,13,0))}
+.imap-top>*{pointer-events:auto}
+.imap-brand{display:flex;align-items:center;gap:var(--s3);min-width:0;flex-wrap:wrap}
+.imap-kicker{font-family:var(--font-mono);font-size:var(--fs-12);font-weight:600;letter-spacing:.16em;color:var(--accent-glow)}
+.imap-title{font-size:var(--fs-18);font-weight:600;color:rgba(255,255,255,.95);letter-spacing:.02em}
+.imap-status{display:inline-flex;align-items:center;gap:6px;height:22px;padding:0 9px;font-size:var(--fs-12);color:var(--accent-glow);border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);border-radius:2px}
+.imap-dot{width:6px;height:6px;border-radius:50%;background:var(--accent-glow);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent-glow) 18%,transparent)}
+.imap-dot.off{background:var(--danger);box-shadow:0 0 0 3px color-mix(in srgb,var(--danger) 26%,transparent)}
+.imap-tools{display:flex;align-items:center;gap:var(--s2);flex-wrap:wrap;justify-content:flex-end}
+.imap-country-search{height:32px;max-width:220px;padding:0 var(--s3);background:rgba(10,18,30,.86);border:1px solid rgba(255,255,255,.16);border-radius:2px;color:rgba(255,255,255,.9);font-size:var(--fs-12);outline:none;cursor:pointer}
+.imap-country-search:focus{border-color:var(--accent-glow)}
+.imap-btn{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 var(--s3);border:1px solid rgba(255,255,255,.16);background:rgba(10,18,30,.72);color:rgba(255,255,255,.86);font-size:var(--fs-12);border-radius:2px;cursor:pointer;transition:background var(--t-fast),border-color var(--t-fast),color var(--t-fast)}
+.imap-btn:hover{border-color:var(--accent-glow);color:var(--accent-glow);background:rgba(10,18,30,.9)}
+.imap-btn:disabled{opacity:.5;cursor:not-allowed}
+.imap-btn.on{background:var(--accent-glow);color:#04121a;border-color:var(--accent-glow)}
+
+/* 左：图层抽屉 */
+.imap-layers{position:absolute;top:64px;left:var(--s4);z-index:4;width:248px;background:rgba(8,14,24,.9);border:1px solid rgba(255,255,255,.12);border-radius:2px;backdrop-filter:blur(6px);color:rgba(255,255,255,.84);font-size:var(--fs-12)}
+.imap-layers-head{padding:8px 12px;border-bottom:1px solid rgba(255,255,255,.1);font-family:var(--font-mono);letter-spacing:.12em;color:var(--accent-glow);font-weight:600}
+.imap-layers-body{padding:10px 12px;display:flex;flex-direction:column;gap:10px}
+.imap-field{display:flex;flex-direction:column;gap:6px}
+.imap-field-label{color:rgba(255,255,255,.5)}
+.imap-switch{display:flex;flex-wrap:wrap;gap:3px}
+.imap-switch-btn{flex:1 1 auto;min-width:0;height:26px;padding:0 8px;border:1px solid rgba(255,255,255,.14);background:transparent;color:rgba(255,255,255,.66);font-size:var(--fs-12);border-radius:2px;cursor:pointer;white-space:nowrap}
+.imap-switch-btn.on{background:var(--accent-glow);color:#04121a;border-color:var(--accent-glow);font-weight:600}
+.imap-search-row{display:flex;gap:4px}
+.imap-search-row input{flex:1;min-width:0;height:28px;padding:0 8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:2px;color:rgba(255,255,255,.9);font-size:var(--fs-12);outline:none}
+.imap-search-row input:focus{border-color:var(--accent-glow)}
+.imap-mode{height:26px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:2px;color:rgba(255,255,255,.8);font-size:var(--fs-12)}
+.imap-source-picker{display:flex;flex-wrap:wrap;gap:4px}
+.imap-source-chip{height:26px;padding:0 9px;border:1px solid rgba(255,255,255,.14);background:transparent;color:rgba(255,255,255,.66);font-size:var(--fs-12);border-radius:2px;cursor:pointer;white-space:nowrap}
+.imap-source-chip.on{background:var(--accent-glow);color:#04121a;border-color:var(--accent-glow);font-weight:600}
+.imap-provider{display:flex;flex-wrap:wrap;gap:4px}
+.imap-provider span{font-size:var(--fs-12);padding:1px 6px;border:1px solid rgba(255,255,255,.14);border-radius:2px;color:rgba(255,255,255,.6)}
+.imap-provider span.ok{color:var(--ok);border-color:color-mix(in srgb,var(--ok) 45%,transparent)}
+.imap-provider span.err{color:var(--danger);border-color:color-mix(in srgb,var(--danger) 45%,transparent)}
+.imap-stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding-top:6px;border-top:1px solid rgba(255,255,255,.1)}
+.imap-stat{display:flex;flex-direction:column;gap:1px;padding:5px 7px;background:rgba(255,255,255,.04);border-radius:2px}
+.imap-stat span{color:rgba(255,255,255,.45);font-size:var(--fs-12)}
+.imap-stat strong{color:var(--accent-glow);font-size:var(--fs-15)}
+.imap-offline{display:flex;align-items:center;gap:6px;padding:6px 8px;border:1px solid color-mix(in srgb,var(--danger) 42%,transparent);background:color-mix(in srgb,var(--danger) 12%,transparent);border-radius:2px;color:var(--danger);font-size:var(--fs-12);line-height:1.4}
+
+/* 左下：国家列表 */
+.imap-countrylist{position:absolute;left:var(--s4);bottom:var(--s4);z-index:4;width:248px;max-height:min(46vh,420px);display:flex;flex-direction:column;background:rgba(8,14,24,.9);border:1px solid rgba(255,255,255,.12);border-radius:2px;backdrop-filter:blur(6px)}
+.imap-countrylist-head{display:flex;justify-content:space-between;padding:8px 12px;border-bottom:1px solid rgba(255,255,255,.1);font-family:var(--font-mono);font-size:var(--fs-12);letter-spacing:.1em;color:rgba(255,255,255,.55)}
+.imap-countrylist-body{overflow-y:auto;padding:4px;display:flex;flex-direction:column;gap:1px}
+.imap-rank-item{display:flex;align-items:center;gap:8px;width:100%;border:0;background:transparent;color:rgba(255,255,255,.8);padding:5px 8px;border-radius:2px;cursor:pointer;text-align:left;font-size:var(--fs-13)}
+.imap-rank-item:hover{background:rgba(255,255,255,.07)}
+.imap-rank-item.on{background:color-mix(in srgb,var(--accent-glow) 16%,transparent);color:var(--accent-glow)}
+.imap-rank-count{margin-left:auto;font-size:var(--fs-12);color:rgba(255,255,255,.55)}
+.imap-rank-item.on .imap-rank-count{color:var(--accent-glow)}
+.imap-empty{padding:14px 10px;text-align:center;font-size:var(--fs-12);color:rgba(255,255,255,.45)}
+
+/* 右：详情 */
+.imap-detail{position:absolute;top:64px;right:var(--s4);z-index:4;width:300px;max-height:calc(100% - 96px);display:flex;flex-direction:column;background:rgba(8,14,24,.9);border:1px solid rgba(255,255,255,.12);border-radius:2px;backdrop-filter:blur(6px)}
+.imap-detail-head{padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.1)}
+.imap-detail-head h3{margin:0;font-size:var(--fs-14);color:rgba(255,255,255,.94);display:flex;align-items:center;gap:6px}
+.imap-detail-count{margin-left:auto;color:var(--accent-glow)}
+.imap-detail-head small{display:block;margin-top:4px;font-size:var(--fs-12);color:rgba(255,255,255,.5)}
+.imap-models{display:flex;gap:4px;flex-wrap:wrap;margin-top:6px}
+.imap-models span{font-size:var(--fs-12);padding:1px 6px;border-radius:2px;background:color-mix(in srgb,var(--accent-glow) 14%,transparent);color:var(--accent-glow)}
+.imap-detail-list{overflow-y:auto;flex:1;padding:4px}
+.imap-item{width:100%;border:0;background:transparent;text-align:left;padding:8px;border-radius:2px;cursor:pointer;color:rgba(255,255,255,.85);display:block}
+.imap-item:hover{background:rgba(255,255,255,.07)}
+.imap-item-title{font-size:var(--fs-13);line-height:1.5;color:rgba(255,255,255,.9);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.imap-item-meta{display:flex;gap:10px;align-items:center;margin-top:4px;font-size:var(--fs-12);color:rgba(255,255,255,.5);flex-wrap:wrap}
+.imap-item-source{color:var(--accent-glow)}
+
+/* 抽屉 */
+.imap-drawer-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:60;display:flex;justify-content:flex-end}
+.imap-drawer{width:min(560px,92vw);height:100%;background:var(--bg-shell);border-left:1px solid var(--line-shell);display:flex;flex-direction:column;color:rgba(255,255,255,.88)}
+.imap-drawer-head{padding:12px;border-bottom:1px solid var(--line-shell);display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.imap-drawer-head h3{margin:0;font-size:var(--fs-15);color:rgba(255,255,255,.94);line-height:1.4}
+.imap-drawer-head small{font-size:var(--fs-12);color:rgba(255,255,255,.5);word-break:break-all}
+.imap-drawer-body{flex:1;overflow-y:auto;padding:12px}
+.imap-drawer-body pre{white-space:pre-wrap;word-break:break-word;font-size:var(--fs-13);line-height:1.7;color:rgba(255,255,255,.85);margin:0;font-family:inherit}
+.imap-drawer-meta{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px;font-size:var(--fs-12);color:rgba(255,255,255,.55)}
+
+/* 右侧测量工具条 */
+.imap-measure{position:absolute;top:64px;right:calc(var(--s4) + 300px + var(--s2));z-index:4;display:flex;flex-direction:column;gap:4px;background:rgba(8,14,24,.9);border:1px solid rgba(255,255,255,.12);border-radius:2px;padding:4px;backdrop-filter:blur(6px)}
+@media(max-width:1100px){.imap-measure{right:calc(var(--s4) + 2px);top:64px}}
+.imap-measure-btn{width:32px;height:32px;display:flex;align-items:center;justify-content:center;border:0;background:transparent;color:rgba(255,255,255,.72);border-radius:2px;cursor:pointer}
+.imap-measure-btn:hover{background:rgba(255,255,255,.1);color:var(--accent-glow)}
+.imap-measure-btn.on{background:var(--accent-glow);color:#04121a}
+/* 轻提示 */
+.imap-toast{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);z-index:6;padding:8px 14px;background:rgba(4,7,13,.92);border:1px solid var(--accent-glow);border-radius:2px;color:rgba(255,255,255,.9);font-size:var(--fs-12);white-space:nowrap;max-width:80vw;overflow:hidden;text-overflow:ellipsis}
+
+/* 2D 瓦片世界地图（保底视图，纯 img+CSS，任何环境都能画） */
+.imap-2d{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:#04070d;overflow:hidden}
+.imap-2d-map{position:relative;height:min(96%,96vw);aspect-ratio:1/1;max-width:96%;max-height:96%;box-shadow:0 0 0 1px rgba(255,255,255,.08)}
+.imap-2d-tile{position:absolute;width:12.5%;height:12.5%;display:block;image-rendering:auto;filter:brightness(1.15) contrast(1.05)}
+.imap-2d-marker{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;gap:5px;border:0;background:transparent;cursor:pointer;white-space:nowrap;padding:0}
+.imap-2d-dot{width:9px;height:9px;border-radius:50%;background:var(--accent-glow);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent-glow) 26%,transparent);flex-shrink:0}
+.imap-2d-marker.on .imap-2d-dot{width:13px;height:13px;background:#fff;box-shadow:0 0 0 4px color-mix(in srgb,var(--accent-glow) 40%,transparent)}
+.imap-2d-label{font-family:var(--font-mono);font-size:11px;color:rgba(255,255,255,.85);text-shadow:0 1px 3px #000,0 0 6px #000;pointer-events:none}
+.imap-2d-marker.on .imap-2d-label{color:var(--accent-glow);font-weight:600}
+
+.imap-attribution { position:absolute; z-index:5; bottom:8px; right:12px; padding:4px 7px; color:#d8e6eb; background:#061520e8; border-radius:3px; font-size:12px; }
+.imap-open-portal { display:inline-flex; margin-top:14px; color:var(--accent-glow) !important; text-decoration:underline !important; }
+.imap-globe-wrap:fullscreen { width:100%; height:100%; }
+.imap-measure-btn:disabled { opacity:.45; cursor:default; }
+@media(min-width:761px) and (max-width:1100px) { .imap-measure { right:calc(var(--s4) + 300px + var(--s2)); } }
+@media(max-width:760px) {
+  .portal-map-page .imap-globe-wrap, .imap-globe-wrap { display:grid; grid-template-columns:1fr 1fr; gap:8px; align-content:start; height:auto; min-height:0; overflow:hidden; padding:8px; }
+  .imap-top { grid-column:1/-1; position:relative; padding:0; display:block; }
+  .imap-tools { justify-content:flex-start; margin-top:6px; }
+  .imap-cesium, .imap-2d, .imap-stage { position:relative; grid-area:2 / 1 / 3 / -1; min-height:min(68vw,410px); overflow:hidden; }
+  .imap-2d-map { width:min(100%, 68vw); height:auto; }
+  .imap-layers { grid-column:1/-1; }
+  .imap-detail, .imap-countrylist, .imap-layers { position:static; width:auto; max-height:none; }
+  .imap-countrylist-body, .imap-detail-list { max-height:264px; }
+  .imap-measure { display:none; }
+  .imap-attribution { position:static; grid-column:1/-1; text-align:right; }
+  .imap-globe-wrap:fullscreen { overflow:auto; }
+}
+
+/* —— MapLibre 地球（2D 平面 / 3D 球面同一引擎） —— */
+.imap-stage{position:absolute;inset:0}
+.imap-maplibre{position:absolute;inset:0;background:#04070d}
+.imap-maplibre canvas{outline:none;display:block}
+.imap-map-loading{position:absolute;inset:0;z-index:3;display:flex;align-items:center;justify-content:center;gap:10px;color:#9fd8c8;font-size:13px;background:radial-gradient(circle at 50% 45%,#0b2430,#04070d 72%)}
+.imap-map-spinner{width:18px;height:18px;border-radius:50%;border:2px solid rgba(34,211,238,.25);border-top-color:#22d3ee;animation:imap-spin 900ms linear infinite}
+@keyframes imap-spin{to{transform:rotate(360deg)}}
+.imap-map-fallback{position:absolute;left:50%;bottom:46px;transform:translateX(-50%);z-index:4;padding:6px 12px;border-radius:3px;background:rgba(59,29,29,.94);color:#ffd9d9;font-size:12px}
+.imap-pin{display:flex;align-items:center;gap:5px;border:0;background:transparent;padding:0;cursor:pointer;white-space:nowrap}
+.imap-pin-dot{width:9px;height:9px;border-radius:50%;background:#22d3ee;box-shadow:0 0 0 3px rgba(34,211,238,.26),0 1px 4px #000;flex:none}
+.imap-pin-label{font-family:var(--font-mono);font-size:11px;color:rgba(255,255,255,.9);text-shadow:0 1px 3px #000,0 0 6px #000;pointer-events:none}
+.imap-pin:hover .imap-pin-dot,.imap-pin.on .imap-pin-dot{width:13px;height:13px;background:#fff;box-shadow:0 0 0 4px rgba(34,211,238,.4)}
+.imap-pin.on .imap-pin-label{color:#22d3ee;font-weight:600}
+.imap-tk-input{height:28px;padding:0 8px;background:rgba(10,18,30,.86);border:1px solid rgba(255,255,255,.16);border-radius:2px;color:rgba(255,255,255,.9);font-size:12px;outline:none}
+.imap-tk-input:focus{border-color:var(--accent-glow)}
+.imap-tk-hint{color:rgba(255,255,255,.45);line-height:1.4}
+@media(max-width:760px){
+  .imap-stage{position:relative;inset:auto;grid-area:2 / 1 / 3 / -1;min-height:min(68vw,410px);overflow:hidden}
+  .imap-maplibre{position:absolute;inset:0}
+}

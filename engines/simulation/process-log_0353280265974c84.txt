@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\work\天穹谋断\engines\simulation\simkit\__main__.py", line 3, in <module>
+    main()
+  File "D:\work\天穹谋断\engines\simulation\simkit\cli.py", line 204, in main
+    rc = args.func(args)
+         ^^^^^^^^^^^^^^^
+  File "D:\work\天穹谋断\engines\simulation\simkit\cli.py", line 34, in cmd_gen
+    dataset.run(args.scene, args.out, n_frames=args.frames, sensors=sensors,
+  File "D:\work\天穹谋断\engines\simulation\simkit\dataset.py", line 982, in run
+    T = thermal.solve(w, fr_cfg, shadow=cfg.get("ir", {}).get("shadow", True))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\work\天穹谋断\engines\simulation\simkit\thermal.py", line 201, in solve
+    T_ground = float(cfg.get("ground", {}).get("temp_c", air.get("temp_c", 20.0) + 5.0)) + 273.15
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: float() argument must be a string or a real number, not 'NoneType'
+  [提示] lidar 的图幅由物理参数决定，不受 width/height 覆盖影响。要达到目标 W×H，请改这些配置：
+    LiDAR  = sensors.lidar.n_el × sensors.lidar.n_az

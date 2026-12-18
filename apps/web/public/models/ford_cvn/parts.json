@@ -1,0 +1,188 @@
+[
+  {
+    "key": "bulbous_bow",
+    "name": "球鼻艏",
+    "offset": [
+      0.0,
+      0.0,
+      -24.0
+    ],
+    "color": "#4b555f",
+    "note": "球鼻艏声呐导流罩，改善阻力并容纳舰壳声呐",
+    "params": [
+      {
+        "key": "sonar",
+        "name": "用途",
+        "value": "容纳舰壳声呐导流罩，改善阻力",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.6
+      }
+    ]
+  },
+  {
+    "key": "hull",
+    "name": "舰体",
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "color": "#505a66",
+    "note": "钢质舰体，满载排水量 10 万吨级，双层船壳",
+    "params": [
+      {
+        "key": "displacement_t",
+        "name": "满载排水量",
+        "value": 100000,
+        "unit": "t",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；约 10 万吨级",
+        "confidence": 0.75
+      },
+      {
+        "key": "hull_beam_m",
+        "name": "舰体宽",
+        "value": 41,
+        "unit": "m",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；水线宽",
+        "confidence": 0.7
+      }
+    ]
+  },
+  {
+    "key": "flight_deck",
+    "name": "飞行甲板",
+    "offset": [
+      0.0,
+      0.0,
+      30.0
+    ],
+    "color": "#262e36",
+    "note": "78 m 宽飞行甲板，含斜角甲板与 4 道阻拦索",
+    "params": [
+      {
+        "key": "deck_area_m2",
+        "name": "甲板面积",
+        "value": 18000,
+        "unit": "m²",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；量级口径",
+        "confidence": 0.45
+      },
+      {
+        "key": "arrestor",
+        "name": "阻拦装置",
+        "value": "4 道阻拦索 + 先进阻拦装置 AAG",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.7
+      }
+    ]
+  },
+  {
+    "key": "deck_elevator",
+    "name": "舰载机升降机",
+    "offset": [
+      0.0,
+      0.0,
+      46.0
+    ],
+    "color": "#262e36",
+    "note": "3 部舷侧升降机（右舷 2 + 左舷 1）",
+    "params": [
+      {
+        "key": "count",
+        "name": "数量",
+        "value": 3,
+        "unit": "部",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；右舷 2 + 左舷 1",
+        "confidence": 0.8
+      },
+      {
+        "key": "type",
+        "name": "类型",
+        "value": "先进武器升降机（AWE）",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.7
+      }
+    ]
+  },
+  {
+    "key": "catapult_emals",
+    "name": "电磁弹射器",
+    "offset": [
+      0.0,
+      0.0,
+      58.0
+    ],
+    "color": "#3d4652",
+    "note": "EMALS 电磁弹射器 4 条（艏部 2 + 斜角甲板 2）",
+    "params": [
+      {
+        "key": "count",
+        "name": "数量",
+        "value": 4,
+        "unit": "条",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；艏部 2 条 + 斜角甲板 2 条",
+        "confidence": 0.85
+      },
+      {
+        "key": "type",
+        "name": "类型",
+        "value": "EMALS 电磁弹射器",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.9
+      },
+      {
+        "key": "energy_mj",
+        "name": "弹射能量",
+        "value": 122,
+        "unit": "MJ",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；公开指标量级",
+        "confidence": 0.55
+      }
+    ]
+  },
+  {
+    "key": "island",
+    "name": "舰岛",
+    "offset": [
+      0.0,
+      0.0,
+      74.0
+    ],
+    "color": "#4b555f",
+    "note": "右舷舰岛，集成双波段雷达与航行舰桥",
+    "params": [
+      {
+        "key": "radar",
+        "name": "雷达",
+        "value": "双波段雷达（DBR）",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.7
+      },
+      {
+        "key": "position",
+        "name": "位置",
+        "value": "右舷后置舰岛（缩小体积、增大甲板面积）",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.8
+      }
+    ]
+  }
+]

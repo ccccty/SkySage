@@ -1,0 +1,32 @@
+flowchart TB
+  U[科研人员 / 项目负责人 / 审阅人] --> UI[统一工作台：Vue 3 + Vben]
+  UI --> API[统一 API：身份、项目权限、任务、产物]
+  API --> P[项目与研究需求]
+  API --> I[采集与情报中心]
+  API --> W[项目书 / 论文 / 专利工作台]
+  API --> S[仿真与数据集中心]
+  P --> FLOW[工作流与任务编排]
+  I --> FLOW
+  W --> FLOW
+  S --> FLOW
+  FLOW --> RET[统一检索与证据服务]
+  RET --> REG[连接器注册与路由]
+  REG --> DS[DeepSeek Search / Fetch]
+  REG --> CR[Scrapling / RSS / 文件采集]
+  REG --> KB[现有知识库接口：预留]
+  REG --> LOCAL[本地资料与平台索引]
+  FLOW --> WW[写作与校验 Worker]
+  FLOW --> SW[仿真 Worker：simkit + Blender]
+  FLOW --> CW[采集与解析 Worker]
+  FLOW --> GW[文档编译与导出 Worker]
+  WW --> MG[模型网关：DeepSeek / 其他 API / 本地模型]
+  RET --> DB[(PostgreSQL：元数据、权限、证据、向量)]
+  CW --> DB
+  FLOW --> DB
+  CW --> OBJ[(对象存储：原文、文件、数据集、成果)]
+  GW --> OBJ
+  SW --> OBJ
+  WW --> OBJ
+  OBJ --> QA[质量校验 / 版本 / 引用与血缘]
+  DB --> QA
+  QA --> UI

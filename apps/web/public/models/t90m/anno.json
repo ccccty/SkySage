@@ -1,0 +1,247 @@
+{
+  "code": "t90m",
+  "title": "T-90M · 突破主战坦克",
+  "title_en": "T-90M PROZVY MAIN BATTLE TANK",
+  "spec": "7 PARTS · L=9.50 m · W=3.78 m",
+  "left_header": "部件清单 / PARTS INDEX",
+  "right_header": "爆炸关系 / EXPLODE ORDER",
+  "paragraph": [
+    "沿车体纵轴 +X 前后分级分离：车体为基准，负重轮与履带向 -Z 抽离，",
+    "炮塔、Relikt 反应装甲、遥控武器站与 125 mm 火炮依次向 +X 与 +Z 位移。",
+    "总爆炸位移 8.20 m，全展开跨距 17.70 m。"
+  ],
+  "dots": [
+    {
+      "n": 1,
+      "key": "hull",
+      "name": "车体",
+      "color": "#4e5644",
+      "x": 1342.1,
+      "y": 821.7,
+      "top": 821.5,
+      "r": 6.0
+    },
+    {
+      "n": 2,
+      "key": "road_wheel",
+      "name": "负重轮组",
+      "color": "#333a2c",
+      "x": 1423.0,
+      "y": 1042.1,
+      "top": 1030.9,
+      "r": 11.2
+    },
+    {
+      "n": 3,
+      "key": "track",
+      "name": "履带",
+      "color": "#23262b",
+      "x": 1481.4,
+      "y": 981.5,
+      "top": 975.6,
+      "r": 6.0
+    },
+    {
+      "n": 4,
+      "key": "turret",
+      "name": "炮塔",
+      "color": "#414a37",
+      "x": 1535.7,
+      "y": 751.0,
+      "top": 749.3,
+      "r": 6.0
+    },
+    {
+      "n": 5,
+      "key": "era_relikt",
+      "name": "Relikt 反应装甲",
+      "color": "#333a2c",
+      "x": 1657.5,
+      "y": 725.5,
+      "top": 712.3,
+      "r": 13.1
+    },
+    {
+      "n": 6,
+      "key": "rws",
+      "name": "遥控武器站",
+      "color": "#414a37",
+      "x": 1684.0,
+      "y": 725.2,
+      "top": 666.2,
+      "r": 52.0
+    },
+    {
+      "n": 7,
+      "key": "gun_125",
+      "name": "125 mm 滑膛炮",
+      "color": "#333a2c",
+      "x": 1916.4,
+      "y": 840.5,
+      "top": 836.7,
+      "r": 6.0
+    }
+  ],
+  "offsets": [
+    {
+      "n": 1,
+      "key": "hull",
+      "v": 0.0
+    },
+    {
+      "n": 2,
+      "key": "road_wheel",
+      "v": 1.7
+    },
+    {
+      "n": 3,
+      "key": "track",
+      "v": 3.0
+    },
+    {
+      "n": 4,
+      "key": "turret",
+      "v": 4.3
+    },
+    {
+      "n": 5,
+      "key": "era_relikt",
+      "v": 5.7
+    },
+    {
+      "n": 6,
+      "key": "rws",
+      "v": 6.9
+    },
+    {
+      "n": 7,
+      "key": "gun_125",
+      "v": 8.2
+    }
+  ],
+  "kv": [
+    [
+      "全长",
+      "9.50 m"
+    ],
+    [
+      "车宽",
+      "3.78 m"
+    ],
+    [
+      "部件",
+      "7 组"
+    ],
+    [
+      "爆炸比",
+      "0.86 × L"
+    ],
+    [
+      "总位移",
+      "8.20 m"
+    ]
+  ],
+  "model_params": [
+    {
+      "key": "length_m",
+      "name": "全长（含炮）",
+      "value": 9.5,
+      "unit": "m",
+      "text": "9.5 m",
+      "source_type": "public"
+    },
+    {
+      "key": "width_m",
+      "name": "车宽",
+      "value": 3.78,
+      "unit": "m",
+      "text": "3.78 m",
+      "source_type": "public"
+    },
+    {
+      "key": "height_m",
+      "name": "车高（至炮塔顶）",
+      "value": 2.22,
+      "unit": "m",
+      "text": "2.22 m",
+      "source_type": "public"
+    },
+    {
+      "key": "power",
+      "name": "动力",
+      "value": "V-92S2F 柴油机 1,130 hp",
+      "unit": "",
+      "text": "V-92S2F 柴油机 1,130 hp",
+      "source_type": "public"
+    },
+    {
+      "key": "max_speed_kmh",
+      "name": "最大速度",
+      "value": 60,
+      "unit": "km/h",
+      "text": "60 km/h",
+      "source_type": "public"
+    },
+    {
+      "key": "armament",
+      "name": "武备",
+      "value": "1 × 2A46M-5 125 mm 滑膛炮；1 × 12.7 mm 科尔德；1 × 7.62 mm PKTM",
+      "unit": "",
+      "text": "1 × 2A46M-5 125 mm 滑膛炮；1 × 12.7 mm 科尔德；1 × 7.62 mm PKTM",
+      "source_type": "public"
+    },
+    {
+      "key": "service_year",
+      "name": "服役年份",
+      "value": 2020,
+      "unit": "年",
+      "text": "2020 年",
+      "source_type": "public"
+    },
+    {
+      "key": "crew",
+      "name": "乘员",
+      "value": 3,
+      "unit": "人",
+      "text": "3 人",
+      "source_type": "public"
+    }
+  ],
+  "spec_card": [
+    {
+      "name": "全长（含炮）",
+      "text": "9.5 m"
+    },
+    {
+      "name": "车宽",
+      "text": "3.78 m"
+    },
+    {
+      "name": "车高（至炮塔顶）",
+      "text": "2.22 m"
+    },
+    {
+      "name": "动力",
+      "text": "V-92S2F 柴油机 1,130 hp"
+    },
+    {
+      "name": "最大速度",
+      "text": "60 km/h"
+    },
+    {
+      "name": "武备",
+      "text": "125 mm 滑膛炮 + 12.7 mm"
+    }
+  ],
+  "dim": {
+    "total_offset": 8.2,
+    "axis": "x",
+    "label": "轴向爆炸位移 8.20 m  =  0.86 × 全长 9.50 m",
+    "span": 17.66
+  },
+  "scale": {
+    "px_per_m": 46.55,
+    "len_m": 1.0
+  },
+  "footer": "天穹谋断 · 破甲 / 非导弹装备 · 程序化几何 Blender 4.5.10 LTS · EEVEE Next · 3200x1800"
+}

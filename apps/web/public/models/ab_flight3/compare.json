@@ -1,0 +1,32 @@
+{
+ "side": {
+  "code": "ab_flight3",
+  "view": "side",
+  "iou": 0.6465,
+  "aspect_err_pct": 1.52,
+  "ref_px": [
+   498,
+   145
+  ],
+  "render_px": [
+   1492,
+   441
+  ],
+  "file": "compare_side.png"
+ },
+ "top": {
+  "code": "ab_flight3",
+  "view": "top",
+  "iou": 0.7895,
+  "aspect_err_pct": -12.58,
+  "ref_px": [
+   489,
+   77
+  ],
+  "render_px": [
+   1511,
+   208
+  ],
+  "file": "compare_top.png"
+ }
+}

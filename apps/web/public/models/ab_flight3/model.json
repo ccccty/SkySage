@@ -1,0 +1,149 @@
+{
+  "code": "ab_flight3",
+  "title": "阿利·伯克级 Flight III · 导弹驱逐舰",
+  "title_en": "ARLEIGH BURKE CLASS FLIGHT III GUIDED MISSILE DESTROYER",
+  "units": "m",
+  "axis": "+X",
+  "up": "+Z",
+  "explode_axis": "+X",
+  "explode_aux": "主轴 +X 前后分级位移；上层建筑与甲板以上构件另加 +Z 抬升以脱离舰体轮廓",
+  "length_m": 154.9,
+  "width_m": 20.1,
+  "height_m": 38.0,
+  "span_m": 20.1,
+  "parts_count": 7,
+  "explode_ratio": 0.48,
+  "explode_gap_m": 12.192,
+  "explode_total_m": 74.0,
+  "explode_span_m": 226.4,
+  "explode_span_xyz_m": [
+    226.4,
+    20.794,
+    59.88
+  ],
+  "engine": "BLENDER_EEVEE_NEXT",
+  "engine_note": "",
+  "render": {
+    "exploded": "exploded.png",
+    "assembled": "assembled.png",
+    "resolution": [
+      3200,
+      1800
+    ],
+    "samples": 128,
+    "color_depth": 16,
+    "denoise": true,
+    "dof": {
+      "fstop": 8.0,
+      "focus_distance_m": 1986.47,
+      "focus_target": "superstructure"
+    },
+    "metal_roughness_gain": 0.8,
+    "background": "#05080f"
+  },
+  "params": [
+    {
+      "key": "length_m",
+      "name": "舰长",
+      "value": 155,
+      "unit": "m",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.9
+    },
+    {
+      "key": "beam_m",
+      "name": "舰宽",
+      "value": 20,
+      "unit": "m",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.9
+    },
+    {
+      "key": "draft_m",
+      "name": "吃水",
+      "value": 9.4,
+      "unit": "m",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；Flight III 量级",
+      "confidence": 0.6
+    },
+    {
+      "key": "power",
+      "name": "动力",
+      "value": "4 × GE LM2500 燃气轮机（COGAG），总功率约 75 MW",
+      "unit": "",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.75
+    },
+    {
+      "key": "max_speed_kn",
+      "name": "最大速度",
+      "value": 30,
+      "unit": "kn",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.8
+    },
+    {
+      "key": "armament",
+      "name": "武备/载荷",
+      "value": "96 单元 MK-41 垂发；1 × 127 mm Mk 45；SPY-6(V)1 四面阵",
+      "unit": "",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+      "confidence": 0.85
+    },
+    {
+      "key": "service_year",
+      "name": "服役年份",
+      "value": 2023,
+      "unit": "年",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；首舰 DDG-125 2023 年服役",
+      "confidence": 0.8
+    },
+    {
+      "key": "crew",
+      "name": "乘员",
+      "value": 300,
+      "unit": "人",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；舰员编制约 300 人（不含航空分队）",
+      "confidence": 0.55
+    },
+    {
+      "key": "unit_price",
+      "name": "单价",
+      "value": "约 22 亿美元（首舰含研发摊销）",
+      "unit": "",
+      "source_type": "public",
+      "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；首舰口径，非批产单价",
+      "confidence": 0.45
+    }
+  ],
+  "geometry": "procedural_bmesh_loft",
+  "blender": "4.5.10 LTS",
+  "render_seconds": {
+    "assembled": 12.8,
+    "exploded": 8.4
+  },
+  "camera": {
+    "direction": [
+      0.62,
+      -1.0,
+      0.34
+    ],
+    "lens_mm": 170.0,
+    "fit_rect": [
+      0.145,
+      0.855,
+      0.315,
+      0.7
+    ],
+    "mode": "perspective_near_ortho"
+  },
+  "category": "水面平台 / SURFACE"
+}

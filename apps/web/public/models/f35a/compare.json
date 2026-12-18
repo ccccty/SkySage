@@ -1,0 +1,32 @@
+{
+ "side": {
+  "code": "f35a",
+  "view": "side",
+  "iou": 0.9125,
+  "aspect_err_pct": 0.13,
+  "ref_px": [
+   709,
+   166
+  ],
+  "render_px": [
+   1510,
+   354
+  ],
+  "file": "compare_side.png"
+ },
+ "top": {
+  "code": "f35a",
+  "view": "top",
+  "iou": 0.9156,
+  "aspect_err_pct": -0.72,
+  "ref_px": [
+   486,
+   709
+  ],
+  "render_px": [
+   1512,
+   2190
+  ],
+  "file": "compare_top.png"
+ }
+}

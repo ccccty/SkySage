@@ -1,0 +1,286 @@
+[
+  {
+    "key": "fuselage",
+    "name": "机身",
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "color": "#c8ccd4",
+    "note": "单块复合材料承力机身，内置油箱与任务设备舱",
+    "params": [
+      {
+        "key": "empty_weight_kg",
+        "name": "空重",
+        "value": 13290,
+        "unit": "kg",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.75
+      },
+      {
+        "key": "structure",
+        "name": "结构",
+        "value": "复合材料 + 铝锂合金混合承力结构",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.7
+      },
+      {
+        "key": "g_limit",
+        "name": "限制过载",
+        "value": 9.0,
+        "unit": "g",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.7
+      }
+    ]
+  },
+  {
+    "key": "canopy",
+    "name": "座舱盖",
+    "offset": [
+      1.2,
+      0.0,
+      3.4
+    ],
+    "color": "#16202c",
+    "note": "整体式无框座舱盖，镀膜降低雷达与红外特征",
+    "params": [
+      {
+        "key": "type",
+        "name": "构型",
+        "value": "整体式单块座舱盖（前风挡与舱盖一体，带框）",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.75
+      },
+      {
+        "key": "coating",
+        "name": "镀膜",
+        "value": "透明导电镀膜，抑制座舱腔体雷达回波",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.6
+      }
+    ]
+  },
+  {
+    "key": "main_wing",
+    "name": "主翼",
+    "offset": [
+      3.6,
+      0.0,
+      -4.2
+    ],
+    "color": "#b9c0ca",
+    "note": "后掠梯形翼，翼身融合承担主要升力",
+    "params": [
+      {
+        "key": "wing_area_m2",
+        "name": "翼面积",
+        "value": 42.7,
+        "unit": "m²",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.75
+      },
+      {
+        "key": "sweep_deg",
+        "name": "前缘后掠",
+        "value": 35,
+        "unit": "°",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.65
+      },
+      {
+        "key": "span_m",
+        "name": "翼展",
+        "value": 10.7,
+        "unit": "m",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.9
+      }
+    ]
+  },
+  {
+    "key": "intake",
+    "name": "进气道",
+    "offset": [
+      5.8,
+      0.0,
+      3.2
+    ],
+    "color": "#4b535c",
+    "note": "两侧 DSI 无附面层隔道进气道，为 F135 供气",
+    "params": [
+      {
+        "key": "type",
+        "name": "类型",
+        "value": "DSI 无附面层隔道超音速进气道",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.65
+      },
+      {
+        "key": "count",
+        "name": "数量",
+        "value": 2,
+        "unit": "侧",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.95
+      }
+    ]
+  },
+  {
+    "key": "weapon_bay",
+    "name": "内置弹舱",
+    "offset": [
+      7.8,
+      0.0,
+      -2.8
+    ],
+    "color": "#3a444e",
+    "note": "腹部双开内置弹舱，隐身构型下挂载空空/空地弹药",
+    "params": [
+      {
+        "key": "bay_count",
+        "name": "弹舱数",
+        "value": 2,
+        "unit": "个",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.9
+      },
+      {
+        "key": "internal_kg",
+        "name": "内置载荷",
+        "value": 8160,
+        "unit": "kg",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；18,000 lb",
+        "confidence": 0.75
+      },
+      {
+        "key": "typical_load",
+        "name": "典型挂载",
+        "value": "AIM-120 ×4 + GBU-31 JDAM ×2",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.7
+      }
+    ]
+  },
+  {
+    "key": "vertical_tail",
+    "name": "垂尾",
+    "offset": [
+      9.8,
+      0.0,
+      3.6
+    ],
+    "color": "#96a2b4",
+    "note": "双垂尾外倾 25°，兼顾偏航稳定与侧向隐身",
+    "params": [
+      {
+        "key": "count",
+        "name": "数量",
+        "value": 2,
+        "unit": "片",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.95
+      },
+      {
+        "key": "cant_deg",
+        "name": "外倾角",
+        "value": 25,
+        "unit": "°",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；双垂尾外倾以兼顾侧向隐身",
+        "confidence": 0.6
+      }
+    ]
+  },
+  {
+    "key": "horizontal_tail",
+    "name": "平尾",
+    "offset": [
+      11.8,
+      0.0,
+      -2.4
+    ],
+    "color": "#96a2b4",
+    "note": "全动平尾，提供俯仰操纵与配平",
+    "params": [
+      {
+        "key": "type",
+        "name": "类型",
+        "value": "全动平尾",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.8
+      },
+      {
+        "key": "count",
+        "name": "数量",
+        "value": 2,
+        "unit": "片",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.95
+      }
+    ]
+  },
+  {
+    "key": "nozzle_f135",
+    "name": "F135 尾喷管",
+    "offset": [
+      13.4,
+      0.0,
+      0.0
+    ],
+    "color": "#b87333",
+    "note": "F135-PW-100 涡扇发动机收敛-扩张喷管",
+    "params": [
+      {
+        "key": "engine",
+        "name": "发动机",
+        "value": "F135-PW-100",
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.9
+      },
+      {
+        "key": "thrust_ab_kn",
+        "name": "加力推力",
+        "value": 191,
+        "unit": "kN",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）；43,000 lbf 量级",
+        "confidence": 0.8
+      },
+      {
+        "key": "bypass_ratio",
+        "name": "涵道比",
+        "value": 0.57,
+        "unit": "",
+        "source_type": "public",
+        "source_ref": "公开资料（厂商与军方公开条目、公开年鉴与展会资料等公开通识）",
+        "confidence": 0.65
+      }
+    ]
+  }
+]
